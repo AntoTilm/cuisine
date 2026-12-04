@@ -67,7 +67,7 @@ simple:
     - "Hors du feu, ajouter la gélatine essorée et fouetter jusqu'à ce qu'elle fonde. Incorporer les jaunes un à un en fouettant vite, puis assaisonner : muscade, cayenne, quelques gouttes de citron. Goûter avant de saler, car les crevettes apportent déjà du sel : la pâte chaude doit paraître juste un peu trop salée, la panure va l'adoucir."
     - "Ajouter {crevettes} de crevettes à la spatule, sans trop mélanger pour ne pas les écraser."
     - "Étaler la pâte sur 3 cm d'épaisseur dans un plat tapissé de film alimentaire, filmer au contact et laisser prendre au frigo au moins 4 h, ou toute la nuit."
-    - "Couper la pâte bien froide en rectangles d'environ 6 × 3 cm (75 g) et les rouler en boudins entre les mains mouillées."
+    - "Couper la pâte bien froide en rectangles d'environ 6 × 4 cm (75 g) et les rouler en boudins entre les mains mouillées."
     - "Préparer trois assiettes : la farine ; les blancs et l'œuf entier battus avec l'huile ; la chapelure. Passer chaque croquette dans la farine, l'œuf et la chapelure, puis encore une fois dans l'œuf et la chapelure, sans laisser la pâte apparaître nulle part."
     - texte: "Mettre les croquettes panées 30 min au congélateur : bien dures, elles n'éclatent pas à la cuisson."
       minuteur: 1800
@@ -107,7 +107,7 @@ chef:
     - titre: Refroidir
       texte: "Huiler légèrement un plat, y étaler la pâte sur 3 cm d'épaisseur, filmer au contact et laisser prendre une nuit au frigo."
     - titre: Façonner
-      texte: "Couper la pâte en rectangles de 6 × 3 cm, environ 75 g, et arrondir les angles entre les paumes mouillées."
+      texte: "Couper la pâte en rectangles de 6 × 4 cm, environ 75 g, et arrondir les angles entre les paumes mouillées."
     - titre: Paner deux fois
       texte: "Mélanger la farine et la fécule. Battre les blancs et l'œuf entier avec l'huile. Mixer le panko en chapelure fine. Passer chaque croquette dans la farine, l'œuf et le panko, puis encore dans l'œuf et le panko : la croûte ne doit avoir aucun point faible."
     - titre: Raffermir au froid
