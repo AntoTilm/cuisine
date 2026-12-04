@@ -1,0 +1,97 @@
+titre: Fondant au chocolat
+cuisine: francaise
+type: dessert
+resume: "Beaucoup de chocolat et de beurre demi-sel, presque pas de farine : un gâteau dense au cœur crémeux. En grande cuisine, la méthode de Cyril Lignac, avec un trait de caramel au beurre salé dans la pâte et une cuisson en deux temps."
+portions:
+  base: 1
+  unite: gâteau
+  pluriel: gâteaux
+  pas: 1
+  min: 1
+
+ingredients:
+  - groupe: Le fondant
+    items:
+      - { nom: Chocolat noir, qte: 200, unite: g, note: "60 à 70 % de cacao" }
+      - { nom: Beurre demi-sel, qte: 200, unite: g, cle: beurre, note: "plus un peu pour le moule ; ou doux avec une pincée de sel" }
+      - { nom: Œuf, qte: 5 }
+      - { nom: Sucre, qte: 180, unite: g, cle: sucre }
+      - { nom: Farine, qte: 20, unite: g, note: "plus un peu pour le moule" }
+      - { nom: Caramel au beurre salé, qte: 50, unite: g, cle: caramel, maison: true, mode: chef, note: "fait ci-dessous" }
+  - groupe: Le caramel au beurre salé
+    mode: chef
+    items:
+      - { nom: Sucre, qte: 160, unite: g, cle: sucrecaramel }
+      - { nom: Beurre demi-sel, qte: 80, unite: g, cle: beurrecaramel }
+      - { nom: Crème liquide entière, qte: 20, unite: cl, cle: creme }
+  - groupe: Pour servir
+    items:
+      - { nom: Crème fraîche épaisse, optionnel: true, mode: simple }
+      - { nom: Glace à la vanille, optionnel: true, mode: simple, rayon: surgeles }
+      - { nom: Fleur de sel, mode: chef }
+
+simple:
+  temps: { preparation: 15, cuisson: 25, attente: 30 }
+  etapes:
+    - "Préchauffer le four à 180 °C. Beurrer et fariner un moule de 22 cm (8 parts) et poser un disque de papier cuisson au fond : le fondant est tendre, il se démoulera mieux."
+    - "Faire fondre le chocolat et le beurre ensemble au bain-marie, ou au micro-ondes par tranches de 30 s en mélangeant à chaque fois. Lisser et laisser tiédir."
+    - "Fouetter les œufs et le sucre 1 à 2 min, juste jusqu'à ce que le mélange mousse."
+    - "Verser le chocolat tiède sur les œufs, mélanger, puis incorporer la farine tamisée."
+    - texte: "Verser dans le moule et cuire 20 à 25 min : le dessus est craquelé, les bords sont pris et le centre tremble encore un peu. Une lame plantée au centre ressort humide."
+      minuteur: 1200
+    - "Laisser tiédir au moins 30 min dans le moule avant de démouler : chaud, il se casse. Servir tiède ou froid, avec de la crème fraîche ou une boule de glace à la vanille."
+  astuces:
+    - "Avec un chocolat pâtissier à 50–55 %, plus sucré, 150 g de sucre suffisent."
+    - "Encore meilleur le lendemain : filmé et gardé au frais, il prend une texture de truffe. Le sortir 1 h avant de servir."
+
+chef:
+  temps: { preparation: 35, cuisson: 30, attente: 60 }
+  etapes:
+    - titre: Le caramel
+      texte: "Chauffer la crème sans la faire bouillir. Dans une sauteuse, faire fondre {sucrecaramel} de sucre à sec, à feu moyen, sans remuer : incliner la sauteuse pour que le sucre colore de façon régulière, jusqu'à un blond foncé. S'il brunit trop vite, retirer du feu."
+    - texte: "Ajouter {beurrecaramel} de beurre en petits dés et mélanger à feu très doux, puis verser la crème chaude petit à petit : ça bouillonne fort. Laisser réduire 3 à 4 min en remuant, verser dans un bol et laisser tiédir."
+      minuteur: 240
+    - titre: Le moule
+      texte: "Préchauffer le four à 210 °C. Beurrer et fariner un moule à manqué de 22 cm (8 parts) et poser un disque de papier cuisson au fond."
+    - titre: L'appareil
+      texte: "Faire fondre le chocolat au bain-marie. Hors du feu, incorporer {beurre} de beurre en morceaux en fouettant, jusqu'à obtenir une pâte lisse et brillante, puis {caramel} de caramel."
+    - texte: "Fouetter les œufs et {sucre} de sucre jusqu'à ce que le mélange mousse, sans chercher à le faire monter : trop d'air ferait gonfler le fondant, qui retomberait en refroidissant. Le verser sur le chocolat, tiède et non chaud, mélanger, puis ajouter la farine tamisée."
+    - titre: La cuisson en deux temps
+      texte: "Verser l'appareil dans le moule, aux trois quarts de la hauteur, et enfourner 5 min à 210 °C."
+      minuteur: 300
+    - texte: "Sans ouvrir la porte, baisser le four à 120 °C et poursuivre 25 min. Le centre doit encore trembler quand on bouge le moule."
+      minuteur: 1500
+    - titre: Le repos
+      texte: "Laisser tiédir, voire refroidir, dans le moule. Démouler sur une assiette, puis retourner le fondant sur le plat de service pour le remettre à l'endroit."
+    - titre: Le service
+      texte: "Servir à température ambiante, en parts coupées au couteau trempé dans l'eau chaude puis essuyé. Quelques grains de fleur de sel sur chaque part, et le reste du caramel, tiédi, à côté."
+  astuces:
+    - "La chaleur vive fige le dessus et forme la croûte ; la cuisson douce prend ensuite le cœur sans le faire gonfler ni le dessécher : il reste crémeux d'un bord à l'autre."
+    - "Le caramel peut se faire la veille : il se garde une semaine au frais, en bocal. Le tiédir pour qu'il redevienne coulant."
+    - "Préparé la veille et gardé au frais, le fondant prend une texture de truffe. Le sortir 1 h avant de servir."
+
+notes:
+  - titre: Fondant ou moelleux ?
+    texte: "Le fondant met beaucoup de chocolat et de beurre pour presque pas de farine, et on arrête la cuisson quand le cœur est encore crémeux. Le moelleux a plus de farine et un peu de levure : il cuit à cœur, sa mie est souple et aérée."
+  - titre: En coulants individuels
+    texte: |
+      - La même pâte, répartie aux trois quarts dans 8 ramequins beurrés et farinés. Servis dans le ramequin, rien à changer ; pour les démouler, ajouter 30 g de farine pour qu'ils se tiennent.
+      - Laisser la pâte au moins 1 h au frais : froide, elle cuit dehors avant que le cœur ne chauffe. Le chef étoilé Arnaud Magnier la laisse reposer 3 h.
+      - Cuire 8 à 10 min à 210 °C : les bords sont pris, le centre bombé tremble encore. Faire d'abord un essai avec un seul ramequin pour caler le temps sur son four.
+      - Pour un cœur coulant à coup sûr, enfoncer un carré de chocolat au centre de chaque ramequin, comme Philippe Etchebest, ou une boule de ganache congelée : c'est le principe du biscuit coulant inventé par Michel Bras en 1981.
+  - titre: À boire
+    texte: "Un vin doux naturel du Roussillon, Maury ou Banyuls : ses notes de cacao et de fruits secs tiennent tête au chocolat."
+
+sources:
+  - titre: "Le fondant au chocolat de Cyril Lignac (Fait maison n° 4)"
+    url: https://www.doitinparis.com/fr/fondant-chocolat-cyril-lignac-25724
+  - titre: "Les fondants du chef étoilé Arnaud Magnier (Paperjam)"
+    url: https://paperjam.lu/article/fondant-au-chocolat-etoile-arn
+  - titre: "Moelleux cœur fondant au chocolat (Philippe Etchebest)"
+    url: https://philippe-etchebest.com/moelleux-chocolat/
+  - titre: "L'histoire du coulant de Michel Bras (Guide Michelin)"
+    url: https://guide.michelin.com/fr/fr/article/dining-in/un-plat-une-histoire-le-coulant-au-chocolat-de-michel-bras
+  - titre: "Fondant au chocolat, accord mets-vins (Hachette Vins)"
+    url: https://www.hachette-vins.com/cuisine-vins/1168/fondant-au-chocolat
+
+voirAussi: [moelleux-au-chocolat]

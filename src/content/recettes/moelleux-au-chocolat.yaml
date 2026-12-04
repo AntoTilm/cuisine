@@ -1,0 +1,95 @@
+titre: Moelleux au chocolat
+cuisine: francaise
+type: dessert
+resume: "Le gâteau au chocolat de Philippe Etchebest : plus de farine que le fondant, un peu de levure et des pépites, cuit à cœur pour une mie souple. À manger tiède, avec une crème fouettée qui fond dessus."
+portions:
+  base: 1
+  unite: gâteau
+  pluriel: gâteaux
+  pas: 1
+  min: 1
+
+ingredients:
+  - groupe: Le gâteau
+    items:
+      - { nom: Chocolat noir pâtissier, qte: 200, unite: g, mode: simple }
+      - { nom: Chocolat noir de couverture, qte: 200, unite: g, note: "64 à 70 % de cacao", mode: chef }
+      - { nom: Beurre, qte: 120, unite: g, note: "plus 10 g pour le moule" }
+      - { nom: Œuf, qte: 4 }
+      - { nom: Sucre, qte: 150, unite: g, cle: sucre }
+      - { nom: Farine, qte: 80, unite: g, note: "plus 10 g pour le moule" }
+      - { nom: Levure chimique, qte: 0.5, unite: sachet, note: "soit 6 g" }
+      - { nom: Pépites de chocolat noir, qte: 50, unite: g, mode: simple }
+      - { nom: "Chocolat noir 70 %", qte: 50, unite: g, note: "pour les éclats", mode: chef }
+      - { nom: Sucre glace, note: "pour finir" }
+  - groupe: Pour servir
+    mode: simple
+    items:
+      - { nom: Crème chantilly, optionnel: true }
+      - { nom: Glace à la vanille, optionnel: true, rayon: surgeles }
+  - groupe: La crème fouettée au café
+    mode: chef
+    items:
+      - { nom: Crème liquide entière, qte: 30, unite: cl, note: "30 à 35 % de matière grasse, très froide" }
+      - { nom: Sucre, qte: 30, unite: g, cle: sucrecreme }
+      - { nom: Extrait de café, qte: 3, unite: cc, rayon: sucre }
+      - { nom: Sel, qte: 1, unite: pincee }
+
+simple:
+  temps: { preparation: 15, cuisson: 40, attente: 10 }
+  etapes:
+    - "Préchauffer le four à 180 °C. Beurrer un moule de 20 à 22 cm (6 parts), le fariner et le retourner en tapotant pour retirer l'excédent."
+    - "Faire fondre le chocolat et le beurre au bain-marie, puis bien mélanger pour faire tiédir : trop chaud, le chocolat cuirait les œufs."
+    - "Fouetter les œufs et le sucre jusqu'à ce que le mélange blanchisse."
+    - "Verser le chocolat tiède sur les œufs et mélanger. Ajouter la farine et la levure tamisées, puis les pépites."
+    - texte: "Verser dans le moule et cuire 35 à 40 min selon le four. La pointe d'un couteau plantée au centre doit ressortir sèche, ou avec quelques miettes."
+      minuteur: 2100
+    - "Laisser reposer 10 min, démouler sur une grille et saupoudrer de sucre glace. Servir tiède, avec de la chantilly ou une boule de glace à la vanille."
+  astuces:
+    - "Philippe Etchebest le mange chaud, avec la chantilly qui fond dessus."
+    - "Il se garde trois jours sous cloche, à température ambiante."
+
+chef:
+  temps: { preparation: 30, cuisson: 40, attente: 10 }
+  etapes:
+    - titre: Avant de commencer
+      texte: "Sortir les œufs 1 h à l'avance : à température ambiante, ils mousseront mieux et ne figeront pas le chocolat. Mettre la crème et un saladier au réfrigérateur."
+    - titre: Le moule
+      texte: "Préchauffer le four à 180 °C. Beurrer un moule de 20 à 22 cm (6 parts) au pinceau, avec du beurre mou, en remontant le long des parois. Le fariner et le retourner en tapotant pour retirer l'excédent."
+    - titre: L'appareil
+      texte: "Faire fondre le chocolat et le beurre au bain-marie doux, puis laisser redescendre vers 40 °C en mélangeant."
+    - texte: "Pendant ce temps, fouetter les œufs et {sucre} de sucre au batteur, jusqu'à ce que le mélange soit pâle et mousseux."
+      minuteur: 180
+    - texte: "Verser le chocolat tiède sur les œufs et mélanger à la maryse. Tamiser la farine et la levure par-dessus, en deux fois, et les incorporer en soulevant la pâte, sans la travailler : elle garde l'air des œufs."
+    - texte: "Concasser le chocolat à 70 % au couteau, rouler les éclats dans une cuillerée de farine pour qu'ils ne tombent pas au fond, et les ajouter."
+    - titre: La cuisson
+      texte: "Verser dans le moule, lisser et cuire 35 à 40 min. La lame d'un couteau plantée au centre doit ressortir avec quelques miettes humides, sans pâte crue."
+      minuteur: 2100
+    - texte: "Laisser reposer 10 min dans le moule, puis démouler sur une grille."
+      minuteur: 600
+    - titre: La crème fouettée au café
+      texte: "Dans le saladier froid, fouetter la crème très froide. Quand elle commence à tenir, ajouter {sucrecreme} de sucre, l'extrait de café et le sel, puis fouetter jusqu'à ce qu'elle forme des pointes souples. Garder au frais."
+    - titre: Le service
+      texte: "Saupoudrer le gâteau tiède de sucre glace. Servir chaque part avec une quenelle de crème au café, qui fond doucement dessus."
+  astuces:
+    - "La couverture à 64–70 % a un goût de chocolat plus profond et moins sucré que le chocolat pâtissier."
+    - "Les éclats de couverture fondent en petites poches de chocolat, là où les pépites, faites pour la cuisson, gardent leur forme."
+    - "Pour une chantilly classique, remplacer l'extrait de café par une demi-gousse de vanille grattée."
+
+notes:
+  - titre: D'où vient la recette
+    texte: "La fiche de Philippe Etchebest ne donne que les ingrédients, pour 6 personnes. La cuisson de 35 à 40 min et le conseil de laisser tiédir le chocolat viennent de sa vidéo. Les 180 °C sont la température habituelle pour ce type de gâteau : à vérifier dans la vidéo. La crème au café vient de son moelleux cœur fondant."
+  - titre: Fondant ou moelleux ?
+    texte: "Le moelleux a plus de farine et un peu de levure : il cuit à cœur, sa mie est souple et aérée. Le fondant met beaucoup de chocolat et de beurre pour presque pas de farine, et on arrête la cuisson quand le cœur est encore crémeux."
+  - titre: Le moelleux du restaurant
+    texte: "Au restaurant, « moelleux au chocolat » désigne souvent un petit gâteau individuel au cœur coulant. Celui-là se fait avec la pâte du fondant : voir ses coulants individuels."
+
+sources:
+  - titre: "Le gâteau au chocolat (Philippe Etchebest)"
+    url: https://philippe-etchebest.com/gateau-chocolat/
+  - titre: "Le gâteau au chocolat (YouTube)"
+    url: https://www.youtube.com/watch?v=GENxS5H7HqI
+  - titre: "Moelleux cœur fondant et crème fouettée au café (Philippe Etchebest)"
+    url: https://philippe-etchebest.com/moelleux-chocolat/
+
+voirAussi: [fondant-au-chocolat]

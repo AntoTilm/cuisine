@@ -15,6 +15,7 @@ export const GROUPES = [
           { titre: 'Le bœuf bourguignon', url: yt('F_53yUD3Je4'), recette: 'boeuf-bourguignon' },
           { titre: 'La tarte au citron', url: yt('N7kY8vuCbVI'), recette: 'tarte-citron-meringuee' },
           { titre: 'La crème brûlée', url: yt('lROX8gJ8SPE'), recette: 'creme-brulee' },
+          { titre: 'Le gâteau au chocolat', url: yt('GENxS5H7HqI'), recette: 'moelleux-au-chocolat' },
           { titre: 'La pâte brisée', url: yt('TUcbb8bbmgs') },
         ],
       },
