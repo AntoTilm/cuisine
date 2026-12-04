@@ -1,7 +1,7 @@
 titre: Croquettes au fromage
 cuisine: belge
 type: entree
-resume: Une béchamel très épaisse au parmesan et à l'emmental, refroidie, panée deux fois et frite.
+resume: Une béchamel très épaisse au parmesan et au comté, bien relevée, refroidie, panée deux fois et frite.
 portions:
   base: 24
   unite: croquette
@@ -17,10 +17,13 @@ ingredients:
       - { nom: Farine, qte: 200, unite: g, cle: farine }
       - { nom: Lait, qte: 1, unite: l, cle: lait }
       - { nom: Œuf, qte: 6, note: "jaunes pour la pâte, blancs pour la panure" }
-      - { nom: Parmesan râpé, qte: 408, unite: g }
-      - { nom: Emmental râpé, qte: 192, unite: g }
+      - { nom: Parmesan, qte: 408, unite: g, note: "en bloc, à râper soi-même" }
+      - { nom: Vieux comté, qte: 192, unite: g, note: "18 mois, ou vieux gouda" }
+      - { nom: Sel, qte: 10, unite: g, cle: sel }
+      - { nom: Moutarde de Dijon, qte: 1, unite: cs, cle: moutarde }
+      - { nom: Poivre blanc }
       - { nom: Noix de muscade }
-      - { nom: Sel }
+      - { nom: Piment de Cayenne, note: une pointe, rayon: epicerie }
   - groupe: La panure
     items:
       - { nom: Farine, qte: 100, unite: g, note: pour paner }
@@ -34,39 +37,55 @@ ingredients:
       - { nom: Citron, qte: 1 }
 
 simple:
-  temps: { preparation: 45, cuisson: 20, attente: 180 }
+  temps: { preparation: 45, cuisson: 25, attente: 210 }
   etapes:
-    - "Préparer une sauce blanche avec le beurre, la farine, le lait et le sel. Elle doit être très épaisse."
-    - "Hors du feu, mais tant que la sauce est encore chaude, y ajouter les jaunes d'œufs puis le fromage râpé."
+    - "Préparer une sauce blanche avec le beurre, la farine et le lait. La laisser cuire en remuant jusqu'à ce qu'elle soit très épaisse et se décolle de la casserole."
+    - "Hors du feu, mais tant que la sauce est encore chaude, y ajouter les jaunes d'œufs, puis les fromages râpés, {sel} de sel, {moutarde} de moutarde, du poivre, de la muscade et une pointe de cayenne. Goûter : la pâte doit paraître un peu trop salée, la panure va l'adoucir."
     - "Étaler la pâte sur 2 à 3 cm d'épaisseur dans un plat filmé et la mettre au frigo 2 à 3 h, ou toute la nuit."
-    - "Quand la pâte est bien dure, façonner les croquettes."
-    - "Préparer trois assiettes : la farine, les blancs d'œufs battus avec un filet d'huile, la chapelure. Passer chaque croquette dans la farine, puis dans les blancs, puis dans la chapelure. Recommencer blancs et chapelure une seconde fois."
-    - texte: "Cuire environ 3 min dans la friteuse à 170 °C."
+    - "Quand la pâte est bien dure, façonner les croquettes en arrondissant un peu les angles."
+    - "Préparer trois assiettes : la farine, les blancs d'œufs battus avec un filet d'huile et une pincée de sel, la chapelure. Passer chaque croquette dans la farine, puis dans les blancs, puis dans la chapelure. Recommencer blancs et chapelure une seconde fois, sans laisser la pâte apparaître nulle part."
+    - texte: "Mettre les croquettes panées 30 min au congélateur : bien dures, elles n'éclatent pas à la cuisson."
+      minuteur: 1800
+    - texte: "Cuire environ 3 min dans la friteuse à 180 °C, par petites quantités, et les sortir dès qu'elles sont dorées."
       minuteur: 180
 
 chef:
-  temps: { preparation: 60, cuisson: 30, attente: 720 }
+  temps: { preparation: 60, cuisson: 35, attente: 750 }
   etapes:
     - titre: Le roux
       texte: "Faire fondre {beurre} de beurre à feu moyen dans une casserole à fond épais, sans coloration. Verser {farine} de farine d'un coup et mélanger énergiquement avec une cuillère en bois ou un fouet : c'est le roux. Le cuire 1 à 2 min pour éliminer le goût de farine crue, sans le laisser brunir."
     - titre: Le lait
       texte: "Hors du feu, ajouter une petite louche de lait froid et fouetter pour bien délayer. Remettre sur feu doux et ajouter progressivement le reste du lait ({lait} en tout), toujours en fouettant pour éviter les grumeaux."
     - titre: Cuire la sauce
-      texte: "Porter à petite ébullition en mélangeant constamment. Laisser cuire quelques minutes : la sauce doit devenir très épaisse, presque comme une purée. Saler légèrement (le fromage apporte déjà du sel) et ajouter une pincée de muscade râpée."
+      texte: "Porter à petite ébullition en mélangeant constamment, puis laisser cuire 5 à 10 min à feu doux en raclant bien le fond. La sauce doit devenir très épaisse, presque comme une purée, et se décoller des parois de la casserole : en réduisant, elle se raffermit et son goût se concentre."
+      minuteur: 300
     - titre: Fromages et jaunes
-      texte: "Retirer la casserole du feu. Ajouter les jaunes un à un, en fouettant vite pour qu'ils ne cuisent pas en grumeaux. Incorporer ensuite le parmesan et l'emmental et mélanger jusqu'à obtenir une pâte homogène et épaisse."
+      texte: "Retirer la casserole du feu. Ajouter les jaunes un à un, en fouettant vite pour qu'ils ne cuisent pas en grumeaux. Incorporer ensuite le parmesan et le comté, râpés au dernier moment, et mélanger jusqu'à obtenir une pâte homogène et épaisse."
+    - titre: Assaisonner
+      texte: "Ajouter {sel} de sel, {moutarde} de moutarde de Dijon, du poivre blanc, de la muscade râpée et une pointe de cayenne. Goûter : la pâte chaude doit paraître un peu trop salée, car la panure et la friture vont l'adoucir. Rectifier si besoin."
     - titre: Refroidir
       texte: "Verser la préparation dans un plat sur 2 à 3 cm d'épaisseur. Couvrir d'un film alimentaire au contact et laisser refroidir au frigo 2 à 3 h minimum, idéalement une nuit."
     - titre: Façonner et paner
-      texte: "Couper la pâte bien dure en rectangles réguliers. Passer chaque croquette dans la farine, puis dans les blancs battus avec l'huile, puis dans la chapelure. Recommencer blancs et chapelure : cette double panure empêche les croquettes de crever à la cuisson."
+      texte: "Couper la pâte bien dure en rectangles réguliers et en arrondir légèrement les angles : c'est là que la panure est la plus fine. Passer chaque croquette dans la farine, puis dans les blancs battus avec l'huile et une pincée de sel, puis dans la chapelure. Recommencer blancs et chapelure : cette double panure empêche les croquettes de crever à la cuisson. Partout où la pâte se voit encore, repasser un peu de blanc et de chapelure."
+    - titre: Raffermir au froid
+      texte: "Poser les croquettes panées sur une plaque, sans qu'elles se touchent, et les mettre 30 min à 1 h au congélateur. Bien dures, elles laissent à la croûte le temps de prendre avant que le cœur fonde."
+      minuteur: 1800
     - titre: Frire
-      texte: "Cuire environ 3 min à 170 °C, par petites quantités pour ne pas faire chuter la température de l'huile."
+      texte: "Chauffer l'huile à 180 °C. Cuire les croquettes environ 3 min, par petites quantités, et les sortir dès qu'elles sont dorées : plus longtemps, le cœur se met à bouillir et les fait éclater. Laisser l'huile remonter à 180 °C entre deux fournées."
       minuteur: 180
     - titre: Persil frit
       texte: "Frire le persil bien sec 20 secondes dans la même huile, en se protégeant des projections. Servir les croquettes avec le persil frit et un quartier de citron."
   astuces:
     - "Se mouiller les mains à l'eau froide pour façonner : la pâte ne colle plus."
-    - "Les croquettes panées se congèlent crues. Les frire directement surgelées, 4 à 5 min."
+    - "Râper le parmesan dans un bloc plutôt que d'acheter du râpé en sachet, qui perd vite son arôme."
+    - "La moutarde ne se sent presque pas, mais elle fait ressortir le goût du fromage."
+    - "Les croquettes panées se congèlent crues. Les frire directement surgelées, 4 à 5 min à 180 °C."
+
+notes:
+  - titre: Pourquoi saler franchement
+    texte: "Le fromage ne suffit pas à saler la pâte : dilué dans un litre de lait avec le beurre et la farine, il ne l'amène qu'à 0,4 % de sel environ, soit la moitié de ce qu'il faut pour un plat bien assaisonné. Il faut donc saler franchement, et goûter."
+  - titre: Pourquoi une croquette éclate
+    texte: "Le cœur se met à bouillir avant que la croûte soit prise, et la vapeur pousse le fromage fondu par le point faible de la panure. Une pâte bien réduite, une panure sans trou, un passage au congélateur et une friture courte à 180 °C règlent le problème."
 
 sources:
   - titre: "Recette d'origine (Google Drive)"
