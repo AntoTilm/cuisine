@@ -1,0 +1,145 @@
+titre: Croquettes aux crevettes grises
+cuisine: belge
+origine: Côte belge
+type: entree
+resume: "Le classique des brasseries belges : une pâte crémeuse aux crevettes grises de la mer du Nord, panée deux fois et frite. En grande cuisine : crevettes décortiquées soi-même, lait infusé aux carapaces, panko et persil frit."
+portions:
+  base: 12
+  unite: croquette
+  pluriel: croquettes
+  pas: 4
+  min: 8
+  parPersonne: 2
+
+ingredients:
+  - groupe: Les crevettes
+    items:
+      - { nom: Crevettes grises décortiquées, qte: 350, unite: g, mode: simple, cle: crevettes, note: "de la mer du Nord ; chez le poissonnier si possible" }
+      - { nom: Crevettes grises non décortiquées, qte: 1.2, unite: kg, mode: chef, cle: entieres, note: "environ 350 g de chair une fois décortiquées" }
+  - groupe: Le lait de crevettes
+    mode: chef
+    items:
+      - { nom: Beurre, qte: 20, unite: g, cle: beurrecarapaces }
+      - { nom: Échalote, qte: 1 }
+      - { nom: Carotte, qte: 1, note: petite }
+      - { nom: Céleri branche, qte: 1, unite: branche }
+      - { nom: Ail, qte: 1, unite: gousse }
+      - { nom: Concentré de tomate, qte: 1, unite: cs }
+      - { nom: Cognac, qte: 2, unite: cs }
+      - { nom: Vin blanc sec, qte: 10, unite: cl, cle: vin }
+      - { nom: Lait entier, qte: 60, unite: cl, cle: laitinfusion }
+      - { nom: Thym, qte: 2, unite: branche }
+      - { nom: Laurier, qte: 1, unite: feuille }
+  - groupe: La pâte
+    items:
+      - { nom: Beurre, qte: 60, unite: g, cle: beurre }
+      - { nom: Farine, qte: 75, unite: g, cle: farine }
+      - { nom: Lait entier, qte: 25, unite: cl, mode: simple, cle: lait }
+      - { nom: Fumet de poisson, qte: 25, unite: cl, mode: simple, cle: fumet, rayon: epicerie, note: "en poudre ou en cube, préparé léger : les crevettes sont déjà salées" }
+      - { nom: Lait de crevettes, qte: 50, unite: cl, mode: chef, maison: true, cle: laitcrevettes }
+      - { nom: Gélatine, qte: 2, unite: feuille, cle: gelatine, rayon: sucre, note: "feuilles de 2 g" }
+      - { nom: Œuf, qte: 3, note: "deux sur trois séparés (jaunes dans la pâte, blancs pour la panure), le troisième entier pour la panure" }
+      - { nom: Crème liquide, qte: 2, unite: cs, mode: chef }
+      - { nom: Noix de muscade }
+      - { nom: Piment de Cayenne, qte: 1, unite: pincee, rayon: epicerie }
+      - { nom: Sel }
+  - groupe: La panure
+    items:
+      - { nom: Farine, qte: 60, unite: g, note: pour paner }
+      - { nom: Fécule de maïs, qte: 30, unite: g, mode: chef }
+      - { nom: Huile neutre, qte: 1, unite: cs, note: à battre avec les œufs }
+      - { nom: Chapelure fine, qte: 150, unite: g, mode: simple }
+      - { nom: Panko, qte: 150, unite: g, mode: chef, rayon: epicerie, note: mixé fin }
+      - { nom: Huile pour friture, qte: 2, unite: l }
+  - groupe: Pour servir
+    items:
+      - { nom: Citron, qte: 1, note: "quelques gouttes dans la pâte, le reste en quartiers" }
+      - { nom: Persil frisé, qte: 1, unite: bouquet, mode: chef, note: à frire }
+
+simple:
+  temps: { preparation: 45, cuisson: 20, attente: 240 }
+  etapes:
+    - "Faire tremper {gelatine} de gélatine dans un bol d'eau froide."
+    - texte: "Faire fondre {beurre} de beurre à feu moyen dans une casserole à fond épais. Ajouter {farine} de farine d'un coup et cuire 2 min en remuant, sans coloration : c'est le roux."
+      minuteur: 120
+    - texte: "Hors du feu, verser petit à petit {lait} de lait et {fumet} de fumet de poisson froids, en fouettant. Remettre sur le feu, porter à ébullition sans cesser de fouetter et cuire 3 min : la sauce doit être très épaisse et se détacher des parois."
+      minuteur: 180
+    - "Hors du feu, ajouter la gélatine essorée et fouetter jusqu'à ce qu'elle fonde. Incorporer les jaunes un à un en fouettant vite, puis assaisonner : muscade, cayenne, quelques gouttes de citron. Goûter avant de saler : les crevettes le sont déjà."
+    - "Ajouter {crevettes} de crevettes à la spatule, sans trop mélanger pour ne pas les écraser."
+    - "Étaler la pâte sur 3 cm d'épaisseur dans un plat tapissé de film alimentaire, filmer au contact et laisser prendre au frigo au moins 4 h, ou toute la nuit."
+    - "Couper la pâte bien froide en rectangles d'environ 6 × 3 cm (75 g) et les rouler en boudins entre les mains mouillées."
+    - "Préparer trois assiettes : la farine ; les blancs et l'œuf entier battus avec l'huile ; la chapelure. Passer chaque croquette dans la farine, l'œuf et la chapelure, puis encore une fois dans l'œuf et la chapelure."
+    - texte: "Frire 4 min à 175 °C, trois ou quatre à la fois. Égoutter sur du papier absorbant et servir aussitôt avec des quartiers de citron."
+      minuteur: 240
+  astuces:
+    - "Avec les mains mouillées, la pâte ne colle plus."
+    - "Une croquette qui éclate, c'est une pâte pas assez froide ou une panure trop fine : ne pas sauter la deuxième couche."
+    - "Les croquettes panées se congèlent crues. Les frire encore surgelées, 5 à 6 min à 175 °C."
+
+chef:
+  temps: { preparation: 120, cuisson: 50, attente: 750 }
+  etapes:
+    - titre: Décortiquer
+      texte: "Décortiquer {entieres} de crevettes en gardant les têtes et les carapaces, et mettre de côté quelques crevettes entières pour le dressage. Compter une bonne heure : c'est le moment de trouver de l'aide."
+    - titre: Torréfier les carapaces
+      texte: "Faire mousser {beurrecarapaces} de beurre dans une casserole et y faire revenir les têtes et les carapaces 5 min à feu vif, en les écrasant avec le fond d'une louche : c'est là qu'est le goût de la crevette."
+      minuteur: 300
+    - titre: Les aromates
+      texte: "Ajouter l'échalote, la carotte, le céleri et l'ail émincés et cuire 3 min. Ajouter le concentré de tomate et remuer encore 1 min."
+      minuteur: 240
+    - titre: Déglacer
+      texte: "Verser le cognac puis {vin} de vin blanc, et laisser réduire presque à sec : moins il reste d'acidité, moins le lait risque de trancher."
+    - titre: Le lait de crevettes
+      texte: "Ajouter {laitinfusion} de lait, le thym et le laurier. Porter juste à frémissement, puis laisser infuser 20 min à feu très doux, sans bouillir."
+      minuteur: 1200
+    - titre: Mixer et filtrer
+      texte: "Retirer le thym et le laurier, mixer 30 secondes au mixeur plongeant, puis filtrer au chinois en pressant fort avec une louche. Il faut {laitcrevettes} de liquide : compléter avec un peu de lait si besoin."
+    - titre: Le roux
+      texte: "Faire tremper {gelatine} de gélatine dans l'eau froide. Dans une casserole à fond épais, faire fondre {beurre} de beurre, ajouter {farine} de farine d'un coup et cuire 2 min en remuant, sans coloration."
+      minuteur: 120
+    - titre: La sauce
+      texte: "Hors du feu, verser le lait de crevettes en trois fois en fouettant vivement. Remettre sur le feu, porter à ébullition sans cesser de fouetter et cuire 3 min : la sauce, très épaisse, doit se détacher des parois."
+      minuteur: 180
+    - titre: Lier et garnir
+      texte: "Hors du feu, ajouter la gélatine essorée et fouetter jusqu'à ce qu'elle fonde. Délayer les jaunes dans la crème et les verser en fouettant vite. Assaisonner de muscade, de cayenne et de quelques gouttes de citron, et ne saler qu'après avoir goûté. Incorporer enfin la chair des crevettes à la spatule, sans l'écraser."
+    - titre: Refroidir
+      texte: "Huiler légèrement un plat, y étaler la pâte sur 3 cm d'épaisseur, filmer au contact et laisser prendre une nuit au frigo."
+    - titre: Façonner
+      texte: "Couper la pâte en rectangles de 6 × 3 cm, environ 75 g, et arrondir les angles entre les paumes mouillées."
+    - titre: Paner deux fois
+      texte: "Mélanger la farine et la fécule. Battre les blancs et l'œuf entier avec l'huile. Mixer le panko en chapelure fine. Passer chaque croquette dans la farine, l'œuf et le panko, puis encore dans l'œuf et le panko : la croûte ne doit avoir aucun point faible. Réserver 30 min au frais."
+      minuteur: 1800
+    - titre: Frire
+      texte: "Chauffer l'huile à 170 °C et frire les croquettes 5 min, trois ou quatre à la fois, jusqu'à ce qu'elles soient bien dorées et brûlantes à cœur. Égoutter sur du papier absorbant."
+      minuteur: 300
+    - titre: Persil frit et service
+      texte: "Frire le persil bien sec 20 secondes dans la même huile, en reculant : ça éclabousse. Saler. Servir aussitôt avec le persil frit, un quartier de citron et les crevettes gardées pour le dressage."
+  astuces:
+    - "Les crevettes grises sont cuites à l'eau de mer dès la pêche : la pâte n'a souvent besoin d'aucun sel."
+    - "Une croquette qui éclate, c'est une pâte pas assez froide, une panure avec un point faible ou une huile trop chaude. Double panure, 30 min de frigo et 170 °C règlent le problème."
+    - "Pour congeler, ranger les croquettes panées crues dans une boîte, avec de la chapelure entre les couches pour qu'elles ne collent pas. Les frire sans les décongeler, 5 à 6 min à 175 °C."
+
+notes:
+  - titre: Le duo
+    texte: "En brasserie, on les sert souvent par deux avec une croquette au fromage : même pâte épaisse, même double panure, seule la garniture change."
+  - titre: Avec ou sans fromage
+    texte: "Beaucoup de recettes familiales ajoutent une poignée de gruyère ou d'emmental râpé dans la pâte : elle se tient mieux, mais le goût de la crevette s'efface un peu. Ici, on s'en passe."
+  - titre: À boire
+    texte: "Un blanc sec et salin : muscadet, chablis, ou un champagne brut à l'apéritif. Côté bière, une gueuze ou une saison."
+
+sources:
+  - titre: "Garnaalkroketten, Dagelijkse Kost (VRT)"
+    url: https://dagelijksekost.vrt.be/gerechten/garnaalkroketten-2/kookmodus
+  - titre: "Garnaalkroketten au fumet maison, Dagelijkse Kost (VRT)"
+    url: https://dagelijksekost.vrt.be/gerechten/garnaalkroketten/kookmodus
+  - titre: "Les croquettes de crevettes à l'ostendaise de Willem Hiele (ELLE Belgique)"
+    url: https://www.elle.be/fr/?p=342817
+
+voirAussi: [croquettes-fromage]
+
+assiette:
+  - role: legume
+    choix: [salade-composee]
+    defaut: [salade-composee]
+  - role: feculent
+    choix: [frites-maison, frites-au-four, friterie]
