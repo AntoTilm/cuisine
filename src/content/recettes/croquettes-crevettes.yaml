@@ -57,24 +57,26 @@ ingredients:
       - { nom: Persil frisé, qte: 1, unite: bouquet, mode: chef, note: à frire }
 
 simple:
-  temps: { preparation: 45, cuisson: 20, attente: 240 }
+  temps: { preparation: 45, cuisson: 20, attente: 270 }
   etapes:
     - "Faire tremper {gelatine} de gélatine dans un bol d'eau froide."
     - texte: "Faire fondre {beurre} de beurre à feu moyen dans une casserole à fond épais. Ajouter {farine} de farine d'un coup et cuire 2 min en remuant, sans coloration : c'est le roux."
       minuteur: 120
     - texte: "Hors du feu, verser petit à petit {lait} de lait et {fumet} de fumet de poisson froids, en fouettant. Remettre sur le feu, porter à ébullition sans cesser de fouetter et cuire 3 min : la sauce doit être très épaisse et se détacher des parois."
       minuteur: 180
-    - "Hors du feu, ajouter la gélatine essorée et fouetter jusqu'à ce qu'elle fonde. Incorporer les jaunes un à un en fouettant vite, puis assaisonner : muscade, cayenne, quelques gouttes de citron. Goûter avant de saler : les crevettes le sont déjà."
+    - "Hors du feu, ajouter la gélatine essorée et fouetter jusqu'à ce qu'elle fonde. Incorporer les jaunes un à un en fouettant vite, puis assaisonner : muscade, cayenne, quelques gouttes de citron. Goûter avant de saler, car les crevettes apportent déjà du sel : la pâte chaude doit paraître juste un peu trop salée, la panure va l'adoucir."
     - "Ajouter {crevettes} de crevettes à la spatule, sans trop mélanger pour ne pas les écraser."
     - "Étaler la pâte sur 3 cm d'épaisseur dans un plat tapissé de film alimentaire, filmer au contact et laisser prendre au frigo au moins 4 h, ou toute la nuit."
     - "Couper la pâte bien froide en rectangles d'environ 6 × 3 cm (75 g) et les rouler en boudins entre les mains mouillées."
-    - "Préparer trois assiettes : la farine ; les blancs et l'œuf entier battus avec l'huile ; la chapelure. Passer chaque croquette dans la farine, l'œuf et la chapelure, puis encore une fois dans l'œuf et la chapelure."
-    - texte: "Frire 4 min à 175 °C, trois ou quatre à la fois. Égoutter sur du papier absorbant et servir aussitôt avec des quartiers de citron."
-      minuteur: 240
+    - "Préparer trois assiettes : la farine ; les blancs et l'œuf entier battus avec l'huile ; la chapelure. Passer chaque croquette dans la farine, l'œuf et la chapelure, puis encore une fois dans l'œuf et la chapelure, sans laisser la pâte apparaître nulle part."
+    - texte: "Mettre les croquettes panées 30 min au congélateur : bien dures, elles n'éclatent pas à la cuisson."
+      minuteur: 1800
+    - texte: "Frire 3 à 4 min à 180 °C, trois ou quatre à la fois, et les sortir dès qu'elles sont bien dorées. Égoutter sur du papier absorbant et servir aussitôt avec des quartiers de citron."
+      minuteur: 210
   astuces:
     - "Avec les mains mouillées, la pâte ne colle plus."
-    - "Une croquette qui éclate, c'est une pâte pas assez froide ou une panure trop fine : ne pas sauter la deuxième couche."
-    - "Les croquettes panées se congèlent crues. Les frire encore surgelées, 5 à 6 min à 175 °C."
+    - "Une croquette qui éclate, c'est un cœur qui bout avant que la croûte soit prise : ne sauter ni la deuxième couche de panure ni le congélateur."
+    - "Les croquettes panées se congèlent crues. Les frire encore surgelées, 4 à 5 min à 180 °C."
 
 chef:
   temps: { preparation: 120, cuisson: 50, attente: 750 }
@@ -101,23 +103,25 @@ chef:
       texte: "Hors du feu, verser le lait de crevettes en trois fois en fouettant vivement. Remettre sur le feu, porter à ébullition sans cesser de fouetter et cuire 3 min : la sauce, très épaisse, doit se détacher des parois."
       minuteur: 180
     - titre: Lier et garnir
-      texte: "Hors du feu, ajouter la gélatine essorée et fouetter jusqu'à ce qu'elle fonde. Délayer les jaunes dans la crème et les verser en fouettant vite. Assaisonner de muscade, de cayenne et de quelques gouttes de citron, et ne saler qu'après avoir goûté. Incorporer enfin la chair des crevettes à la spatule, sans l'écraser."
+      texte: "Hors du feu, ajouter la gélatine essorée et fouetter jusqu'à ce qu'elle fonde. Délayer les jaunes dans la crème et les verser en fouettant vite. Assaisonner de muscade, de cayenne et de quelques gouttes de citron, et ne saler qu'après avoir goûté : la pâte chaude doit paraître juste un peu trop salée. Incorporer enfin la chair des crevettes à la spatule, sans l'écraser."
     - titre: Refroidir
       texte: "Huiler légèrement un plat, y étaler la pâte sur 3 cm d'épaisseur, filmer au contact et laisser prendre une nuit au frigo."
     - titre: Façonner
       texte: "Couper la pâte en rectangles de 6 × 3 cm, environ 75 g, et arrondir les angles entre les paumes mouillées."
     - titre: Paner deux fois
-      texte: "Mélanger la farine et la fécule. Battre les blancs et l'œuf entier avec l'huile. Mixer le panko en chapelure fine. Passer chaque croquette dans la farine, l'œuf et le panko, puis encore dans l'œuf et le panko : la croûte ne doit avoir aucun point faible. Réserver 30 min au frais."
+      texte: "Mélanger la farine et la fécule. Battre les blancs et l'œuf entier avec l'huile. Mixer le panko en chapelure fine. Passer chaque croquette dans la farine, l'œuf et le panko, puis encore dans l'œuf et le panko : la croûte ne doit avoir aucun point faible."
+    - titre: Raffermir au froid
+      texte: "Poser les croquettes panées sur une plaque, sans qu'elles se touchent, et les mettre 30 min au congélateur : bien dures, elles laissent à la croûte le temps de prendre avant que le cœur fonde."
       minuteur: 1800
     - titre: Frire
-      texte: "Chauffer l'huile à 170 °C et frire les croquettes 5 min, trois ou quatre à la fois, jusqu'à ce qu'elles soient bien dorées et brûlantes à cœur. Égoutter sur du papier absorbant."
-      minuteur: 300
+      texte: "Chauffer l'huile à 180 °C et frire les croquettes 3 à 4 min, trois ou quatre à la fois, en les sortant dès qu'elles sont bien dorées : plus longtemps, le cœur se met à bouillir et les fait éclater. Laisser l'huile remonter à 180 °C entre deux fournées, et égoutter sur du papier absorbant."
+      minuteur: 210
     - titre: Persil frit et service
       texte: "Frire le persil bien sec 20 secondes dans la même huile, en reculant : ça éclabousse. Saler. Servir aussitôt avec le persil frit, un quartier de citron et les crevettes gardées pour le dressage."
   astuces:
-    - "Les crevettes grises sont cuites à l'eau de mer dès la pêche : la pâte n'a souvent besoin d'aucun sel."
-    - "Une croquette qui éclate, c'est une pâte pas assez froide, une panure avec un point faible ou une huile trop chaude. Double panure, 30 min de frigo et 170 °C règlent le problème."
-    - "Pour congeler, ranger les croquettes panées crues dans une boîte, avec de la chapelure entre les couches pour qu'elles ne collent pas. Les frire sans les décongeler, 5 à 6 min à 175 °C."
+    - "Les crevettes grises sont cuites à l'eau de mer dès la pêche et salent déjà la pâte : il faut souvent peu de sel en plus, mais il faut goûter."
+    - "Une croquette qui éclate, c'est un cœur qui bout avant que la croûte soit prise. Une panure sans point faible, un passage au congélateur et une friture courte à 180 °C règlent le problème."
+    - "Pour congeler, ranger les croquettes panées crues dans une boîte, avec de la chapelure entre les couches pour qu'elles ne collent pas. Les frire sans les décongeler, 4 à 5 min à 180 °C."
 
 notes:
   - titre: Le duo
