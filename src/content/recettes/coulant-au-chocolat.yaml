@@ -1,0 +1,70 @@
+titre: Coulant au chocolat
+cuisine: francaise
+type: dessert
+resume: "Des petits gâteaux individuels à la croûte fine et au cœur qui coule. La pâte peut se préparer la veille, ou des semaines à l'avance au congélateur, et se cuit en 10 min au dernier moment."
+portions:
+  base: 8
+  unite: coulant
+  pluriel: coulants
+  pas: 2
+  min: 2
+
+ingredients:
+  - groupe: Les coulants
+    items:
+      - { nom: Chocolat noir dessert, qte: 250, unite: g }
+      - { nom: Beurre, qte: 200, unite: g, note: "plus un peu pour les moules" }
+      - { nom: Sucre, qte: 100, unite: g }
+      - { nom: Œuf, qte: 4 }
+      - { nom: Farine, qte: 40, unite: g, note: "plus un peu pour les moules ; ou du cacao" }
+      - { nom: Carré de chocolat noir, qte: 8, mode: chef, note: "pour le cœur, 1 par coulant" }
+  - groupe: Pour servir
+    items:
+      - { nom: Glace à la vanille, optionnel: true, rayon: surgeles }
+      - { nom: Cacao en poudre, optionnel: true, mode: chef }
+
+simple:
+  temps: { preparation: 15, cuisson: 10 }
+  etapes:
+    - "Préchauffer le four à 200 °C (190 °C en chaleur tournante). Beurrer généreusement 8 ramequins, les fariner et tapoter pour retirer l'excédent."
+    - "Faire fondre le chocolat et le beurre au bain-marie, ou au micro-ondes par tranches de 30 s en mélangeant à chaque fois. Lisser et laisser tiédir."
+    - "Fouetter les œufs et le sucre jusqu'à ce que le mélange blanchisse légèrement, sans le faire monter en mousse."
+    - "Verser le chocolat tiède sur les œufs en fouettant, puis incorporer la farine tamisée à la maryse, juste jusqu'à ce qu'il n'y ait plus de grumeaux."
+    - "Remplir les ramequins aux trois quarts."
+    - texte: "Cuire 9 à 11 min : les bords sont pris et le centre tremble encore."
+      minuteur: 600
+    - texte: "Laisser reposer 1 min, passer une lame le long du bord et démouler sur l'assiette. Servir tout de suite, avec une boule de glace à la vanille."
+      minuteur: 60
+  astuces:
+    - "Préparer à l'avance : remplir les ramequins, filmer et garder au frais jusqu'à 24 h. Les cuire à la sortie du frigo, 1 à 2 min de plus."
+    - "Au congélateur, les coulants crus se gardent 1 à 2 mois. Les cuire encore congelés, sans les décongeler, 5 à 8 min de plus."
+    - "Cuits à l'avance puis réchauffés, ils perdent leur cœur coulant : mieux vaut cuire au dernier moment."
+
+chef:
+  temps: { preparation: 20, cuisson: 11, attente: 60 }
+  etapes:
+    - titre: Les moules
+      texte: "Beurrer les ramequins au pinceau, en remontant bien sur les bords, puis les poudrer de farine ou de cacao et tapoter l'excédent. Les garder au frais pendant la préparation de la pâte : le beurre fige et le démoulage est net."
+    - titre: L'appareil
+      texte: "Faire fondre le chocolat et le beurre au bain-marie, lisser, puis laisser redescendre vers 40 °C. Fouetter les œufs et le sucre juste jusqu'à ce qu'ils blanchissent : trop d'air ferait gonfler puis retomber les coulants."
+    - texte: "Verser le chocolat sur les œufs en fouettant, puis incorporer la farine tamisée à la maryse."
+    - titre: Le garnissage
+      texte: "Remplir les ramequins à moitié, enfoncer un carré de chocolat au centre de chacun, puis couvrir de pâte jusqu'aux trois quarts. Le carré fond à la cuisson et garantit le cœur coulant."
+    - titre: Le repos
+      texte: "Filmer et laisser au moins 1 h au frais : froide, la pâte cuit à l'extérieur avant que le cœur ne chauffe. Jusqu'à 24 h au frais, ou 1 à 2 mois au congélateur."
+      minuteur: 3600
+    - titre: La cuisson
+      texte: "Préchauffer le four à 200 °C. Enfourner les coulants à la sortie du frigo 10 à 12 min, ou encore congelés 15 à 18 min : les bords sont pris, le centre est bombé et tremble encore."
+      minuteur: 660
+    - titre: Le service
+      texte: "Laisser reposer 1 min, passer une lame fine le long du bord et retourner sur une assiette chaude. Un voile de cacao, une quenelle de glace à la vanille, et servir aussitôt."
+      minuteur: 60
+  astuces:
+    - "Faire d'abord un coulant d'essai pour caler le temps de cuisson sur son four et ses ramequins, surtout depuis le congélateur."
+    - "Des ramequins en métal ou en silicone cuisent plus vite que la porcelaine : retirer 1 à 2 min."
+
+notes:
+  - titre: Les quantités de la vidéo
+    texte: "La vidéo « Coulant au chocolat express » se contredit : la carte à l'écran indique 200 g de beurre et 40 g de farine, la voix 150 g de beurre et 2 c. à soupe de farine (environ 20 g). La recette suit la carte. Avec moins de farine et de beurre, le cœur coule davantage mais le coulant est plus fragile au démoulage."
+
+voirAussi: [fondant-au-chocolat, moelleux-au-chocolat]
