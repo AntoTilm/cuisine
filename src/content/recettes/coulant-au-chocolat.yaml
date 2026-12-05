@@ -12,12 +12,12 @@ portions:
 ingredients:
   - groupe: Les coulants
     items:
-      - { nom: Chocolat noir dessert, qte: 375, unite: g, note: "50 à 60 % de cacao" }
-      - { nom: Beurre, qte: 300, unite: g, note: "plus un peu pour les moules" }
-      - { nom: Sucre, qte: 150, unite: g }
-      - { nom: Œuf, qte: 6 }
-      - { nom: Farine, qte: 60, unite: g, note: "plus un peu pour les moules ; ou du cacao" }
-      - { nom: Carré de chocolat noir, qte: 8, mode: chef, note: "pour le cœur, 2 par coulant" }
+      - { nom: Chocolat noir dessert, qte: 310, unite: g, note: "50 à 60 % de cacao" }
+      - { nom: Beurre, qte: 250, unite: g, note: "plus un peu pour les moules" }
+      - { nom: Sucre, qte: 125, unite: g }
+      - { nom: Œuf, qte: 5 }
+      - { nom: Farine, qte: 50, unite: g, note: "plus un peu pour les moules ; ou du cacao" }
+      - { nom: Carré de chocolat noir, qte: 4, mode: chef, note: "pour le cœur, 1 par coulant" }
   - groupe: Pour servir
     items:
       - { nom: Glace à la vanille, optionnel: true, rayon: surgeles }
@@ -31,8 +31,8 @@ simple:
     - "Fouetter les œufs et le sucre jusqu'à ce que le mélange blanchisse légèrement, sans le faire monter en mousse."
     - "Verser le chocolat tiède sur les œufs en fouettant, puis incorporer la farine tamisée à la maryse, juste jusqu'à ce qu'il n'y ait plus de grumeaux."
     - "Remplir les ramequins aux trois quarts."
-    - texte: "Cuire 12 à 15 min : les bords sont pris et le centre tremble encore."
-      minuteur: 780
+    - texte: "Cuire 10 à 12 min : les bords sont pris et le centre tremble encore."
+      minuteur: 660
     - texte: "Laisser reposer 1 min, passer une lame le long du bord et démouler sur l'assiette. Servir tout de suite, avec une boule de glace à la vanille."
       minuteur: 60
   astuces:
@@ -49,13 +49,13 @@ chef:
       texte: "Faire fondre le chocolat et le beurre au bain-marie, lisser, puis laisser redescendre vers 40 °C. Fouetter les œufs et le sucre juste jusqu'à ce qu'ils blanchissent : trop d'air ferait gonfler puis retomber les coulants."
     - texte: "Verser le chocolat sur les œufs en fouettant, puis incorporer la farine tamisée à la maryse."
     - titre: Le garnissage
-      texte: "Remplir les ramequins à moitié, enfoncer deux carrés de chocolat au centre de chacun, puis couvrir de pâte jusqu'aux trois quarts. Le chocolat fond à la cuisson et garantit le cœur coulant."
+      texte: "Remplir les ramequins à moitié, enfoncer un carré de chocolat au centre de chacun, puis couvrir de pâte jusqu'aux trois quarts. Le chocolat fond à la cuisson et garantit le cœur coulant."
     - titre: Le repos
       texte: "Filmer et laisser au moins 1 h au frais : froide, la pâte cuit à l'extérieur avant que le cœur ne chauffe. Jusqu'à 24 h au frais, ou 1 à 2 mois au congélateur."
       minuteur: 3600
     - titre: La cuisson
-      texte: "Préchauffer le four à 200 °C. Enfourner les coulants à la sortie du frigo 13 à 16 min, ou encore congelés 18 à 22 min : les bords sont pris, le centre est bombé et tremble encore."
-      minuteur: 840
+      texte: "Préchauffer le four à 200 °C. Enfourner les coulants à la sortie du frigo 11 à 13 min, ou encore congelés 16 à 20 min : les bords sont pris, le centre est bombé et tremble encore."
+      minuteur: 720
     - titre: Le service
       texte: "Laisser reposer 1 min, passer une lame fine le long du bord et retourner sur une assiette chaude. Un voile de cacao, une quenelle de glace à la vanille, et servir aussitôt."
       minuteur: 60
@@ -65,6 +65,6 @@ chef:
 
 notes:
   - titre: Les quantités de la vidéo
-    texte: "La vidéo « Coulant au chocolat express » se contredit : la carte à l'écran indique 200 g de beurre et 40 g de farine, la voix 150 g de beurre et 2 c. à soupe de farine (environ 20 g). La recette suit la carte, multipliée par 1,5 pour remplir aux trois quarts 4 grands ramequins d'environ 25 cl (la quantité de la carte les remplit à moitié). Avec moins de farine et de beurre, le cœur coule davantage mais le coulant est plus fragile au démoulage."
+    texte: "La vidéo « Coulant au chocolat express » se contredit : la carte à l'écran indique 200 g de beurre et 40 g de farine, la voix 150 g de beurre et 2 c. à soupe de farine (environ 20 g). La recette suit la carte, augmentée de 25 % pour bien remplir 4 grands ramequins d'environ 25 cl. Avec moins de farine et de beurre, le cœur coule davantage mais le coulant est plus fragile au démoulage."
 
 voirAussi: [fondant-au-chocolat, moelleux-au-chocolat]
