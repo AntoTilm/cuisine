@@ -1,0 +1,95 @@
+titre: Confit de canard et pommes de terre rôties
+cuisine: francaise
+origine: Sud-Ouest
+type: plat
+saison: hiver
+resume: "Des cuisses confites en bocal à la peau croustillante, des pommes de terre farineuses rôties dans leur graisse jusqu'à craquer sous la dent, et une salade bien vinaigrée pour couper le gras."
+portions:
+  base: 2
+
+ingredients:
+  - groupe: Le canard
+    items:
+      - { nom: Cuisses de canard confites, qte: 2, note: "en bocal ou en boîte, avec leur graisse", rayon: epicerie }
+  - groupe: Les pommes de terre
+    items:
+      - { nom: Pommes de terre à chair farineuse, qte: 700, unite: g, note: "Bintje ou autre farineuse" }
+      - { nom: Graisse de canard, qte: 3, unite: cs, note: "celle du bocal", maison: true, cle: graisse }
+      - { nom: Bicarbonate de soude, qte: 0.5, unite: cc, mode: chef, note: "pour l'eau de cuisson" }
+      - { nom: Ail, qte: 2, unite: gousse }
+      - { nom: Persil plat, qte: 0.5, unite: botte }
+      - { nom: Gros sel, note: "pour l'eau" }
+      - { nom: Fleur de sel }
+      - { nom: Poivre }
+  - groupe: La salade
+    items:
+      - { nom: Salade verte, qte: 0.5, note: "frisée, scarole ou laitue" }
+      - { nom: Moutarde de Dijon, qte: 1, unite: cc }
+      - { nom: Vinaigre de vin rouge, qte: 1, unite: cs, note: "ou de xérès" }
+      - { nom: Huile de noix, qte: 3, unite: cs, note: "ou huile de tournesol" }
+      - { nom: Échalote, qte: 1, mode: chef }
+      - { nom: Cerneaux de noix, qte: 30, unite: g, mode: chef, optionnel: true }
+      - { nom: Sel }
+      - { nom: Poivre }
+
+simple:
+  temps: { preparation: 15, cuisson: 60 }
+  etapes:
+    - texte: "Préchauffer le four à 200 °C. Plonger le bocal fermé dans une casserole d'eau chaude pendant 10 min : la graisse fond et les cuisses sortent entières au lieu de se déchirer."
+      minuteur: 600
+    - "Éplucher les pommes de terre et les couper en gros morceaux de 4 à 5 cm. Les mettre dans une casserole d'eau froide bien salée au gros sel et porter à ébullition."
+    - "Sortir les cuisses du bocal, gratter l'excès de graisse et les réserver. Verser {graisse} de graisse dans un plat assez grand pour étaler les pommes de terre en une seule couche, et le glisser dans le four pour qu'elle chauffe."
+    - texte: "Cuire les pommes de terre 8 à 10 min à partir de l'ébullition : la pointe d'un couteau doit entrer facilement et les bords commencer à s'effriter."
+      minuteur: 540
+    - texte: "Égoutter et laisser fumer 2 min dans la passoire. Remettre dans la casserole, couvrir et secouer vivement pour abîmer les bords : c'est ce qui fera le croustillant."
+      minuteur: 120
+    - texte: "Sortir le plat et y verser les pommes de terre avec précaution, la graisse grésille. Les retourner pour bien les enrober, les étaler en une seule couche et enfourner pour 25 min."
+      minuteur: 1500
+    - texte: "Retourner les pommes de terre. Poser les cuisses peau vers le haut dans un autre plat et les enfourner à côté 20 à 25 min, jusqu'à ce que la peau soit dorée."
+      minuteur: 1320
+    - "Pendant ce temps, hacher finement l'ail et le persil. Laver et essorer la salade. Dans le fond du saladier, mélanger la moutarde, le vinaigre, le sel et le poivre, puis l'huile en fouettant."
+    - texte: "Si la peau du canard n'est pas assez croustillante, passer les cuisses 2 à 3 min sous le gril en surveillant : elle brûle vite."
+      minuteur: 150
+    - "À la sortie du four, mélanger les pommes de terre avec l'ail et le persil (la chaleur suffit à cuire l'ail sans le brûler), saler à la fleur de sel et poivrer. Mélanger la salade avec la vinaigrette au dernier moment et servir."
+  astuces:
+    - "Les pommes de terre farineuses sont les meilleures pour rôtir : leurs bords abîmés deviennent une croûte qui craque. À la poêle, elles s'effriteraient."
+    - "Ne pas saler le canard : le confit l'est déjà."
+    - "Garder la graisse qui reste au frigo, dans un bocal propre : elle se conserve plusieurs semaines et fait des pommes de terre sautées remarquables."
+
+chef:
+  temps: { preparation: 20, cuisson: 65 }
+  etapes:
+    - titre: Le bocal
+      texte: "Préchauffer le four à 200 °C, chaleur tournante. Plonger le bocal fermé dans une casserole d'eau chaude 10 min pour liquéfier la graisse, puis sortir les cuisses sans les abîmer, gratter l'excès de graisse et les réserver."
+      minuteur: 600
+    - titre: Blanchir
+      texte: "Éplucher les pommes de terre et les tailler en morceaux irréguliers de 4 à 5 cm. Les mettre dans une eau froide bien salée avec le bicarbonate, porter à ébullition et cuire 8 à 10 min, jusqu'à ce que les bords s'effritent. Pendant ce temps, faire chauffer {graisse} de graisse dans un grand plat au four."
+      minuteur: 540
+    - titre: Rainurer
+      texte: "Égoutter, laisser fumer 2 à 3 min, puis remettre dans la casserole, couvrir et secouer vivement : la surface doit se couvrir d'une fine purée, qui deviendra la croûte."
+      minuteur: 180
+    - titre: Rôtir
+      texte: "Verser les pommes de terre dans la graisse brûlante, les retourner pour bien les enrober et les étaler en une seule couche, sans les serrer. Enfourner 20 min, puis les retourner une à une."
+      minuteur: 1200
+    - titre: La peau du canard
+      texte: "Juste après avoir retourné les pommes de terre, poser les cuisses côté peau dans une poêle froide, sans matière grasse. Chauffer à feu moyen-doux et laisser 10 à 12 min sans y toucher : la graisse fond doucement et la peau devient fine et croustillante."
+      minuteur: 660
+    - titre: Finir au four
+      texte: "Retourner les cuisses peau vers le haut dans un plat et les glisser 10 min au four à côté des pommes de terre pour les réchauffer à cœur. Les pommes de terre doivent être dorées et craquantes sur toutes les faces."
+      minuteur: 600
+    - titre: La salade
+      texte: "Ciseler l'échalote et la laisser 5 min dans le vinaigre avec le sel : elle s'adoucit. Ajouter la moutarde, puis l'huile de noix en filet en fouettant, et poivrer. Torréfier les cerneaux de noix 3 min à sec dans une poêle et les concasser. Laver et bien essorer la salade."
+    - titre: Persillade et service
+      texte: "Hacher finement l'ail et le persil. À la sortie du four, les mélanger aux pommes de terre brûlantes avec la fleur de sel et le poivre. Mélanger la salade avec la vinaigrette au dernier moment, parsemer de noix et servir avec les cuisses."
+  astuces:
+    - "Le bicarbonate rend l'eau légèrement basique : la surface des pommes de terre se défait davantage et forme, une fois secouée, une pâte fine qui devient très craquante au four."
+    - "Peau dans une poêle froide : la graisse sous la peau a le temps de fondre avant que la peau ne colore. À feu vif, elle brûle avant d'être croustillante."
+    - "L'ail haché brûle en quelques minutes à 200 °C dans la graisse. Ajouté à la sortie du four, il cuit juste assez et garde son parfum."
+
+notes:
+  - titre: Avec les restes
+    texte: "Effilocher le canard qui reste, le faire revenir avec une échalote et le couvrir de purée de pommes de terre farineuses : c'est un parmentier de canard. Même méthode que le hachis parmentier, avec le canard à la place de la viande."
+  - titre: À boire
+    texte: "Un rouge du Sud-Ouest : Madiran, Cahors ou Marcillac."
+
+voirAussi: [hachis-parmentier]
