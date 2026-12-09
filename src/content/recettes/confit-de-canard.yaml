@@ -18,7 +18,7 @@ ingredients:
       - { nom: Bicarbonate de soude, qte: 0.5, unite: cc, mode: chef, note: "pour l'eau de cuisson" }
       - { nom: Ail, qte: 2, unite: gousse }
       - { nom: Persil plat, qte: 0.5, unite: botte }
-      - { nom: Gros sel, note: "pour l'eau" }
+      - { nom: Sel fin, qte: 1, unite: cc, cle: sel, note: "au moment de secouer les pommes de terre" }
       - { nom: Fleur de sel }
       - { nom: Poivre }
   - groupe: La salade
@@ -37,11 +37,11 @@ simple:
   etapes:
     - texte: "Préchauffer le four à 200 °C. Plonger le bocal fermé dans une casserole d'eau chaude pendant 10 min : la graisse fond et les cuisses sortent entières au lieu de se déchirer."
       minuteur: 600
-    - "Éplucher les pommes de terre et les couper en gros morceaux de 4 à 5 cm. Les mettre dans une casserole d'eau froide bien salée au gros sel et porter à ébullition."
+    - "Éplucher les pommes de terre et les couper en gros morceaux de 4 à 5 cm. Les mettre dans une casserole d'eau froide, sans sel, et porter à ébullition."
     - "Sortir les cuisses du bocal, gratter l'excès de graisse et les réserver. Verser {graisse} de graisse dans un plat assez grand pour étaler les pommes de terre en une seule couche, et le glisser dans le four pour qu'elle chauffe."
     - texte: "Cuire les pommes de terre 8 à 10 min à partir de l'ébullition : la pointe d'un couteau doit entrer facilement et les bords commencer à s'effriter."
       minuteur: 540
-    - texte: "Égoutter et laisser fumer 2 min dans la passoire. Remettre dans la casserole, couvrir et secouer vivement pour abîmer les bords : c'est ce qui fera le croustillant."
+    - texte: "Égoutter et laisser fumer 2 min dans la passoire. Remettre dans la casserole, couvrir et secouer vivement pour abîmer les bords : c'est ce qui fera le croustillant. Saupoudrer {sel} de sel fin et secouer encore une fois : sur cette surface molle, le sel accroche et cuit avec la croûte."
       minuteur: 120
     - texte: "Sortir le plat et y verser les pommes de terre avec précaution, la graisse grésille. Les retourner dans la graisse pour bien les enrober, les étaler en une seule couche, puis enfourner et lancer le minuteur de 45 min : c'est la cuisson totale des pommes de terre."
       minuteur: 2700
@@ -49,7 +49,7 @@ simple:
     - "Pendant ce temps, hacher finement l'ail et le persil. Laver et essorer la salade. Dans le fond du saladier, mélanger la moutarde, le vinaigre, le sel et le poivre, puis l'huile en fouettant."
     - texte: "Si la peau du canard n'est pas assez croustillante, passer les cuisses 2 à 3 min sous le gril en surveillant : elle brûle vite."
       minuteur: 150
-    - "À la sortie du four, mélanger les pommes de terre avec l'ail et le persil (la chaleur suffit à cuire l'ail sans le brûler), saler à la fleur de sel et poivrer. Mélanger la salade avec la vinaigrette au dernier moment et servir."
+    - "À la sortie du four, mélanger les pommes de terre avec l'ail et le persil (la chaleur suffit à cuire l'ail sans le brûler) et poivrer. Goûter et rectifier avec un peu de fleur de sel écrasée entre les doigts : la graisse encore brillante l'aide à accrocher. Mélanger la salade avec la vinaigrette au dernier moment et servir."
   astuces:
     - "Les pommes de terre farineuses sont les meilleures pour rôtir : leurs bords abîmés deviennent une croûte qui craque. À la poêle, elles s'effriteraient."
     - "Ne pas saler le canard : le confit l'est déjà."
@@ -62,12 +62,12 @@ chef:
       texte: "Préchauffer le four à 200 °C, chaleur tournante. Plonger le bocal fermé dans une casserole d'eau chaude 10 min pour liquéfier la graisse, puis sortir les cuisses sans les abîmer, gratter l'excès de graisse et les réserver."
       minuteur: 600
     - titre: Blanchir
-      texte: "Éplucher les pommes de terre et les tailler en morceaux irréguliers de 4 à 5 cm. Les mettre dans une eau froide bien salée avec le bicarbonate, porter à ébullition et cuire 8 à 10 min, jusqu'à ce que les bords s'effritent."
+      texte: "Éplucher les pommes de terre et les tailler en morceaux irréguliers de 4 à 5 cm. Les mettre dans une eau froide, sans sel, avec le bicarbonate, porter à ébullition et cuire 8 à 10 min, jusqu'à ce que les bords s'effritent."
       minuteur: 540
     - titre: Chauffer la graisse
       texte: "Pendant que les pommes de terre cuisent, verser {graisse} de graisse dans un grand plat, assez large pour les étaler en une seule couche, et le mettre au four pour que la graisse soit brûlante."
     - titre: Rainurer
-      texte: "Égoutter, laisser fumer 2 à 3 min, puis remettre dans la casserole, couvrir et secouer vivement : la surface doit se couvrir d'une fine purée, qui deviendra la croûte."
+      texte: "Égoutter, laisser fumer 2 à 3 min, puis remettre dans la casserole, couvrir et secouer vivement : la surface doit se couvrir d'une fine purée, qui deviendra la croûte. Saupoudrer {sel} de sel fin et secouer encore une fois : le sel accroche à cette purée et cuit avec la croûte."
       minuteur: 180
     - titre: Rôtir (40 min en tout)
       texte: "Sortir du four le plat de graisse chaude et y verser les pommes de terre avec précaution, la graisse grésille. Les retourner dans la graisse pour bien les enrober, les étaler en une seule couche sans les serrer, puis enfourner et lancer le minuteur de 40 min : c'est la cuisson totale des pommes de terre."
@@ -83,7 +83,7 @@ chef:
     - titre: La salade
       texte: "Ciseler l'échalote et la laisser 5 min dans le vinaigre avec le sel : elle s'adoucit. Ajouter la moutarde, puis l'huile de noix en filet en fouettant, et poivrer. Torréfier les cerneaux de noix 3 min à sec dans une poêle et les concasser. Laver et bien essorer la salade."
     - titre: Persillade et service
-      texte: "Hacher finement l'ail et le persil. À la sortie du four, les mélanger aux pommes de terre brûlantes avec la fleur de sel et le poivre. Mélanger la salade avec la vinaigrette au dernier moment, parsemer de noix et servir avec les cuisses."
+      texte: "Hacher finement l'ail et le persil. À la sortie du four, les mélanger aux pommes de terre brûlantes avec le poivre. Goûter et rectifier avec un peu de fleur de sel écrasée entre les doigts : la graisse encore brillante l'aide à accrocher. Mélanger la salade avec la vinaigrette au dernier moment, parsemer de noix et servir avec les cuisses."
   astuces:
     - "Le bicarbonate rend l'eau légèrement basique : la surface des pommes de terre se défait davantage et forme, une fois secouée, une pâte fine qui devient très craquante au four."
     - "Feu moyen-doux et un fond de graisse : la graisse sous la peau a le temps de fondre avant que la peau ne colore, et elle ne colle pas. À feu vif, la peau brûle avant d'être croustillante."
