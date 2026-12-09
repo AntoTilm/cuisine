@@ -73,17 +73,21 @@ chef:
       texte: "Sortir du four le plat de graisse chaude et y verser les pommes de terre avec précaution, la graisse grésille. Les retourner dans la graisse pour bien les enrober, les étaler en une seule couche sans les serrer, puis enfourner et lancer le minuteur de 40 min : c'est la cuisson totale des pommes de terre."
       minuteur: 2400
     - titre: Quand il reste 20 min
-      texte: "Sortir le plat, retourner les pommes de terre une à une à la spatule et remettre au four. Au même moment, poser les cuisses côté peau dans une poêle froide, sans matière grasse, à feu moyen-doux, et les laisser 10 min sans y toucher : la graisse fond doucement et la peau devient fine et croustillante."
+      texte: "Sortir le plat, retourner les pommes de terre une à une à la spatule et remettre au four."
+    - titre: La peau du canard
+      texte: "Au même moment, mettre 1 c. à soupe de graisse du bocal dans une poêle, de préférence antiadhésive, et y poser les cuisses côté peau (le côté arrondi et lisse). Chauffer à feu moyen-doux et ne plus y toucher : la graisse fond doucement, la peau croustille et se décolle d'elle-même."
       minuteur: 600
-    - titre: Quand il reste 10 min
-      texte: "Mettre les cuisses peau vers le haut dans un autre plat et les glisser au four à côté des pommes de terre pour les réchauffer à cœur. Quand le minuteur de 40 min sonne, tout est prêt. Si les pommes de terre ne sont pas dorées partout, les laisser 5 min de plus."
+    - titre: Finir au four
+      texte: "Glisser une spatule bien à plat sous chaque cuisse et la retourner peau vers le haut, sans la soulever plus que nécessaire : la chair confite se défait facilement. Mettre la poêle directement au four à côté des pommes de terre (si son manche le supporte, sinon faire glisser les cuisses dans un plat). Quand les deux minuteurs ont sonné, tout est prêt. Si les pommes de terre ne sont pas dorées partout, les laisser 5 min de plus."
+      minuteur: 600
     - titre: La salade
       texte: "Ciseler l'échalote et la laisser 5 min dans le vinaigre avec le sel : elle s'adoucit. Ajouter la moutarde, puis l'huile de noix en filet en fouettant, et poivrer. Torréfier les cerneaux de noix 3 min à sec dans une poêle et les concasser. Laver et bien essorer la salade."
     - titre: Persillade et service
       texte: "Hacher finement l'ail et le persil. À la sortie du four, les mélanger aux pommes de terre brûlantes avec la fleur de sel et le poivre. Mélanger la salade avec la vinaigrette au dernier moment, parsemer de noix et servir avec les cuisses."
   astuces:
     - "Le bicarbonate rend l'eau légèrement basique : la surface des pommes de terre se défait davantage et forme, une fois secouée, une pâte fine qui devient très craquante au four."
-    - "Peau dans une poêle froide : la graisse sous la peau a le temps de fondre avant que la peau ne colore. À feu vif, elle brûle avant d'être croustillante."
+    - "Feu moyen-doux et un fond de graisse : la graisse sous la peau a le temps de fondre avant que la peau ne colore, et elle ne colle pas. À feu vif, la peau brûle avant d'être croustillante."
+    - "Ne pas bouger les cuisses dans la poêle : une peau qui colle encore n'est pas prête. On ne les retourne qu'une fois, juste avant le four."
     - "L'ail haché brûle en quelques minutes à 200 °C dans la graisse. Ajouté à la sortie du four, il cuit juste assez et garde son parfum."
 
 notes:
