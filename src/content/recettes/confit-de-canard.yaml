@@ -43,10 +43,9 @@ simple:
       minuteur: 540
     - texte: "Égoutter et laisser fumer 2 min dans la passoire. Remettre dans la casserole, couvrir et secouer vivement pour abîmer les bords : c'est ce qui fera le croustillant."
       minuteur: 120
-    - texte: "Sortir le plat et y verser les pommes de terre avec précaution, la graisse grésille. Les retourner pour bien les enrober, les étaler en une seule couche et enfourner pour 25 min."
-      minuteur: 1500
-    - texte: "Retourner les pommes de terre. Poser les cuisses peau vers le haut dans un autre plat et les enfourner à côté 20 à 25 min, jusqu'à ce que la peau soit dorée."
-      minuteur: 1320
+    - texte: "Sortir le plat et y verser les pommes de terre avec précaution, la graisse grésille. Les retourner dans la graisse pour bien les enrober, les étaler en une seule couche, puis enfourner et lancer le minuteur de 45 min : c'est la cuisson totale des pommes de terre."
+      minuteur: 2700
+    - "Quand il reste 20 min au minuteur : retourner les pommes de terre, poser les cuisses peau vers le haut dans un autre plat et les enfourner à côté. Tout sera prêt en même temps."
     - "Pendant ce temps, hacher finement l'ail et le persil. Laver et essorer la salade. Dans le fond du saladier, mélanger la moutarde, le vinaigre, le sel et le poivre, puis l'huile en fouettant."
     - texte: "Si la peau du canard n'est pas assez croustillante, passer les cuisses 2 à 3 min sous le gril en surveillant : elle brûle vite."
       minuteur: 150
@@ -70,17 +69,14 @@ chef:
     - titre: Rainurer
       texte: "Égoutter, laisser fumer 2 à 3 min, puis remettre dans la casserole, couvrir et secouer vivement : la surface doit se couvrir d'une fine purée, qui deviendra la croûte."
       minuteur: 180
-    - titre: Rôtir
-      texte: "Sortir du four le plat de graisse chaude et y verser les pommes de terre avec précaution, la graisse grésille. Les retourner dans la graisse pour bien les enrober, les étaler en une seule couche sans les serrer, puis enfourner."
-      minuteur: 1200
-    - titre: Retourner
-      texte: "Sortir le plat, retourner les pommes de terre une à une à la spatule et remettre au four."
-    - titre: La peau du canard
-      texte: "Juste après avoir retourné les pommes de terre, poser les cuisses côté peau dans une poêle froide, sans matière grasse. Chauffer à feu moyen-doux et laisser 10 à 12 min sans y toucher : la graisse fond doucement et la peau devient fine et croustillante."
-      minuteur: 660
-    - titre: Finir au four
-      texte: "Retourner les cuisses peau vers le haut dans un plat et les glisser 10 min au four à côté des pommes de terre pour les réchauffer à cœur. Les pommes de terre doivent être dorées et craquantes sur toutes les faces."
+    - titre: Rôtir (40 min en tout)
+      texte: "Sortir du four le plat de graisse chaude et y verser les pommes de terre avec précaution, la graisse grésille. Les retourner dans la graisse pour bien les enrober, les étaler en une seule couche sans les serrer, puis enfourner et lancer le minuteur de 40 min : c'est la cuisson totale des pommes de terre."
+      minuteur: 2400
+    - titre: Quand il reste 20 min
+      texte: "Sortir le plat, retourner les pommes de terre une à une à la spatule et remettre au four. Au même moment, poser les cuisses côté peau dans une poêle froide, sans matière grasse, à feu moyen-doux, et les laisser 10 min sans y toucher : la graisse fond doucement et la peau devient fine et croustillante."
       minuteur: 600
+    - titre: Quand il reste 10 min
+      texte: "Mettre les cuisses peau vers le haut dans un autre plat et les glisser au four à côté des pommes de terre pour les réchauffer à cœur. Quand le minuteur de 40 min sonne, tout est prêt. Si les pommes de terre ne sont pas dorées partout, les laisser 5 min de plus."
     - titre: La salade
       texte: "Ciseler l'échalote et la laisser 5 min dans le vinaigre avec le sel : elle s'adoucit. Ajouter la moutarde, puis l'huile de noix en filet en fouettant, et poivrer. Torréfier les cerneaux de noix 3 min à sec dans une poêle et les concasser. Laver et bien essorer la salade."
     - titre: Persillade et service
