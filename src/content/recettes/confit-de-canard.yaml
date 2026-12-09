@@ -63,14 +63,18 @@ chef:
       texte: "Préchauffer le four à 200 °C, chaleur tournante. Plonger le bocal fermé dans une casserole d'eau chaude 10 min pour liquéfier la graisse, puis sortir les cuisses sans les abîmer, gratter l'excès de graisse et les réserver."
       minuteur: 600
     - titre: Blanchir
-      texte: "Éplucher les pommes de terre et les tailler en morceaux irréguliers de 4 à 5 cm. Les mettre dans une eau froide bien salée avec le bicarbonate, porter à ébullition et cuire 8 à 10 min, jusqu'à ce que les bords s'effritent. Pendant ce temps, faire chauffer {graisse} de graisse dans un grand plat au four."
+      texte: "Éplucher les pommes de terre et les tailler en morceaux irréguliers de 4 à 5 cm. Les mettre dans une eau froide bien salée avec le bicarbonate, porter à ébullition et cuire 8 à 10 min, jusqu'à ce que les bords s'effritent."
       minuteur: 540
+    - titre: Chauffer la graisse
+      texte: "Pendant que les pommes de terre cuisent, verser {graisse} de graisse dans un grand plat, assez large pour les étaler en une seule couche, et le mettre au four pour que la graisse soit brûlante."
     - titre: Rainurer
       texte: "Égoutter, laisser fumer 2 à 3 min, puis remettre dans la casserole, couvrir et secouer vivement : la surface doit se couvrir d'une fine purée, qui deviendra la croûte."
       minuteur: 180
     - titre: Rôtir
-      texte: "Verser les pommes de terre dans la graisse brûlante, les retourner pour bien les enrober et les étaler en une seule couche, sans les serrer. Enfourner 20 min, puis les retourner une à une."
+      texte: "Sortir du four le plat de graisse chaude et y verser les pommes de terre avec précaution, la graisse grésille. Les retourner dans la graisse pour bien les enrober, les étaler en une seule couche sans les serrer, puis enfourner."
       minuteur: 1200
+    - titre: Retourner
+      texte: "Sortir le plat, retourner les pommes de terre une à une à la spatule et remettre au four."
     - titre: La peau du canard
       texte: "Juste après avoir retourné les pommes de terre, poser les cuisses côté peau dans une poêle froide, sans matière grasse. Chauffer à feu moyen-doux et laisser 10 à 12 min sans y toucher : la graisse fond doucement et la peau devient fine et croustillante."
       minuteur: 660
