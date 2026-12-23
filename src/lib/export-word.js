@@ -6,6 +6,7 @@ import {
 import { CUISINES, TYPES, SAISONS } from '../data/cuisines.js';
 import { formater, formaterDuree } from './quantites.js';
 import { textesCalcul } from './entrecote.js';
+import { ROLES, HORS_RECETTE } from './assiette.js';
 
 const POLICE = 'Georgia';
 const BORDEAUX = '6E1B29';
@@ -98,6 +99,10 @@ function recette(entree, toutes, saut = true) {
         else out.push(p(lignes.join(' ')));
       }
     }
+  }
+  if (r.comprend?.length) out.push(p(`Déjà dans la recette : ${r.comprend.map((c) => c.nom).join(', ')}`));
+  for (const g of r.assiette ?? []) {
+    out.push(p(`${g.titre ?? ROLES[g.role].titre} au choix : ${g.choix.map((s) => HORS_RECETTE[s]?.titre ?? nom(s)).join(', ')}`));
   }
   if (r.servirAvec?.length) out.push(p(`Servir avec : ${r.servirAvec.map(nom).join(', ')}`));
   if (r.voirAussi?.length) out.push(p(`Voir aussi : ${r.voirAussi.map(nom).join(', ')}`));

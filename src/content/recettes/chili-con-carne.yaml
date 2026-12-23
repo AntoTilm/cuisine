@@ -80,5 +80,11 @@ chef:
 
 assiette:
   - role: feculent
-    choix: [riz-blanc]
+    choix: [riz-blanc, riz-rouge-mexicain, potatoes-au-four]
     defaut: [riz-blanc]
+  - role: legume
+    choix: [mais-grille, coleslaw, salade-verte]
+  - role: sauce
+    choix: [guacamole]
+  - role: autre
+    choix: [oignons-rouges-pickles]

@@ -76,3 +76,7 @@ chef:
       texte: "Griller les merguez. Dresser la semoule en dôme, les viandes et les légumes autour, le bouillon en soupière, la harissa délayée dans un bol de bouillon, et les raisins secs gonflés dans un peu de bouillon."
   astuces:
     - "Pas de couscoussier : un grand panier vapeur ou une passoire posée sur la marmite, avec un linge humide pour bien sceller les bords."
+
+comprend:
+  - { nom: "Semoule", recette: semoule }
+  - { nom: "Légumes du bouillon" }

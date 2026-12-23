@@ -55,3 +55,7 @@ sources:
     url: https://cookingwithmorgane.com/en/recipe/chicken-pineapple-fried-rice.html
 
 voirAussi: [riz-cantonais, poulet-ananas]
+
+assiette:
+  - role: legume
+    choix: [concombre-ecrase, pak-choi-ail-huitre, salade-concombre-wakame]

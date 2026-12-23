@@ -81,3 +81,6 @@ sources:
   - titre: "Vietnamese Pork Bun Cha (Marion's Kitchen, YouTube)"
     url: https://www.youtube.com/watch?v=sFr_9c9akhc
 voirAussi: [sauce-nuoc-mam, rouleaux-de-printemps]
+
+comprend:
+  - { nom: "Vermicelles de riz, salade et herbes" }

@@ -1,0 +1,44 @@
+titre: Petits pois à la française
+cuisine: francaise
+type: accompagnement
+famille: legumes
+saison: ete
+resume: "Étuvés avec de la laitue, des petits oignons et des lardons. Avec des surgelés, ça se fait en un quart d'heure."
+portions:
+  base: 4
+
+ingredients:
+  - items:
+      - { nom: Petits pois, qte: 600, unite: g, note: "écossés, ou surgelés" }
+      - { nom: Lardons, qte: 100, unite: g, optionnel: true }
+      - { nom: Oignons grelots, qte: 150, unite: g }
+      - { nom: Laitue, qte: 1, note: "le cœur" }
+      - { nom: Beurre, qte: 30, unite: g }
+      - { nom: Sucre, qte: 1, unite: cc }
+      - { nom: Bouillon de volaille, qte: 10, unite: cl, cle: bouillon }
+      - { nom: Sel }
+      - { nom: Poivre }
+
+simple:
+  temps: { preparation: 10, cuisson: 18 }
+  etapes:
+    - texte: "Faire dorer les lardons et les oignons 5 min dans la moitié du beurre."
+      minuteur: 300
+    - texte: "Ajouter les petits pois, le sucre et {bouillon} de bouillon. Couvrir et cuire 8 min (15 min s'ils sont frais)."
+      minuteur: 480
+    - texte: "Ajouter la laitue en lanières et le reste du beurre, 2 min, le temps qu'elle tombe. Goûter avant de saler."
+      minuteur: 120
+
+chef:
+  temps: { preparation: 25, cuisson: 25 }
+  etapes:
+    - titre: Les oignons
+      texte: "Les peler et les glacer à blanc avec une noix de beurre, le sucre et un fond d'eau, 10 min à couvert."
+      minuteur: 600
+    - titre: Les lardons
+      texte: "Les blanchir 1 min départ eau froide, puis les dorer."
+    - titre: Étuver
+      texte: "Tapisser une cocotte de feuilles de laitue, ajouter petits pois, oignons, lardons et {bouillon} de bouillon. Couvrir de laitue et cuire 12 à 15 min à feu très doux : la salade rend juste assez d'eau."
+      minuteur: 810
+    - titre: Lier
+      texte: "Retirer les feuilles du dessus, émincer celles du fond, et monter le jus avec le reste du beurre froid."

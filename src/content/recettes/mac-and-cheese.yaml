@@ -2,6 +2,8 @@ titre: Mac and cheese
 cuisine: britannique
 origine: Fallow, Londres
 type: plat
+aussi: [accompagnement]
+famille: pates
 resume: "Le mac and cheese préféré des chefs de Fallow : une béchamel à trois fromages, de la mozzarella qui file, des croûtons et des peaux de poulet croustillantes."
 portions:
   base: 6
@@ -64,4 +66,4 @@ sources:
 
 assiette:
   - role: legume
-    choix: [salade-composee]
+    choix: [salade-verte, salade-composee, coleslaw, epinards-a-la-creme]

@@ -59,4 +59,11 @@ notes:
 sources:
   - titre: "Black cod au miso, Nobu (Just One Cookbook, YouTube)"
     url: https://www.youtube.com/watch?v=uLmhRzBBMa0
-servirAvec: [riz-blanc, salade-concombre-wakame]
+
+comprend:
+  - { nom: "Riz rond", recette: riz-blanc }
+
+assiette:
+  - role: legume
+    choix: [salade-concombre-wakame, pak-choi-ail-huitre, concombre-ecrase]
+    defaut: [salade-concombre-wakame]

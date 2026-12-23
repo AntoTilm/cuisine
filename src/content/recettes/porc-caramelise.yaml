@@ -67,3 +67,11 @@ chef:
 sources:
   - titre: "Porc caramélisé : la plus simple de mes recettes (YouTube)"
     url: https://www.youtube.com/watch?v=9FS3dpXsr2Q
+
+comprend:
+  - { nom: "Riz blanc", recette: riz-blanc }
+  - { nom: "Légumes sautés", recette: legumes-sautes-wok }
+
+assiette:
+  - role: legume
+    choix: [concombre-ecrase, pak-choi-ail-huitre]

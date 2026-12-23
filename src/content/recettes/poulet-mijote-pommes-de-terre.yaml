@@ -76,10 +76,13 @@ sources:
   - titre: "Pollo in umido con patate, Piovono Ricette (blog GialloZafferano)"
     url: https://blog.giallozafferano.it/piovonoricette/ricetta-pollo-in-umido-con-patate/
 
+comprend:
+  - { nom: "Pommes de terre" }
+
 assiette:
   - role: autre
     titre: Pour saucer
     choix: [pain]
     defaut: [pain]
   - role: legume
-    choix: [salade-composee]
+    choix: [salade-verte, salade-composee, haricots-verts-persillade]

@@ -2,6 +2,8 @@ titre: Spaghetti aglio, olio e peperoncino
 cuisine: italienne
 origine: Naples
 type: entree
+aussi: [accompagnement]
+famille: pates
 resume: "Le plat de pâtes le plus simple d'Italie : de l'ail doré dans l'huile d'olive, du piment, du persil, et l'eau de cuisson qui lie le tout. Dix minutes, en petite portion avant un secondo."
 portions:
   base: 4
@@ -51,5 +53,4 @@ chef:
     - "Pas de fromage : à Naples, il n'en faut pas. La mollica tostata apporte le croquant à sa place."
     - "C'est l'amidon de l'eau de cuisson qui lie l'huile : sans elle, les pâtes sont grasses ; avec, elles sont nappées."
 
-servirAvec: [polpette-poivrons-aigre-doux]
 voirAussi: [pates-cacio-e-pepe, pates-amatriciana]

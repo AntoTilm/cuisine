@@ -2,6 +2,8 @@ titre: Taboulé libanais
 cuisine: mediterraneenne
 origine: Liban
 type: entree
+aussi: [accompagnement]
+famille: salades
 saison: ete
 resume: "Le vrai : une salade de persil, avec juste un peu de boulgour, de la tomate, de la menthe et beaucoup de citron."
 portions:
@@ -47,5 +49,3 @@ chef:
 sources:
   - titre: "Recherche « tabbouleh libanais » (YouTube)"
     url: https://www.youtube.com/results?search_query=tabbouleh+libanais
-
-servirAvec: [chawarma-poulet, pita-libanaise]

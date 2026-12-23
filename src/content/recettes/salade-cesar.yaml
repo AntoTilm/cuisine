@@ -56,3 +56,9 @@ chef:
       texte: "Garder les feuilles de romaine entières, bien sèches et froides. Les enrober de sauce à la main, puis disposer le poulet tranché, les croûtons et les copeaux de parmesan."
   astuces:
     - "La romaine doit sortir du frigo au dernier moment : c'est son croquant qui fait la salade."
+
+assiette:
+  - role: feculent
+    choix: [potatoes-au-four, frites-au-four]
+  - role: autre
+    choix: [pain-a-l-ail]

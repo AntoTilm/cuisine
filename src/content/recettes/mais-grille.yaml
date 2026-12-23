@@ -1,0 +1,43 @@
+titre: Maïs grillé au beurre citronné
+cuisine: americaine
+origine: Tex-Mex
+type: accompagnement
+famille: legumes
+saison: ete
+resume: "Des épis grillés au barbecue ou à la poêle, roulés dans un beurre au citron vert et au paprika. En grande cuisine, à la mexicaine, façon elote."
+portions:
+  base: 4
+
+ingredients:
+  - items:
+      - { nom: Épis de maïs, qte: 4, rayon: fruits-legumes }
+      - { nom: Beurre, qte: 50, unite: g }
+      - { nom: Citron vert, qte: 1 }
+      - { nom: Paprika fumé, qte: 1, unite: cc, rayon: epicerie }
+      - { nom: Mayonnaise, qte: 3, unite: cs, mode: chef }
+      - { nom: Feta, qte: 60, unite: g, mode: chef, note: "à défaut de cotija" }
+      - { nom: Piment en poudre, qte: 0.5, unite: cc, mode: chef }
+      - { nom: Coriandre fraîche, qte: 0.5, unite: bouquet, optionnel: true }
+      - { nom: Sel }
+
+simple:
+  temps: { preparation: 5, cuisson: 15 }
+  etapes:
+    - texte: "Retirer les feuilles et les fils des épis. Les cuire 5 min à l'eau bouillante."
+      minuteur: 300
+    - texte: "Les griller 8 à 10 min au barbecue ou dans une poêle-gril très chaude, en les tournant."
+      minuteur: 540
+    - "Les rouler dans le beurre fondu avec le zeste et le jus de citron vert, le paprika et du sel."
+
+chef:
+  temps: { preparation: 10, cuisson: 15 }
+  etapes:
+    - titre: Griller à cru
+      texte: "Huiler les épis et les poser directement sur la grille très chaude, 12 à 15 min en tournant, jusqu'à des taches bien brunes."
+      minuteur: 810
+    - titre: La sauce elote
+      texte: "Mélanger la mayonnaise, le beurre tiède, le zeste et la moitié du jus de citron vert, le piment et le paprika."
+    - titre: Enrober
+      texte: "Badigeonner les épis brûlants, puis les rouler dans la feta émiettée très fin."
+    - titre: Finir
+      texte: "Coriandre, un peu de piment, et des quartiers de citron vert à table."

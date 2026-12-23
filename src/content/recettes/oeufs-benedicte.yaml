@@ -62,5 +62,7 @@ sources:
     url: https://www.youtube.com/watch?v=WcaYANOUSRY
 
 assiette:
+  - role: feculent
+    choix: [pommes-grenaille]
   - role: legume
-    choix: [salade-composee]
+    choix: [salade-verte, salade-composee, epinards-a-la-creme]

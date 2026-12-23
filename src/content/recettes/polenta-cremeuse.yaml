@@ -1,0 +1,52 @@
+titre: Polenta crémeuse au parmesan
+cuisine: italienne
+origine: Italie du Nord
+type: accompagnement
+famille: riz-cereales
+saison: hiver
+resume: "De la semoule de maïs cuite doucement, puis montée au beurre et au parmesan. À mettre sous tout ce qui a une sauce."
+portions:
+  base: 4
+
+ingredients:
+  - items:
+      - { nom: Semoule de maïs (polenta), qte: 200, unite: g, cle: polenta, rayon: epicerie, note: "précuite en simple, traditionnelle en grande cuisine" }
+      - { nom: Eau, qte: 80, unite: cl, mode: simple }
+      - { nom: Eau, qte: 70, unite: cl, mode: chef }
+      - { nom: Lait entier, qte: 30, unite: cl, mode: chef }
+      - { nom: Beurre, qte: 25, unite: g, mode: simple }
+      - { nom: Beurre, qte: 50, unite: g, mode: chef, note: "froid, en dés" }
+      - { nom: Parmesan râpé, qte: 60, unite: g }
+      - { nom: Mascarpone, qte: 2, unite: cs, mode: chef, optionnel: true, rayon: cremerie }
+      - { nom: Sel }
+      - { nom: Poivre }
+
+simple:
+  temps: { preparation: 5, cuisson: 15 }
+  etapes:
+    - "Porter l'eau salée à frémissement. Verser la polenta en pluie en fouettant, pour éviter les grumeaux."
+    - texte: "Cuire 10 à 15 min à feu doux en remuant et en raclant le fond (vérifier le paquet). Ajouter un peu d'eau chaude si elle épaissit trop."
+      minuteur: 750
+    - texte: "Hors du feu, incorporer le beurre et le parmesan, poivrer, et laisser reposer 2 min."
+      minuteur: 120
+  astuces:
+    - "Les restes prennent dans un plat huilé : les trancher le lendemain et les griller à la poêle."
+
+chef:
+  temps: { preparation: 5, cuisson: 60 }
+  etapes:
+    - titre: Verser en pluie
+      texte: "Chauffer l'eau, le lait et le sel. Au premier frémissement, verser {polenta} de polenta en pluie en fouettant sans arrêt."
+    - titre: Cuire longtemps
+      texte: "Baisser au minimum et cuire 50 à 60 min en remuant toutes les 5 min à la cuillère en bois. Rallonger à l'eau chaude dès qu'elle tire. Elle est prête quand elle se détache des bords et ne croque plus."
+      minuteur: 3300
+    - titre: Mantecare
+      texte: "Hors du feu, fouetter vivement avec le beurre froid, le parmesan et le mascarpone. Elle doit couler lentement de la cuillère."
+    - titre: Servir
+      texte: "Tout de suite, dans une assiette creuse chaude : elle fige en refroidissant."
+
+sources:
+  - titre: "Come fare la polenta (Inventaricette, en italien)"
+    url: https://blog.giallozafferano.it/inventaricette/come-fare-la-polenta/
+
+voirAussi: [patate-al-forno]

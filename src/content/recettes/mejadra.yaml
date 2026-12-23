@@ -2,6 +2,8 @@ titre: Mejadra
 cuisine: healthy
 origine: Levant, d'après Ottolenghi (Jérusalem)
 type: plat
+aussi: [accompagnement]
+famille: riz-cereales
 resume: Lentilles et riz basmati parfumés au cumin, à la coriandre et à la cannelle, sous une montagne d'oignons croustillants. Avec un yaourt à l'ail et une salade.
 portions:
   base: 4
@@ -73,5 +75,10 @@ notes:
 sources:
   - titre: "Mejadra, recette d'Ottolenghi tirée de Jérusalem (YouTube)"
     url: https://www.youtube.com/watch?v=OzZRJ4Ol6ME
-servirAvec: [tzatziki]
 voirAussi: [chou-fleur-roti-entier]
+
+assiette:
+  - role: legume
+    choix: [fattouche, taboule-libanais, aubergines-roties-yaourt-safran, chou-fleur-roti-entier]
+  - role: sauce
+    choix: [tzatziki]

@@ -1,0 +1,47 @@
+titre: Poêlée de champignons à la persillade
+cuisine: francaise
+type: accompagnement
+famille: legumes
+resume: "Des champignons vraiment dorés, pas bouillis : poêle très chaude, on ne remue pas trop, et le sel à la fin."
+portions:
+  base: 4
+
+ingredients:
+  - items:
+      - { nom: Champignons de Paris, qte: 600, unite: g, mode: simple }
+      - { nom: Champignons mélangés, qte: 600, unite: g, mode: chef, note: "pleurotes, shiitakés, girolles selon la saison" }
+      - { nom: Huile d'olive, qte: 2, unite: cs }
+      - { nom: Beurre, qte: 30, unite: g }
+      - { nom: Ail, qte: 2, unite: gousse }
+      - { nom: Persil plat, qte: 0.5, unite: botte }
+      - { nom: Échalote, qte: 1, mode: chef }
+      - { nom: Vin blanc sec, qte: 5, unite: cl, mode: chef }
+      - { nom: Sel }
+      - { nom: Poivre }
+
+simple:
+  temps: { preparation: 10, cuisson: 12 }
+  etapes:
+    - "Nettoyer les champignons au pinceau ou au torchon, sans les tremper. Les couper en quartiers."
+    - texte: "Chauffer l'huile dans une grande poêle à feu vif. Étaler les champignons et les laisser 3 min sans y toucher."
+      minuteur: 180
+    - texte: "Remuer et poursuivre 5 à 6 min, jusqu'à ce que l'eau soit évaporée et qu'ils dorent."
+      minuteur: 330
+    - texte: "Ajouter le beurre, l'ail et le persil hachés, 1 min. Saler et poivrer seulement maintenant."
+      minuteur: 60
+
+chef:
+  temps: { preparation: 15, cuisson: 15 }
+  etapes:
+    - titre: Par variété
+      texte: "Couper chaque variété à sa taille : les pleurotes déchirés, les shiitakés sans pied, les girolles entières."
+    - titre: Saisir en deux fois
+      texte: "Poêle fumante, une seule couche, 3 min sans bouger, puis 2 min en remuant. Recommencer avec le reste."
+      minuteur: 300
+    - titre: Déglacer
+      texte: "Remettre le tout, ajouter le beurre et l'échalote ciselée, 1 min, puis le vin blanc. Réduire à sec."
+      minuteur: 60
+    - titre: Persillade
+      texte: "Ail et persil hachés ensemble, hors du feu. Sel, poivre."
+  astuces:
+    - "Le sel fait sortir l'eau : salés trop tôt, les champignons bouillent dans leur jus."

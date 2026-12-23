@@ -1,0 +1,50 @@
+titre: Concombre écrasé à l'ail
+cuisine: asiatique
+origine: Chine
+type: accompagnement
+famille: salades
+saison: ete
+resume: "Le pai huang gua : on écrase le concombre au lieu de le trancher, et la sauce s'accroche partout. Frais, aillé, un peu piquant."
+portions:
+  base: 4
+
+ingredients:
+  - items:
+      - { nom: Concombre, qte: 2 }
+      - { nom: Sel, qte: 1, unite: cc }
+      - { nom: Ail, qte: 2, unite: gousse }
+      - { nom: Vinaigre noir de riz, qte: 1, unite: cs, rayon: asiatique, note: "ou balsamique" }
+      - { nom: Sauce soja claire, qte: 1, unite: cs }
+      - { nom: Sucre, qte: 1, unite: cc }
+      - { nom: Huile de sésame, qte: 1, unite: cc }
+      - { nom: Graines de sésame, qte: 1, unite: cs }
+      - { nom: Huile pimentée croustillante, qte: 1, unite: cs, optionnel: true, rayon: asiatique }
+      - { nom: Cacahuètes, qte: 30, unite: g, mode: chef, optionnel: true }
+      - { nom: Coriandre fraîche, qte: 4, unite: brin, mode: chef }
+
+simple:
+  temps: { preparation: 15, cuisson: 0 }
+  etapes:
+    - "Taper les concombres du plat d'un grand couteau jusqu'à ce qu'ils se fendent, puis les couper en bouchées de biais."
+    - texte: "Les mélanger avec le sel et les laisser rendre leur eau 10 min. Égoutter."
+      minuteur: 600
+    - "Ajouter l'ail râpé, le vinaigre, la sauce soja, le sucre et l'huile de sésame. Finir avec le sésame et l'huile pimentée."
+
+chef:
+  temps: { preparation: 20, cuisson: 3 }
+  etapes:
+    - titre: Écraser
+      texte: "Fendre les concombres, retirer les graines à la cuillère et déchirer la chair en morceaux irréguliers : les bords abîmés boivent la sauce."
+    - titre: Dégorger au froid
+      texte: "Sel et une pincée de sucre, 15 min au frigo dans une passoire."
+      minuteur: 900
+    - titre: La sauce
+      texte: "Laisser l'ail haché 5 min dans le vinaigre pour l'adoucir, puis ajouter le soja, le sucre et l'huile de sésame."
+    - titre: Finir
+      texte: "Sésame et cacahuètes grillés à sec, coriandre, huile pimentée. Servir très froid."
+
+sources:
+  - titre: "Smacked cucumber salad (Andy Cooks, en anglais)"
+    url: https://www.andy-cooks.com/blogs/recipes/smacked-cucumber-salad-pai-huang-gua
+
+voirAussi: [salade-concombre-wakame]

@@ -1,0 +1,41 @@
+titre: Pain à l'ail
+cuisine: italienne
+type: accompagnement
+famille: pains
+resume: "Une baguette incisée, garnie de beurre à l'ail et au persil, et passée au four. Pour saucer les scampis ou les pâtes."
+portions:
+  base: 4
+
+ingredients:
+  - items:
+      - { nom: Baguette, qte: 1 }
+      - { nom: Beurre, qte: 80, unite: g, note: "mou", cle: beurre }
+      - { nom: Ail, qte: 3, unite: gousse }
+      - { nom: Persil plat, qte: 0.5, unite: botte }
+      - { nom: Parmesan râpé, qte: 30, unite: g, mode: chef }
+      - { nom: Citron, qte: 0.25, mode: chef, note: "le zeste" }
+      - { nom: Fleur de sel }
+
+simple:
+  temps: { preparation: 10, cuisson: 12 }
+  etapes:
+    - "Préchauffer le four à 200 °C. Mélanger {beurre} de beurre avec l'ail pressé, le persil haché et du sel."
+    - "Inciser la baguette tous les 2 cm sans aller jusqu'au bout, et glisser le beurre dans les entailles."
+    - texte: "L'emballer dans du papier alu, 8 min au four, puis ouvrir le papier et laisser 4 min de plus pour qu'elle croustille."
+      minuteur: 720
+
+chef:
+  temps: { preparation: 15, cuisson: 30 }
+  etapes:
+    - titre: Adoucir l'ail
+      texte: "Confire les gousses entières 15 min dans la moitié du beurre à feu très doux, puis les écraser."
+      minuteur: 900
+    - titre: Le beurre composé
+      texte: "Le mélanger au reste du beurre mou, avec le persil, le parmesan, le zeste et une demi-gousse crue râpée, pour le piquant."
+    - titre: Garnir
+      texte: "Fendre la baguette en deux dans la longueur et tartiner jusqu'aux bords."
+    - titre: Cuire
+      texte: "8 min à 200 °C, puis 1 à 2 min sous le gril sans quitter le four des yeux."
+      minuteur: 480
+
+voirAussi: [scampi-a-l-ail]

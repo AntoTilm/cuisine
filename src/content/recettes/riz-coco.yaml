@@ -1,0 +1,51 @@
+titre: Riz coco
+cuisine: asiatique
+origine: Thaïlande
+type: accompagnement
+famille: riz-cereales
+resume: "Du riz jasmin cuit au lait de coco, légèrement sucré et salé. À côté d'un plat thaï relevé ou d'un poisson laqué."
+portions:
+  base: 4
+
+ingredients:
+  - items:
+      - { nom: Riz parfumé thaï (jasmin), qte: 300, unite: g, cle: riz }
+      - { nom: Lait de coco, qte: 18, unite: cl, cle: coco }
+      - { nom: Eau, qte: 27, unite: cl, cle: eau }
+      - { nom: Sucre, qte: 2, unite: cs }
+      - { nom: Sel, qte: 1, unite: cc }
+      - { nom: Noix de coco râpée, qte: 2, unite: cs, mode: chef, optionnel: true, rayon: sucre }
+      - { nom: Feuille de pandan, qte: 1, mode: chef, optionnel: true, rayon: asiatique }
+
+simple:
+  temps: { preparation: 5, cuisson: 20, attente: 10 }
+  etapes:
+    - "Rincer le riz jusqu'à ce que l'eau soit presque claire et bien l'égoutter."
+    - texte: "Dans une casserole à fond épais, faire tiédir {coco} de lait de coco avec {eau} d'eau, le sucre et le sel, en remuant, 1 min."
+      minuteur: 60
+    - texte: "Ajouter le riz, remuer une fois, couvrir et cuire 20 min à feu très doux."
+      minuteur: 1200
+    - texte: "Laisser reposer 10 min hors du feu, puis aérer à la spatule."
+      minuteur: 600
+
+chef:
+  temps: { preparation: 10, cuisson: 25, attente: 10 }
+  etapes:
+    - titre: Le riz
+      texte: "Rincer {riz} de riz quatre fois, puis l'égoutter 5 min dans une passoire : l'eau en trop le rendrait collant."
+    - titre: Le lait parfumé
+      texte: "Chauffer doucement le lait de coco, l'eau, le sucre, le sel et la feuille de pandan nouée, sans bouillir : le coco trancherait."
+    - titre: Cuire
+      texte: "Ajouter le riz, casser les paquets, couvrir et cuire 20 min au plus petit feu. Le coco attache vite : casserole épaisse obligatoire."
+      minuteur: 1200
+    - titre: Finir
+      texte: "Repos 10 min à couvert. Griller la noix de coco à sec jusqu'à ce qu'elle blondisse et en parsemer le riz."
+      minuteur: 600
+  astuces:
+    - "Au cuiseur à riz, mêmes quantités : remuer pour dissoudre le sucre avant d'ajouter le riz."
+
+sources:
+  - titre: "Coconut rice (Hot Thai Kitchen, en anglais)"
+    url: https://hot-thai-kitchen.com/coconut-rice
+
+voirAussi: [riz-blanc]

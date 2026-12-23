@@ -1,0 +1,46 @@
+titre: Semoule aux raisins et au beurre
+cuisine: mediterraneenne
+origine: Maghreb
+type: accompagnement
+famille: riz-cereales
+resume: "La graine du couscous, à servir aussi avec des ailes de poulet, des légumes grillés ou des boulettes. En grande cuisine, roulée à la main et passée trois fois à la vapeur."
+portions:
+  base: 4
+
+ingredients:
+  - items:
+      - { nom: Semoule moyenne, qte: 320, unite: g, cle: semoule, rayon: epicerie }
+      - { nom: Eau, qte: 32, unite: cl, cle: eau, note: "bouillante, ou du bouillon" }
+      - { nom: Beurre, qte: 30, unite: g }
+      - { nom: Huile d'olive, qte: 1.5, unite: cs }
+      - { nom: Raisins secs, qte: 40, unite: g, optionnel: true, rayon: sucre }
+      - { nom: Cannelle moulue, qte: 1, unite: pincee, mode: chef, rayon: epicerie }
+      - { nom: Eau de fleur d'oranger, qte: 1, unite: cc, mode: chef, optionnel: true, rayon: sucre }
+      - { nom: Sel, qte: 1, unite: cc }
+
+simple:
+  temps: { preparation: 5, cuisson: 0, attente: 10 }
+  etapes:
+    - "Mélanger la semoule avec l'huile et le sel dans un grand saladier, en frottant entre les doigts pour enrober les grains. Ajouter les raisins."
+    - texte: "Verser {eau} d'eau bouillante, couvrir et laisser gonfler 8 min sans toucher."
+      minuteur: 480
+    - "Ajouter le beurre et égrainer longuement à la fourchette."
+
+chef:
+  temps: { preparation: 25, cuisson: 45 }
+  etapes:
+    - titre: Première vapeur
+      texte: "Mouiller {semoule} de semoule avec un verre d'eau froide, laisser absorber, rouler avec l'huile entre les paumes. 15 min à la vapeur, dans le haut du couscoussier, sans couvrir."
+      minuteur: 900
+    - titre: Deuxième vapeur
+      texte: "Renverser dans un grand plat, arroser d'un verre d'eau salée, casser les grumeaux à la main. Remettre 15 min."
+      minuteur: 900
+    - titre: Troisième vapeur
+      texte: "Recommencer une dernière fois avec les raisins : les grains doivent être gonflés, légers et bien séparés."
+      minuteur: 900
+    - titre: Beurrer
+      texte: "Incorporer le beurre à la main, la cannelle et quelques gouttes de fleur d'oranger. Dresser en dôme."
+  astuces:
+    - "Trois passages à la vapeur donnent deux fois plus de volume, sans jamais noyer le grain."
+
+voirAussi: [couscous]

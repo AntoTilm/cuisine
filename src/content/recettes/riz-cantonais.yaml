@@ -2,6 +2,8 @@ titre: Riz cantonais
 cuisine: asiatique
 origine: Chine, Canton
 type: plat
+aussi: [accompagnement]
+famille: riz-cereales
 resume: Riz sauté au wok avec saucisse chinoise, poitrine de porc, œufs, petits pois et shiitakés.
 portions:
   base: 4
@@ -67,3 +69,7 @@ sources:
     url: https://www.cuisineactuelle.fr/culture-food/idees-de-menus/idees-de-repas/la-recette-facile-du-riz-cantonais-a-la-sauce-soja-de-cyril-lignac-187234
   - titre: "Riz cantonais de Cyril Lignac, l'astuce du chef (Modes et Travaux)"
     url: https://www.modesettravaux.fr/cuisine/ideesrecettes/riz-cantonais-de-cyril-lignac-lastuce-secrete-du-chef-pour-faire-exploser-les-saveurs-66156.html
+
+assiette:
+  - role: legume
+    choix: [legumes-sautes-wok, pak-choi-ail-huitre, concombre-ecrase]

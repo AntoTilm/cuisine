@@ -58,7 +58,12 @@ sources:
   - titre: "Crevettes à l'ail (YouTube)"
     url: https://www.youtube.com/watch?v=0zvziyJ8nfQ
 
+comprend:
+  - { nom: "Riz brun" }
+
 assiette:
   - role: legume
-    choix: [salade-composee, legumes-grilles-au-four]
+    choix: [salade-composee, salade-verte, haricots-verts-persillade, legumes-grilles-au-four]
     defaut: [salade-composee]
+  - role: autre
+    choix: [pain-a-l-ail]

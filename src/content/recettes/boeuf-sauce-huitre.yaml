@@ -70,6 +70,9 @@ sources:
   - titre: "Bœuf sauté à la sauce huître (YouTube)"
     url: https://www.youtube.com/shorts/EdYrgxk728Y
 
+comprend:
+  - { nom: "Riz blanc", recette: riz-blanc }
+
 assiette:
   - role: legume
-    choix: [legumes-sautes-wok, salade-concombre-wakame]
+    choix: [pak-choi-ail-huitre, legumes-sautes-wok, concombre-ecrase, salade-concombre-wakame]

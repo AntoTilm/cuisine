@@ -59,9 +59,10 @@ chef:
     - "Les pommes de terre à chair ferme gardent leur forme : c'est la bonne variété ici. Les farineuses s'effritent."
     - "Ne pas surcharger la poêle : en tas, les pommes de terre cuisent à la vapeur au lieu de rissoler."
 
-servirAvec: [broccoli-ripassati]
+comprend:
+  - { nom: "Pommes de terre rissolées" }
 
 assiette:
   - role: legume
-    choix: [broccoli-ripassati, salade-composee]
+    choix: [broccoli-ripassati, salade-roquette-parmesan, salade-composee, ratatouille]
     defaut: [broccoli-ripassati]

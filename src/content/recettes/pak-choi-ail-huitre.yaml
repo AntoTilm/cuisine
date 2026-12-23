@@ -1,0 +1,50 @@
+titre: Pak-choï à l'ail et sauce d'huître
+cuisine: asiatique
+origine: Chine
+type: accompagnement
+famille: legumes
+resume: "Dix minutes, un wok et trois gousses d'ail : le légume vert des plats chinois."
+portions:
+  base: 4
+
+ingredients:
+  - items:
+      - { nom: Pak-choï, qte: 900, unite: g, note: "petits, coupés en deux", rayon: fruits-legumes }
+      - { nom: Ail, qte: 6, unite: gousse }
+      - { nom: Huile de tournesol, qte: 2, unite: cs }
+      - { nom: Sauce d'huître, qte: 3, unite: cs }
+      - { nom: Vin de Shaoxing, qte: 2, unite: cc }
+      - { nom: Sauce soja, qte: 2, unite: cc }
+      - { nom: Fécule de maïs, qte: 1, unite: cc, mode: chef }
+      - { nom: Bouillon de volaille, qte: 5, unite: cl, mode: chef }
+      - { nom: Poivre moulu }
+
+simple:
+  temps: { preparation: 5, cuisson: 5 }
+  etapes:
+    - texte: "Laver soigneusement les pak-choï : la terre se cache à la base des feuilles. Les blanchir 1 min à l'eau bouillante salée, rincer à l'eau froide et bien égoutter."
+      minuteur: 60
+    - texte: "Chauffer l'huile avec l'ail haché 30 s à feu vif."
+      minuteur: 30
+    - texte: "Ajouter les pak-choï, la sauce d'huître, le vin et la sauce soja. Sauter 1 min, poivrer et servir."
+      minuteur: 60
+
+chef:
+  temps: { preparation: 10, cuisson: 8 }
+  etapes:
+    - titre: Blanchir
+      texte: "Eau bouillante avec du sel et un filet d'huile, qui fait briller les feuilles. Plonger les tiges 20 s avant les feuilles, 1 min en tout. Eau glacée."
+      minuteur: 60
+    - titre: L'ail croustillant
+      texte: "Dorer la moitié de l'ail haché dans l'huile à feu doux, jusqu'à ce qu'il blondisse. L'égoutter tout de suite et garder l'huile parfumée."
+    - titre: La sauce
+      texte: "Dans cette huile, faire revenir le reste de l'ail 20 s, puis verser la sauce d'huître, le vin, le soja et le bouillon où la fécule est délayée. Laisser épaissir."
+      minuteur: 60
+    - titre: Dresser
+      texte: "Ranger les pak-choï bien égouttés tête-bêche, napper et parsemer d'ail croustillant."
+
+sources:
+  - titre: "Bok choy with garlic and oyster sauce (Pickled Plum, en anglais)"
+    url: https://pickledplum.com/bok-choy-garlic-oyster-sauce/
+
+voirAussi: [legumes-sautes-wok]

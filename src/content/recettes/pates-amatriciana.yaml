@@ -65,4 +65,4 @@ voirAussi: [pates-carbonara, pates-cacio-e-pepe]
 
 assiette:
   - role: legume
-    choix: [salade-composee]
+    choix: [salade-roquette-parmesan, salade-composee, salade-verte]

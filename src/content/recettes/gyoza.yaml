@@ -83,3 +83,7 @@ chef:
 sources:
   - titre: "Gyoza, jiaozi, mandu : recette complète, Cooking With Morgane (YouTube)"
     url: https://www.youtube.com/watch?v=mmoCEkTg_RI
+
+assiette:
+  - role: legume
+    choix: [concombre-ecrase, salade-concombre-wakame, pak-choi-ail-huitre]

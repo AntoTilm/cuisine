@@ -67,3 +67,9 @@ sources:
   - titre: "Laab Gai (Hot Thai Kitchen, YouTube)"
     url: https://www.youtube.com/watch?v=yCRUvp_JY8E
 voirAussi: [tom-yum-goong]
+
+assiette:
+  - role: feculent
+    choix: [riz-blanc, riz-coco]
+  - role: legume
+    choix: [concombre-ecrase]

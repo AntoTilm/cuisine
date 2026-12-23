@@ -1,0 +1,196 @@
+---
+import Base from '../layouts/Base.astro';
+import ListeRecettes from '../components/ListeRecettes.astro';
+import { recettesListees, toutesLesRecettes, parCuisine, platsParAccompagnement, typesDe, dureeSimple, lien } from '../lib/recettes.js';
+import { formaterDuree } from '../lib/quantites.js';
+import { ROLES, HORS_RECETTE } from '../lib/assiette.js';
+import { FAMILLES } from '../data/accompagnements.js';
+
+const toutes = await toutesLesRecettes();
+const recettes = await recettesListees();
+const plats = platsParAccompagnement(recettes);
+const parSlug = new Map(toutes.map((r) => [r.id, r]));
+
+const accompagnements = recettes.filter((r) => typesDe(r).includes('accompagnement'));
+const familles = Object.entries(FAMILLES)
+  .map(([slug, f]) => ({ slug, ...f, recettes: accompagnements.filter((r) => r.data.famille === slug) }))
+  .filter((f) => f.recettes.length);
+const sauces = recettes.filter((r) => r.data.type === 'sauce');
+const sections = [...familles, { slug: 'sauces', titre: 'Sauces', intro: 'Pour la viande, les frites et tout ce qui se trempe.', recettes: sauces }];
+
+// « Que servir avec… ? » : chaque plat et ce qu'on met à côté.
+const aComposer = recettes.filter((r) => typesDe(r).some((t) => t === 'plat' || t === 'entree') && (r.data.assiette || r.data.comprend));
+const choix = (slug: string) => {
+  const hors = HORS_RECETTE[slug as keyof typeof HORS_RECETTE];
+  if (hors) return { titre: hors.titre };
+  const x = parSlug.get(slug)!;
+  return { titre: x.data.titre, url: lien(`recette/${slug}/`), duree: formaterDuree(dureeSimple(x)) };
+};
+const donnees = Object.fromEntries(
+  aComposer.map((r) => [
+    r.id,
+    {
+      titre: r.data.titre,
+      url: lien(`recette/${r.id}/`),
+      comprend: (r.data.comprend ?? []).map((c) => ({ titre: c.nom, url: c.recette && lien(`recette/${c.recette}/`) })),
+      groupes: (r.data.assiette ?? []).map((g) => ({
+        titre: g.titre ?? ROLES[g.role].titre,
+        choix: g.choix.map((s) => ({ ...choix(s), prefere: g.defaut.includes(s) })),
+      })),
+    },
+  ]),
+);
+---
+
+<Base
+  titre="Accompagnements"
+  description="Pommes de terre, riz, légumes, salades et sauces : quoi mettre à côté de quel plat."
+  page="accompagnements"
+>
+  <section class="tete-page seyes">
+    <div class="conteneur">
+      <div class="dans-la-marge">
+        <h1>Accompagnements</h1>
+        <p class="chapeau">
+          {accompagnements.length} accompagnements et {sauces.length} sauces, rangés par famille, avec les plats qu’ils accompagnent.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <div class="conteneur">
+    <section class="servir-avec" aria-labelledby="titre-servir-avec">
+      <label id="titre-servir-avec" for="plat">Que servir avec…</label>
+      <select id="plat">
+        <option value="">Choisir un plat</option>
+        {
+          parCuisine(aComposer).map((c) => (
+            <optgroup label={c.nom}>
+              {c.recettes.map((r: any) => (
+                <option value={r.id}>{r.data.titre}</option>
+              ))}
+            </optgroup>
+          ))
+        }
+      </select>
+      <div id="resultat-plat" aria-live="polite" hidden></div>
+    </section>
+
+    <div class="filtres" role="group" aria-label="Filtrer les accompagnements">
+      <button class="puce" type="button" data-famille="" aria-pressed="true">Tout</button>
+      {
+        sections.map((f) => (
+          <button class="puce" type="button" data-famille={f.slug} aria-pressed="false">
+            {f.titre} <span class="nb">{f.recettes.length}</span>
+          </button>
+        ))
+      }
+      <label class="filtre-liste">
+        Temps
+        <select id="temps">
+          <option value="">Peu importe</option>
+          <option value="15">15 min au plus</option>
+          <option value="30">30 min au plus</option>
+          <option value="60">1 h au plus</option>
+        </select>
+      </label>
+    </div>
+
+    {
+      sections.map((f) => (
+        <section class="section-cuisine" id={f.slug} data-section={f.slug}>
+          <header>
+            <h2>{f.titre}</h2>
+            <p>{f.intro}</p>
+          </header>
+          <ListeRecettes recettes={f.recettes} plats={plats} />
+        </section>
+      ))
+    }
+    <p class="aucun-resultat" id="aucun-resultat" hidden>Rien d’aussi rapide dans cette famille.</p>
+  </div>
+
+  <script type="application/json" id="donnees-plats" set:html={JSON.stringify(donnees).replace(/</g, '\\u003c')} />
+</Base>
+
+<script>
+  const plats = JSON.parse(document.getElementById('donnees-plats')!.textContent!);
+  const choixPlat = document.getElementById('plat') as HTMLSelectElement;
+  const resultat = document.getElementById('resultat-plat')!;
+  const puces = document.querySelectorAll<HTMLButtonElement>('button[data-famille]');
+  const sections = document.querySelectorAll<HTMLElement>('[data-section]');
+  const temps = document.getElementById('temps') as HTMLSelectElement;
+  const aucun = document.getElementById('aucun-resultat')!;
+  let famille = '';
+
+  const el = (tag: string, cls = '', texte = '') => {
+    const e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (texte) e.textContent = texte;
+    return e;
+  };
+
+  function groupe(titre: string, choix: any[]) {
+    const bloc = el('div', 'servir-groupe');
+    const ul = el('ul');
+    choix.forEach((c) => {
+      const li = el('li');
+      if (c.url) {
+        const a = el('a', '', c.titre) as HTMLAnchorElement;
+        a.href = c.url;
+        li.append(a);
+      } else li.append(c.titre);
+      const detail = [c.duree, c.prefere ? 'le classique' : ''].filter(Boolean).join(', ');
+      if (detail) li.append(' ', el('span', 'detail', detail));
+      ul.append(li);
+    });
+    bloc.append(el('h3', '', titre), ul);
+    return bloc;
+  }
+
+  function montrerPlat() {
+    const p = plats[choixPlat.value];
+    resultat.hidden = !p;
+    const u = new URL(location.href);
+    if (p) u.searchParams.set('plat', choixPlat.value);
+    else u.searchParams.delete('plat');
+    history.replaceState(null, '', u);
+    if (!p) return;
+    const groupes = el('div', 'servir-groupes');
+    if (p.comprend.length) groupes.append(groupe('Déjà dans la recette', p.comprend));
+    p.groupes.forEach((g: any) => groupes.append(groupe(g.titre, g.choix)));
+    const bouton = el('a', 'bouton', p.groupes.length ? 'Composer l’assiette' : 'Voir la recette') as HTMLAnchorElement;
+    bouton.href = p.url;
+    resultat.replaceChildren(groupes, bouton);
+  }
+
+  function filtrer() {
+    const max = Number(temps.value) || Infinity;
+    let total = 0;
+    sections.forEach((s) => {
+      let n = 0;
+      s.querySelectorAll<HTMLElement>('.ligne').forEach((l) => {
+        l.hidden = Number(l.dataset.duree) > max;
+        if (!l.hidden) n++;
+      });
+      s.hidden = !n || (!!famille && s.dataset.section !== famille);
+      if (!s.hidden) total += n;
+    });
+    aucun.hidden = total > 0;
+  }
+
+  choixPlat.addEventListener('change', montrerPlat);
+  temps.addEventListener('change', filtrer);
+  puces.forEach((p) =>
+    p.addEventListener('click', () => {
+      famille = p.dataset.famille || '';
+      puces.forEach((x) => x.setAttribute('aria-pressed', String(x === p)));
+      filtrer();
+    }),
+  );
+
+  const demande = new URL(location.href).searchParams.get('plat');
+  if (demande && plats[demande]) choixPlat.value = demande;
+  if (choixPlat.value) montrerPlat();
+  filtrer();
+</script>

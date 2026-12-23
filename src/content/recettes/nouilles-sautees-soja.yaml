@@ -1,0 +1,62 @@
+titre: Nouilles sautées à la sauce soja
+cuisine: asiatique
+origine: Chine, Canton
+type: accompagnement
+famille: pates
+resume: "Le chow mein cantonais : de fines nouilles aux œufs croustillantes par endroits, avec des germes de soja et de la cébette. Pour changer du riz."
+portions:
+  base: 4
+
+ingredients:
+  - groupe: Les nouilles
+    items:
+      - { nom: Nouilles fines aux œufs fraîches, qte: 450, unite: g, note: "ou 250 g de sèches" }
+      - { nom: Germes de soja, qte: 250, unite: g, rayon: fruits-legumes }
+      - { nom: Cébette, qte: 4 }
+      - { nom: Huile de tournesol, qte: 6, unite: cs }
+  - groupe: La sauce
+    items:
+      - { nom: Sauce soja claire, qte: 4, unite: cc }
+      - { nom: Sauce soja foncée, qte: 2, unite: cc }
+      - { nom: Vin de Shaoxing, qte: 1, unite: cs }
+      - { nom: Huile de sésame, qte: 1, unite: cc }
+      - { nom: Sucre, qte: 0.5, unite: cc }
+      - { nom: Sel, qte: 0.5, unite: cc }
+      - { nom: Poivre blanc, qte: 0.5, unite: cc }
+
+simple:
+  temps: { preparation: 10, cuisson: 15 }
+  etapes:
+    - "Mélanger les ingrédients de la sauce. Couper les cébettes en lanières, en séparant le blanc et le vert."
+    - texte: "Cuire les nouilles 1 min à l'eau bouillante (2 min si elles sont sèches), les rincer à l'eau froide et bien les égoutter."
+      minuteur: 60
+    - texte: "Dans une grande poêle très chaude, étaler les nouilles dans un peu d'huile et les laisser croustiller 5 min. Retourner et dorer l'autre côté."
+      minuteur: 300
+    - texte: "Ajouter le blanc des cébettes et la sauce, démêler et sauter 2 min. Finir avec les germes et le vert, 1 min de plus."
+      minuteur: 120
+
+chef:
+  temps: { preparation: 15, cuisson: 20 }
+  etapes:
+    - titre: Sécher les nouilles
+      texte: "Les blanchir 1 min, les rincer à l'eau glacée, puis les étaler 10 min sur un torchon : humides, elles collent au wok."
+      minuteur: 600
+    - titre: Croustiller
+      texte: "Wok fumant, 1 c. à soupe d'huile, les nouilles en couche fine. Ne pas bouger 5 min, retourner la galette, un peu d'huile sur le bord, et dorer l'autre face. Réserver."
+      minuteur: 300
+    - titre: Les aromates
+      texte: "Remettre le wok à feu maximum avec le blanc des cébettes, 15 s."
+    - titre: Sauter
+      texte: "Remettre les nouilles, les ouvrir aux baguettes, verser la sauce le long de la paroi et sauter 2 min, jusqu'à une couleur uniforme."
+      minuteur: 120
+    - titre: Garder le croquant
+      texte: "Germes et vert de cébette en dernier, 1 min : ils doivent juste devenir translucides."
+      minuteur: 60
+  astuces:
+    - "En deux fois au-delà de 2 personnes : un wok plein refroidit et les nouilles s'écrasent."
+
+sources:
+  - titre: "Cantonese soy sauce pan-fried noodles (The Woks of Life, en anglais)"
+    url: https://thewoksoflife.com/cantonese-soy-sauce-pan-fried-noodles/
+
+voirAussi: [riz-cantonais]

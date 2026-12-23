@@ -60,9 +60,11 @@ sources:
   - titre: "Crevettes aigre-douces à l'ananas, Cooking With Morgane (YouTube)"
     url: https://www.youtube.com/watch?v=yLUFHEUWgdI
 
+voirAussi: [poulet-ananas, porc-aigre-doux]
+
 assiette:
   - role: feculent
-    choix: [riz-blanc, riz-cantonais]
+    choix: [riz-blanc, riz-cantonais, riz-coco, nouilles-sautees-soja]
     defaut: [riz-blanc]
-
-voirAussi: [poulet-ananas, porc-aigre-doux]
+  - role: legume
+    choix: [pak-choi-ail-huitre, legumes-sautes-wok, concombre-ecrase]

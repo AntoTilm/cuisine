@@ -1,8 +1,10 @@
 import { defineCollection } from 'astro:content';
 import { glob, file } from 'astro/loaders';
 import { z } from 'astro/zod';
+import { FAMILLES } from './data/accompagnements.js';
 
 const MODES = ['simple', 'chef'] as const;
+const TYPES = ['entree', 'plat', 'accompagnement', 'sauce', 'dessert'] as const;
 
 const ingredient = z.object({
   nom: z.string(),
@@ -43,11 +45,16 @@ const version = z.object({
 
 const recettes = defineCollection({
   loader: glob({ pattern: '**/*.yaml', base: './src/content/recettes' }),
-  schema: z.object({
+  schema: z
+    .object({
     titre: z.string(),
     cuisine: z.enum(['francaise', 'belge', 'italienne', 'mediterraneenne', 'americaine', 'britannique', 'asiatique', 'healthy', 'autres-horizons']),
     origine: z.string().optional(),
-    type: z.enum(['entree', 'plat', 'accompagnement', 'sauce', 'dessert']),
+    type: z.enum(TYPES),
+    // Autres types sous lesquels ranger la recette (un riz cantonais est un plat, mais aussi un accompagnement).
+    aussi: z.array(z.enum(TYPES)).default([]),
+    // Famille d'accompagnement : obligatoire dès que la recette est un accompagnement.
+    famille: z.enum(Object.keys(FAMILLES) as [string, ...string[]]).optional(),
     saison: z.enum(['hiver', 'ete']).optional(),
     resume: z.string(),
     portions: z.object({
@@ -77,6 +84,8 @@ const recettes = defineCollection({
     sources: z.array(z.object({ titre: z.string(), url: z.string().url() })).optional(),
     servirAvec: z.array(z.string()).optional(),
     voirAussi: z.array(z.string()).optional(),
+    // Accompagnements déjà préparés dans la recette ; `recette` pointe vers leur fiche à part, si elle existe.
+    comprend: z.array(z.object({ nom: z.string(), recette: z.string().optional() }).strict()).optional(),
     // Plat complet : pour chaque rôle, les recettes qu'on peut mettre à côté.
     assiette: z
       .array(
@@ -95,7 +104,10 @@ const recettes = defineCollection({
     varianteDe: z.string().optional(),
     outil: z.enum(['cuisson-entrecote']).optional(),
     deroule: z.object({ titre: z.string(), url: z.string() }).optional(),
-  }),
+    })
+    .refine((r) => !!r.famille === (r.type === 'accompagnement' || r.aussi.includes('accompagnement')), {
+      message: 'un accompagnement doit indiquer sa « famille » (et seulement un accompagnement)',
+    }),
 });
 
 const idees = defineCollection({

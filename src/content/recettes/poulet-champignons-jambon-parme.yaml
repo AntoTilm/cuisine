@@ -67,9 +67,12 @@ sources:
   - titre: "Cooking Chicken from Beginner to Michelin, Fallow (YouTube)"
     url: https://www.youtube.com/watch?v=8VY0RnxaZJc
 
+comprend:
+  - { nom: "Sauce au madère" }
+
 assiette:
   - role: feculent
-    choix: [gratin-dauphinois, puree-maison, pommes-de-terre-hasselback]
+    choix: [gratin-dauphinois, puree-maison, croquettes-pommes-de-terre, ecrase-pommes-de-terre, pommes-grenaille, pommes-de-terre-hasselback, pommes-de-terre-roties-graisse-canard]
     defaut: [gratin-dauphinois]
   - role: legume
-    choix: [salade-composee, legumes-grilles-au-four]
+    choix: [haricots-verts-persillade, petits-pois-a-la-francaise, carottes-glacees, epinards-a-la-creme, ratatouille, salade-composee, legumes-grilles-au-four]

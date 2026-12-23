@@ -1,21 +1,21 @@
 ---
 import Base from '../../layouts/Base.astro';
 import ListeRecettes from '../../components/ListeRecettes.astro';
-import { recettesListees, lien } from '../../lib/recettes.js';
-import { CUISINES, TYPES } from '../../data/cuisines.js';
+import { recettesListees, typesDe, platsParAccompagnement, lien } from '../../lib/recettes.js';
+import { CUISINES, TYPES, pluriel } from '../../data/cuisines.js';
 
 export async function getStaticPaths() {
   const recettes = await recettesListees();
   return CUISINES.filter((c) => recettes.some((r) => r.data.cuisine === c.slug)).map((c) => ({
     params: { slug: c.slug },
-    props: { cuisine: c, recettes: recettes.filter((r) => r.data.cuisine === c.slug) },
+    props: { cuisine: c, recettes: recettes.filter((r) => r.data.cuisine === c.slug), plats: platsParAccompagnement(recettes) },
   }));
 }
 
-const { cuisine, recettes } = Astro.props;
+const { cuisine, recettes, plats } = Astro.props;
 const ordre = Object.keys(TYPES);
 const parType = ordre
-  .map((t) => ({ type: t, nom: TYPES[t as keyof typeof TYPES], recettes: recettes.filter((r: any) => r.data.type === t) }))
+  .map((t) => ({ type: t, nom: pluriel(t), recettes: recettes.filter((r: any) => typesDe(r).includes(t)) }))
   .filter((g) => g.recettes.length);
 ---
 
@@ -26,6 +26,13 @@ const parType = ordre
         <nav class="fil" aria-label="Fil d'Ariane"><a href={lien()}>Toutes les cuisines</a></nav>
         <h1>{cuisine.titre}</h1>
         <p class="chapeau">{cuisine.intro}</p>
+        {parType.length > 1 && (
+          <nav class="raccourcis" aria-label="Dans cette page">
+            {parType.map((g) => (
+              <a href={`#${g.type}`}>{g.nom} <span class="nb">{g.recettes.length}</span></a>
+            ))}
+          </nav>
+        )}
       </div>
     </div>
   </section>
@@ -34,10 +41,10 @@ const parType = ordre
     {
       parType.map((g) => (
         <section class="section-cuisine">
-          <header>
-            <h2>{g.nom === 'Entrée' ? 'Entrées' : g.nom === 'Plat' ? 'Plats' : `${g.nom}s`}</h2>
+          <header id={g.type}>
+            <h2>{g.nom}</h2>
           </header>
-          <ListeRecettes recettes={g.recettes} />
+          <ListeRecettes recettes={g.recettes} plats={g.type === 'accompagnement' || g.type === 'sauce' ? plats : undefined} />
         </section>
       ))
     }

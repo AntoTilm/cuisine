@@ -1,0 +1,51 @@
+titre: Sauce béarnaise
+cuisine: francaise
+origine: Paris
+type: sauce
+resume: "Une réduction de vinaigre, d'échalote et d'estragon, des jaunes d'œufs et du beurre. Pour l'entrecôte, et pour y tremper les frites."
+portions:
+  base: 6
+
+ingredients:
+  - items:
+      - { nom: Échalote, qte: 2 }
+      - { nom: Vinaigre d'estragon, qte: 4, unite: cs, note: "ou vinaigre de vin blanc" }
+      - { nom: Vin blanc sec, qte: 4, unite: cs }
+      - { nom: Estragon frais, qte: 3, unite: brin }
+      - { nom: Cerfeuil, qte: 3, unite: brin, mode: chef, optionnel: true, rayon: fruits-legumes }
+      - { nom: Jaunes d'œuf, qte: 4 }
+      - { nom: Beurre, qte: 240, unite: g, cle: beurre }
+      - { nom: Poivre blanc, qte: 2, unite: pincee }
+      - { nom: Sel, qte: 2, unite: pincee }
+
+simple:
+  temps: { preparation: 15, cuisson: 15 }
+  etapes:
+    - "Faire réduire de moitié le vinaigre, le vin, les échalotes hachées et le poivre. Filtrer en pressant bien et laisser tiédir."
+    - "Ajouter les jaunes et fouetter au bain-marie, à feu doux, jusqu'à ce que le mélange épaississe et devienne mousseux."
+    - "Incorporer {beurre} de beurre fondu petit à petit, sans cesser de fouetter. Saler et ajouter l'estragon ciselé."
+    - "Servir tiède. Pour l'attendre, la laisser sur le bain-marie éteint."
+  astuces:
+    - "Si elle tranche : une cuillère d'eau froide dans un bol propre, et y reverser la sauce en filet en fouettant."
+
+chef:
+  temps: { preparation: 20, cuisson: 20 }
+  etapes:
+    - titre: Clarifier
+      texte: "Faire fondre {beurre} de beurre à feu doux sans remuer, écumer, et ne garder que le gras doré. Le tenir vers 50 °C."
+    - titre: La réduction
+      texte: "Vinaigre, vin, échalotes, tiges d'estragon et poivre : réduire presque à sec. Une cuillère d'eau pour arrêter la cuisson, puis filtrer."
+    - titre: Le sabayon
+      texte: "Fouetter les jaunes avec la réduction au bain-marie, en formant des huit, jusqu'à voir le fond du bol à chaque passage. Entre 60 et 65 °C : au-delà, l'œuf cuit."
+    - titre: Monter
+      texte: "Hors du feu, verser le beurre clarifié en filet, d'abord goutte à goutte."
+    - titre: Finir
+      texte: "Estragon et cerfeuil ciselés, sel. Servir dans l'heure, tiède."
+  astuces:
+    - "Une béarnaise ne se réchauffe pas et ne se garde pas jusqu'au lendemain."
+
+sources:
+  - titre: "Sauce béarnaise maison (Jardiner Malin)"
+    url: https://www.jardiner-malin.fr/recettes/sauce-bearnaise-maison.html
+
+voirAussi: [entrecote, sauce-au-poivre]

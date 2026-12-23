@@ -1,32 +1,71 @@
 ---
-import { lien, dureeTotale } from '../lib/recettes.js';
+import { lien, dureeTotale, typesDe } from '../lib/recettes.js';
 import { formaterDuree } from '../lib/quantites.js';
 import { TYPES } from '../data/cuisines.js';
+import { FAMILLES } from '../data/accompagnements.js';
 
 interface Props {
   recettes: any[];
+  /** Pour un accompagnement : les plats à côté desquels il se sert, par slug. */
+  plats?: Map<string, any[]>;
 }
-const { recettes } = Astro.props;
+const { recettes, plats } = Astro.props;
 
-// Texte indexé pour la recherche de l'accueil : titre, résumé, origine et ingrédients.
-const indexer = (r: any) =>
-  [r.data.titre, r.data.resume, r.data.origine ?? '', ...r.data.ingredients.flatMap((g: any) => g.items.map((i: any) => i.nom))]
-    .join(' ')
+const sansAccents = (s: string) =>
+  s
     .toLowerCase()
     .normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '')
     .replace(/œ/g, 'oe');
+
+// Texte indexé pour la recherche : titre, résumé, origine, types, famille et ingrédients.
+const indexer = (r: any) => {
+  const texte = sansAccents(
+    [
+      r.data.titre,
+      r.data.resume,
+      r.data.origine ?? '',
+      ...typesDe(r).map((t) => TYPES[t as keyof typeof TYPES]),
+      r.data.famille ? FAMILLES[r.data.famille as keyof typeof FAMILLES].titre : '',
+      ...r.data.ingredients.flatMap((g: any) => g.items.map((i: any) => i.nom)),
+    ].join(' '),
+  );
+  return /pommes? de terre/.test(texte) ? `${texte} patates pdt` : texte;
+};
+
+const duree = (r: any) => dureeTotale(r.data.simple.temps);
+const VISIBLES = 4;
+const texteAvec = (r: any) => {
+  const l = plats?.get(r.id) ?? [];
+  if (!l.length) return '';
+  const reste = l.length - VISIBLES;
+  // Un seul plat en trop : autant le nommer.
+  const noms = l.slice(0, reste === 1 ? l.length : VISIBLES).map((x) => x.data.titre);
+  return noms.join(', ') + (reste > 1 ? ` et ${reste} autres` : '');
+};
 ---
 
 <ul class="lignes">
   {
     recettes.map((r) => (
-      <li class="ligne" data-type={r.data.type} data-saison={r.data.saison ?? ''} data-recherche={indexer(r)}>
+      <li
+        class="ligne"
+        data-type={r.data.type}
+        data-types={typesDe(r).join(' ')}
+        data-famille={r.data.famille ?? ''}
+        data-saison={r.data.saison ?? ''}
+        data-duree={duree(r)}
+        data-titre={r.data.titre}
+        data-recherche={indexer(r)}
+      >
         <a href={lien(`recette/${r.id}/`)}>
           <span class="ligne-titre">{r.data.titre}</span>
-          <span class="ligne-resume">{r.data.resume}</span>
+          <span class="ligne-resume">
+            {r.data.resume}
+            {texteAvec(r) && <span class="ligne-avec">Avec : {texteAvec(r)}</span>}
+          </span>
           <span class="ligne-infos">
-            <span class="duree">{formaterDuree(dureeTotale(r.data.simple.temps))}</span>
+            <span class="duree">{formaterDuree(duree(r))}</span>
             {TYPES[r.data.type as keyof typeof TYPES]}
             {r.data.origine ? `, ${r.data.origine}` : ''}
           </span>

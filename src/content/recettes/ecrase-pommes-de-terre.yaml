@@ -1,0 +1,43 @@
+titre: Écrasé de pommes de terre à l'huile d'olive
+cuisine: mediterraneenne
+type: accompagnement
+famille: pommes-de-terre
+resume: "Plus rustique qu'une purée : écrasé à la fourchette, avec de l'huile d'olive, du citron et de la ciboulette. Le compagnon des poissons et des viandes grillées."
+portions:
+  base: 4
+
+ingredients:
+  - items:
+      - { nom: Pommes de terre à chair ferme, qte: 1, unite: kg, note: "Charlotte ou Ratte" }
+      - { nom: Huile d'olive, qte: 8, unite: cl, cle: huile, note: "bien fruitée" }
+      - { nom: Citron, qte: 0.5, note: "zeste et un peu de jus" }
+      - { nom: Ciboulette, qte: 0.5, unite: botte }
+      - { nom: Olives noires dénoyautées, qte: 50, unite: g, mode: chef, optionnel: true, rayon: epicerie }
+      - { nom: Échalote, qte: 1, mode: chef }
+      - { nom: Gros sel }
+      - { nom: Fleur de sel }
+      - { nom: Poivre }
+
+simple:
+  temps: { preparation: 10, cuisson: 25 }
+  etapes:
+    - texte: "Cuire les pommes de terre avec leur peau, départ à l'eau froide salée, 20 à 25 min : une lame doit les traverser."
+      minuteur: 1350
+    - "Les peler encore chaudes et les écraser grossièrement à la fourchette, en laissant des morceaux."
+    - "Incorporer {huile} d'huile en filet, le zeste, quelques gouttes de citron et la ciboulette ciselée. Fleur de sel et poivre."
+
+chef:
+  temps: { preparation: 15, cuisson: 25 }
+  etapes:
+    - titre: Cuire
+      texte: "Départ à l'eau froide bien salée, avec la peau, 20 à 25 min à petits frémissements : à gros bouillons, elles éclatent et se gorgent d'eau."
+      minuteur: 1350
+    - titre: L'échalote
+      texte: "Pendant ce temps, la ciseler finement et la laisser macérer dans le jus de citron avec une pincée de sel."
+    - titre: Écraser
+      texte: "Peler les pommes de terre brûlantes, les remettre 1 min sur le feu pour les sécher, puis les écraser à la fourchette sans les travailler."
+      minuteur: 60
+    - titre: Assaisonner
+      texte: "Verser {huile} d'huile en filet, ajouter l'échalote, le zeste, les olives hachées et la ciboulette. Goûter, fleur de sel, et un trait d'huile crue au moment de servir."
+  astuces:
+    - "Jamais de mixeur : l'amidon devient collant."

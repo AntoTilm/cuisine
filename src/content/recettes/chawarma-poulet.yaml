@@ -60,4 +60,18 @@ sources:
   - titre: "Recherche « chicken shawarma at home » (YouTube)"
     url: https://www.youtube.com/results?search_query=chicken+shawarma+at+home
 
-servirAvec: [toum, taboule-libanais, riz-libanais, pita-libanaise]
+comprend:
+  - { nom: "Pain libanais" }
+  - { nom: "Toum", recette: toum }
+
+assiette:
+  - role: feculent
+    choix: [riz-libanais, batata-harra, frites-au-four, potatoes-au-four]
+    defaut: [riz-libanais]
+  - role: legume
+    choix: [taboule-libanais, fattouche, salade-composee]
+    defaut: [taboule-libanais]
+  - role: sauce
+    choix: [tzatziki]
+  - role: autre
+    choix: [oignons-rouges-pickles]

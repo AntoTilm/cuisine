@@ -1,0 +1,42 @@
+titre: Compote de pommes pour la viande
+cuisine: belge
+type: accompagnement
+famille: a-cote
+saison: hiver
+resume: "À peine sucrée et un peu acide, servie tiède à côté des boulets, du boudin ou d'un rôti de porc."
+portions:
+  base: 4
+
+ingredients:
+  - items:
+      - { nom: Pomme, qte: 1, unite: kg, note: "Boskoop ou Jonagold" }
+      - { nom: Beurre, qte: 20, unite: g }
+      - { nom: Cassonade, qte: 1, unite: cs }
+      - { nom: Citron, qte: 0.5, note: "le jus" }
+      - { nom: Eau, qte: 5, unite: cl }
+      - { nom: Cannelle moulue, qte: 1, unite: pincee, optionnel: true, rayon: epicerie }
+      - { nom: Sel, qte: 1, unite: pincee, mode: chef }
+
+simple:
+  temps: { preparation: 10, cuisson: 20 }
+  etapes:
+    - "Éplucher les pommes et les couper en morceaux. Les arroser de citron."
+    - texte: "Les mettre dans une casserole avec l'eau et la cassonade. Couvrir et cuire 15 à 20 min à feu doux."
+      minuteur: 1050
+    - "Écraser à la fourchette avec le beurre. Garder des morceaux."
+
+chef:
+  temps: { preparation: 15, cuisson: 25 }
+  etapes:
+    - titre: Le beurre noisette
+      texte: "Le faire cuire jusqu'à ce qu'il sente la noisette."
+    - titre: Colorer
+      texte: "Y jeter la moitié des pommes en dés, à feu vif, 4 min, avec la cassonade : elles caramélisent et gardent leur forme. Réserver."
+      minuteur: 240
+    - titre: Compoter
+      texte: "Dans la même casserole, le reste des pommes, l'eau, le citron et le sel, 15 min à couvert, puis écraser."
+      minuteur: 900
+    - titre: Réunir
+      texte: "Mélanger les deux : du fondant et du morceau. Servir tiède."
+
+voirAussi: [boulettes-a-la-liegeoise, chou-rouge-aux-pommes]

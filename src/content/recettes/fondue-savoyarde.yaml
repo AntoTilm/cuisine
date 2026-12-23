@@ -80,7 +80,12 @@ sources:
   - titre: "Tous les secrets de la fondue savoyarde avec le chef Laurent Métral (YouTube)"
     url: https://www.youtube.com/watch?v=SvgKp69Gzu8
 
+comprend:
+  - { nom: "Pain" }
+
 assiette:
+  - role: feculent
+    choix: [pommes-grenaille]
   - role: legume
-    choix: [salade-composee]
-    defaut: [salade-composee]
+    choix: [salade-verte, salade-poire-noix, salade-composee]
+    defaut: [salade-verte]

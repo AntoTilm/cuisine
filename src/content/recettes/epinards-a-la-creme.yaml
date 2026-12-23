@@ -1,0 +1,47 @@
+titre: Épinards à la crème
+cuisine: francaise
+type: accompagnement
+famille: legumes
+saison: hiver
+resume: "Des épinards frais tombés au beurre, puis liés à la crème et à la muscade. Le classique des grillades."
+portions:
+  base: 4
+
+ingredients:
+  - items:
+      - { nom: Épinards frais, qte: 1, unite: kg }
+      - { nom: Beurre, qte: 30, unite: g }
+      - { nom: Échalote, qte: 1 }
+      - { nom: Ail, qte: 1, unite: gousse }
+      - { nom: Crème fraîche épaisse, qte: 15, unite: cl, cle: creme }
+      - { nom: Parmesan râpé, qte: 30, unite: g, mode: chef }
+      - { nom: Noix de muscade }
+      - { nom: Sel }
+      - { nom: Poivre }
+
+simple:
+  temps: { preparation: 10, cuisson: 12 }
+  etapes:
+    - "Laver les épinards, retirer les grosses tiges et les égoutter."
+    - texte: "Faire suer l'échalote et l'ail hachés 2 min dans le beurre."
+      minuteur: 120
+    - texte: "Ajouter les épinards par poignées à feu vif, 3 à 4 min, jusqu'à ce qu'ils tombent. Pencher la poêle et vider l'eau."
+      minuteur: 210
+    - texte: "Ajouter {creme} de crème, la muscade, du sel et du poivre, et laisser épaissir 3 min."
+      minuteur: 180
+  astuces:
+    - "En surgelé : 600 g en branches, décongelés et bien pressés."
+
+chef:
+  temps: { preparation: 15, cuisson: 15 }
+  etapes:
+    - titre: Tomber et presser
+      texte: "Faire tomber les épinards à feu vif dans une grande casserole, en plusieurs fois. Les refroidir, puis les presser fortement dans un torchon : c'est leur eau qui rend la crème liquide."
+    - titre: Hacher
+      texte: "Les hacher grossièrement au couteau."
+    - titre: Réduire la crème
+      texte: "Suer l'échalote et l'ail au beurre, verser {creme} de crème et la réduire d'un tiers."
+      minuteur: 240
+    - titre: Lier
+      texte: "Ajouter les épinards, le parmesan et la muscade. 2 min à feu doux, goûter avant de saler."
+      minuteur: 120

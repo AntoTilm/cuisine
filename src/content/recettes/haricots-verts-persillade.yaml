@@ -1,0 +1,42 @@
+titre: Haricots verts à la persillade
+cuisine: francaise
+type: accompagnement
+famille: legumes
+resume: "Des haricots verts encore un peu croquants, roulés dans le beurre avec de l'ail et du persil. Le légume qui va avec toutes les viandes."
+portions:
+  base: 4
+
+ingredients:
+  - items:
+      - { nom: Haricots verts, qte: 600, unite: g, note: "extra-fins" }
+      - { nom: Beurre, qte: 30, unite: g }
+      - { nom: Ail, qte: 2, unite: gousse }
+      - { nom: Persil plat, qte: 0.5, unite: botte }
+      - { nom: Échalote, qte: 1, mode: chef }
+      - { nom: Gros sel }
+      - { nom: Poivre }
+
+simple:
+  temps: { preparation: 10, cuisson: 12 }
+  etapes:
+    - texte: "Équeuter les haricots. Les cuire 6 à 8 min à l'eau bouillante bien salée : ils doivent rester un peu fermes."
+      minuteur: 420
+    - "Égoutter et passer sous l'eau froide pour garder la couleur."
+    - texte: "Faire mousser le beurre dans une poêle, ajouter les haricots et les rouler 2 min. Finir avec l'ail et le persil hachés, 1 min, puis poivrer."
+      minuteur: 180
+  astuces:
+    - "Avec des haricots surgelés, sauter l'étape de l'eau froide : 5 min de cuisson, puis la poêle."
+
+chef:
+  temps: { preparation: 15, cuisson: 12 }
+  etapes:
+    - titre: À l'anglaise
+      texte: "Cuire les haricots en deux fois dans une très grande eau salée à gros bouillons, sans couvrir, 6 min. Goûter : ils ne doivent plus crisser sous la dent."
+      minuteur: 360
+    - titre: Fixer
+      texte: "Les plonger dans l'eau glacée, puis les sécher dans un torchon. Cette étape peut se faire le matin."
+    - titre: L'échalote
+      texte: "La ciseler et la faire suer 2 min dans la moitié du beurre."
+      minuteur: 120
+    - titre: Lustrer
+      texte: "Ajouter les haricots avec une cuillère d'eau et le reste du beurre, remuer jusqu'à ce qu'ils brillent. Persillade hors du feu, poivre."

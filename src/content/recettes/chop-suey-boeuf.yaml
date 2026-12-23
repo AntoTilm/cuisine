@@ -79,7 +79,10 @@ sources:
   - titre: "Chop suey au bœuf, Cooking With Morgane (YouTube)"
     url: https://www.youtube.com/watch?v=4D9G-bMno_A
 
+comprend:
+  - { nom: "Légumes sautés" }
+
 assiette:
   - role: feculent
-    choix: [riz-blanc]
+    choix: [riz-blanc, riz-cantonais, nouilles-sautees-soja]
     defaut: [riz-blanc]

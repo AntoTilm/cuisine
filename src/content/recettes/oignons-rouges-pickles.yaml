@@ -1,0 +1,39 @@
+titre: Oignons rouges au vinaigre
+cuisine: americaine
+type: accompagnement
+famille: a-cote
+resume: "Des pickles minute, roses et croquants. Ils réveillent un burger, des tacos, un chawarma ou une tranche de rôti froid."
+portions:
+  base: 8
+
+ingredients:
+  - items:
+      - { nom: Oignon rouge, qte: 2 }
+      - { nom: Vinaigre de cidre, qte: 15, unite: cl, cle: vinaigre }
+      - { nom: Eau, qte: 10, unite: cl }
+      - { nom: Sucre, qte: 1, unite: cs }
+      - { nom: Sel, qte: 1, unite: cc }
+      - { nom: Graines de coriandre, qte: 0.5, unite: cc, mode: chef }
+      - { nom: Grains de poivre, qte: 6, mode: chef, rayon: epicerie }
+      - { nom: Laurier, qte: 1, unite: feuille, mode: chef }
+
+simple:
+  temps: { preparation: 5, cuisson: 3, attente: 30 }
+  etapes:
+    - "Émincer les oignons très finement et les tasser dans un bocal."
+    - "Chauffer {vinaigre} de vinaigre avec l'eau, le sucre et le sel jusqu'à ce que tout soit dissous. Verser sur les oignons."
+    - texte: "Laisser refroidir 30 min avant de servir. Se garde deux semaines au frigo."
+      minuteur: 1800
+
+chef:
+  temps: { preparation: 10, cuisson: 5, attente: 720 }
+  etapes:
+    - titre: Ébouillanter
+      texte: "Émincer à la mandoline, puis verser de l'eau bouillante sur les oignons dans une passoire : ils perdent leur piquant et garderont une couleur vive."
+    - titre: La saumure
+      texte: "Torréfier la coriandre et le poivre 1 min, ajouter {vinaigre} de vinaigre, l'eau, le sucre, le sel et le laurier. Porter à frémissement."
+      minuteur: 60
+    - titre: Mariner
+      texte: "Verser bouillant sur les oignons, tasser pour qu'ils soient immergés, fermer et laisser une nuit au frigo."
+
+voirAussi: [tacos-boeuf-hache, hamburger]

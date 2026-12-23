@@ -97,5 +97,5 @@ sources:
 
 assiette:
   - role: legume
-    choix: [salade-composee]
+    choix: [salade-composee, salade-verte]
     defaut: [salade-composee]

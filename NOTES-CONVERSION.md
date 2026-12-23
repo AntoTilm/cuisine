@@ -110,3 +110,16 @@ Femmes (site bloqué), les shorts sans sous-titres (sauce teriyaki, bœuf à la 
   Écrites sans source vidéo. Le chawarma et le taboulé sont dans les idées.
 - Page **Chaînes à suivre** : tes chaînes (Etchebest, Cooking With Morgane, Fallow) et d'autres par cuisine, avec
   les vidéos qui ont donné une recette du carnet et d'autres à essayer (aussi dans les idées).
+
+## Accompagnements (décembre 2026)
+
+- 37 recettes ajoutées : 33 accompagnements et 4 sauces. Celles qui ont une source la citent en bas de page, avec des
+  quantités parfois adaptées au nombre de personnes ; les autres sont des classiques écrits sans source. **À relire.**
+  Les versions grande cuisine sont écrites pour le carnet.
+- Les **pommes de terre rôties à la graisse de canard** et la **salade poire, noix et persil** reprennent la méthode du
+  confit de canard et de l'entrecôte au four, avec des quantités pour 4.
+- Dans les recettes existantes, seuls les liens vers les accompagnements ont changé, pas les ingrédients ni les étapes.
+  La fondue et le hachis proposent maintenant une salade verte d'office, à la place de la salade composée ; la tourte
+  propose des petits pois, comme le dit sa recette.
+- Liste de courses : les pommes de terre farineuses et les oignons nouveaux étaient rangés à l'épicerie et à la
+  boucherie. Corrigé, avec une soixantaine d'ingrédients qui tombaient dans « Divers ».

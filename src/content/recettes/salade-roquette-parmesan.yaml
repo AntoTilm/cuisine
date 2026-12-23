@@ -1,0 +1,43 @@
+titre: Roquette, parmesan et balsamique
+cuisine: italienne
+origine: Italie
+type: accompagnement
+famille: salades
+resume: "La salade qui suit une assiette de pâtes ou une pizza : poivrée, citronnée, prête en cinq minutes."
+portions:
+  base: 4
+
+ingredients:
+  - items:
+      - { nom: Roquette, qte: 150, unite: g, rayon: fruits-legumes }
+      - { nom: Parmesan, qte: 50, unite: g, note: "en copeaux" }
+      - { nom: Tomates cerises, qte: 200, unite: g }
+      - { nom: Pignons de pin, qte: 30, unite: g, mode: chef, rayon: epicerie }
+      - { nom: Citron, qte: 0.5, note: "le jus" }
+      - { nom: Vinaigre balsamique, qte: 1, unite: cs }
+      - { nom: Huile d'olive, qte: 3, unite: cs }
+      - { nom: Sel }
+      - { nom: Poivre }
+
+simple:
+  temps: { preparation: 5, cuisson: 0 }
+  etapes:
+    - "Couper les tomates cerises en deux et les saler."
+    - "Mélanger la roquette et les tomates avec l'huile, quelques gouttes de citron et le balsamique."
+    - "Tailler des copeaux de parmesan à l'économe par-dessus. Poivrer."
+
+chef:
+  temps: { preparation: 10, cuisson: 3 }
+  etapes:
+    - titre: Les pignons
+      texte: "Les dorer 3 min à sec en les remuant sans arrêt."
+      minuteur: 180
+    - titre: Les tomates
+      texte: "Les couper, les saler et les laisser 10 min : leur jus entre dans l'assaisonnement."
+      minuteur: 600
+    - titre: Assaisonner
+      texte: "Citron et sel, puis l'huile. Enrober la roquette à la main, très légèrement : elle flétrit vite."
+    - titre: Finir
+      texte: "Copeaux de parmesan, pignons, et le balsamique en gouttes sur le dessus, pas mélangé."
+
+voirAussi: [salade-composee]

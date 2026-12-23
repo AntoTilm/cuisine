@@ -1,0 +1,57 @@
+titre: Fattouche
+cuisine: mediterraneenne
+origine: Liban
+type: accompagnement
+famille: salades
+saison: ete
+resume: "La salade libanaise au pain grillé et au sumac, acidulée à la mélasse de grenade. Avec tout ce qui sort du gril."
+portions:
+  base: 4
+
+ingredients:
+  - groupe: La salade
+    items:
+      - { nom: Laitue romaine, qte: 1 }
+      - { nom: Tomate, qte: 3 }
+      - { nom: Concombre, qte: 1 }
+      - { nom: Radis, qte: 6, mode: chef, rayon: fruits-legumes }
+      - { nom: Oignons nouveaux, qte: 4 }
+      - { nom: Persil plat, qte: 1, unite: bouquet }
+      - { nom: Menthe fraîche, qte: 0.5, unite: bouquet }
+      - { nom: Pain libanais, qte: 2 }
+  - groupe: La sauce
+    items:
+      - { nom: Citron, qte: 2, note: "le jus" }
+      - { nom: Ail, qte: 1, unite: gousse }
+      - { nom: Sumac, qte: 2, unite: cs, rayon: epicerie, cle: sumac }
+      - { nom: Mélasse de grenade, qte: 1, unite: cs, rayon: epicerie }
+      - { nom: Huile d'olive, qte: 5, unite: cs }
+      - { nom: Sel, qte: 1, unite: cc }
+
+simple:
+  temps: { preparation: 20, cuisson: 5 }
+  etapes:
+    - texte: "Couper le pain en morceaux, le mélanger avec 2 c. à soupe d'huile et la moitié du sumac. Griller au four à 200 °C, 3 à 5 min, en surveillant."
+      minuteur: 240
+    - "Mélanger l'ail pressé, le sel, le jus de citron, la mélasse, le reste du sumac et de l'huile."
+    - "Couper les légumes en gros morceaux, hacher les herbes, et mélanger avec la sauce. Ajouter le pain au dernier moment."
+
+chef:
+  temps: { preparation: 30, cuisson: 5 }
+  etapes:
+    - titre: Le pain
+      texte: "Ouvrir les pains en deux feuilles fines, les casser à la main, les huiler et les griller jusqu'à ce qu'ils sonnent creux. Sumac à la sortie du four : il brûle à la chaleur."
+      minuteur: 300
+    - titre: La sauce
+      texte: "Piler l'ail avec le sel, ajouter le citron et la mélasse, puis l'huile. Laisser {sumac} de sumac, moins une cuillère, infuser 10 min dedans."
+      minuteur: 600
+    - titre: Les légumes
+      texte: "Épépiner le concombre, couper la romaine en larges rubans, laisser les herbes en feuilles entières."
+    - titre: Servir
+      texte: "Mélanger légumes et sauce, puis la moitié du pain pour qu'il s'imbibe, et l'autre moitié dessus pour le croquant. Finir au sumac."
+
+sources:
+  - titre: "Salade fatouche, recette de Candice (RTBF)"
+    url: https://www.rtbf.be/article/expresscette-de-candice-salade-fatouche-fattoush-libanaise-10938756
+
+voirAussi: [taboule-libanais]

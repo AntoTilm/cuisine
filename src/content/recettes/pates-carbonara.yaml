@@ -45,4 +45,4 @@ chef:
 
 assiette:
   - role: legume
-    choix: [salade-composee]
+    choix: [salade-roquette-parmesan, salade-composee, salade-verte]

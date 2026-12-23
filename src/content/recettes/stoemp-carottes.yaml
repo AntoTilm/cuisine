@@ -1,0 +1,61 @@
+titre: Stoemp aux carottes
+cuisine: belge
+origine: Bruxelles
+type: accompagnement
+famille: pommes-de-terre
+saison: hiver
+resume: "La purée bruxelloise écrasée avec ses légumes : ici des carottes, avec du beurre et une pointe de muscade. Parfait sous une saucisse ou des boulets."
+portions:
+  base: 4
+
+ingredients:
+  - groupe: La base
+    items:
+      - { nom: Pommes de terre à chair farineuse, qte: 800, unite: g, note: "Bintje" }
+      - { nom: Carotte, qte: 500, unite: g, cle: carottes }
+      - { nom: Oignon, qte: 1 }
+      - { nom: Beurre, qte: 60, unite: g }
+      - { nom: Lait entier, qte: 10, unite: cl, cle: lait }
+      - { nom: Noix de muscade }
+      - { nom: Sel }
+      - { nom: Poivre }
+  - groupe: La finition
+    items:
+      - { nom: Lard fumé, qte: 150, unite: g, mode: chef, optionnel: true, note: "en dés" }
+      - { nom: Thym, qte: 2, unite: brin, mode: chef }
+      - { nom: Persil plat, qte: 0.25, unite: botte }
+
+simple:
+  temps: { preparation: 15, cuisson: 30 }
+  etapes:
+    - "Éplucher les pommes de terre et les couper en morceaux. Couper les carottes en rondelles plus fines : elles cuisent moins vite."
+    - texte: "Faire revenir l'oignon émincé 5 min dans une noix de beurre, dans la casserole. Ajouter les légumes, couvrir d'eau à hauteur, saler et cuire 20 min."
+      minuteur: 1200
+    - "Bien égoutter, puis écraser au presse-purée avec le reste du beurre et {lait} de lait chaud. Garder des morceaux : un stoemp n'est pas une purée lisse."
+    - "Poivrer, râper un peu de muscade et parsemer de persil."
+  astuces:
+    - "Même méthode avec des poireaux, des épinards, du chou frisé ou des choux de Bruxelles. Les légumes verts se cuisent à part."
+
+chef:
+  temps: { preparation: 20, cuisson: 40 }
+  etapes:
+    - titre: Les pommes de terre
+      texte: "Les cuire à part, départ à l'eau froide salée, 20 min à partir de l'ébullition, puis les sécher 1 min sur le feu."
+      minuteur: 1200
+    - titre: Les carottes
+      texte: "Pendant ce temps, faire suer l'oignon dans une noix de beurre, ajouter {carottes} de carottes en petits dés, le thym et un fond d'eau. Couvrir et étuver 15 min, puis découvrir pour les glacer."
+      minuteur: 900
+    - titre: Le lard
+      texte: "Le faire rissoler à sec jusqu'à ce qu'il croustille. Garder la graisse."
+    - titre: Écraser
+      texte: "Écraser les pommes de terre au presse-purée, incorporer le reste du beurre et {lait} de lait chaud, puis une cuillère de graisse de lard. Ajouter les carottes en les écrasant à moitié."
+    - titre: Servir
+      texte: "Muscade, poivre, lard croustillant et persil par-dessus."
+  astuces:
+    - "Étuver les carottes au lieu de les bouillir concentre leur sucre et évite un stoemp aqueux."
+
+sources:
+  - titre: "Des recettes de stoemp (RTBF)"
+    url: https://www.rtbf.be/article/des-recettes-de-stoemp-9116410
+
+voirAussi: [puree-maison]

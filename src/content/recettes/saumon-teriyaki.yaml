@@ -68,7 +68,10 @@ sources:
     url: https://www.youtube.com/watch?v=zzN5bhc5_PQ
 voirAussi: [sauce-teriyaki]
 
+comprend:
+  - { nom: "Riz rond", recette: riz-blanc }
+
 assiette:
   - role: legume
-    choix: [salade-concombre-wakame]
+    choix: [salade-concombre-wakame, pak-choi-ail-huitre, concombre-ecrase]
     defaut: [salade-concombre-wakame]

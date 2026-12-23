@@ -2,6 +2,8 @@ titre: Chou-fleur rôti entier, tahini et grenade
 cuisine: healthy
 origine: À la façon d'Ottolenghi
 type: plat
+aussi: [accompagnement]
+famille: legumes
 resume: Un chou-fleur entier poché puis rôti à four très chaud jusqu'à être doré et fondant, servi avec tahini, herbes, grenade et sumac.
 portions:
   base: 4
@@ -67,3 +69,9 @@ sources:
   - titre: "Whole Roasted Cauliflower, méthode Ottolenghi (YouTube)"
     url: https://www.youtube.com/watch?v=I152PpC4Vnc
 voirAussi: [aubergines-roties-yaourt-safran, mejadra]
+
+assiette:
+  - role: feculent
+    choix: [mejadra, semoule, pain]
+  - role: legume
+    choix: [fattouche, taboule-libanais]

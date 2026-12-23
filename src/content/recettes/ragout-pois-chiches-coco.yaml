@@ -68,3 +68,9 @@ notes:
 sources:
   - titre: "Alison Roman's Internet-Famous Chickpea Stew (NYT Cooking, YouTube)"
     url: https://www.youtube.com/watch?v=jaN3qsqXt38
+
+assiette:
+  - role: feculent
+    choix: [riz-blanc, semoule, pain]
+  - role: legume
+    choix: [concombre-ecrase, fattouche]

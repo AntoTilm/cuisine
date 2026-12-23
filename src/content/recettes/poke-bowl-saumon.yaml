@@ -78,3 +78,7 @@ sources:
   - titre: "Poke Bowl (Cooking With Morgane, YouTube)"
     url: https://www.youtube.com/watch?v=neLfSG9C8VU
 voirAussi: [saumon-teriyaki, salade-concombre-wakame]
+
+comprend:
+  - { nom: "Riz vinaigré" }
+  - { nom: "Légumes croquants" }

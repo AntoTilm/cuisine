@@ -1,12 +1,21 @@
 ---
 import Base from '../layouts/Base.astro';
 import ListeRecettes from '../components/ListeRecettes.astro';
-import { recettesListees, parCuisine, lien } from '../lib/recettes.js';
-import { TYPES } from '../data/cuisines.js';
+import { recettesListees, parCuisine, typesDe, lien } from '../lib/recettes.js';
+import { TYPES, pluriel } from '../data/cuisines.js';
+import { FAMILLES } from '../data/accompagnements.js';
 
 const recettes = await recettesListees();
-const cuisines = parCuisine(recettes);
-const typesPresents = Object.entries(TYPES).filter(([t]) => recettes.some((r) => r.data.type === t));
+// Dans chaque cuisine : entrées, plats, accompagnements, sauces, desserts, puis l'ordre alphabétique.
+const ordre = Object.keys(TYPES);
+const cuisines = parCuisine([...recettes].sort((a, b) => ordre.indexOf(a.data.type) - ordre.indexOf(b.data.type)));
+const types = ordre
+  .map((t) => ({ type: t, nom: pluriel(t), nombre: recettes.filter((r) => typesDe(r).includes(t)).length }))
+  .filter((t) => t.nombre);
+const groupes = {
+  types: Object.fromEntries(types.map((t) => [t.type, t.nom])),
+  familles: Object.fromEntries(Object.entries(FAMILLES).map(([slug, x]) => [slug, x.titre])),
+};
 ---
 
 <Base titre="Carnet de cuisine" page="recettes">
@@ -47,17 +56,50 @@ const typesPresents = Object.entries(TYPES).filter(([t]) => recettes.some((r) =>
       </ol>
     </nav>
 
-    <div class="filtres" role="group" aria-label="Filtrer par type de plat">
-      <span class="legende">Afficher</span>
-      <button class="puce" type="button" data-filtre="" aria-pressed="true">Tout</button>
+    <div class="filtres" id="recettes" role="group" aria-label="Filtrer et ranger les recettes">
+      <button class="puce" type="button" data-filtre="" aria-pressed="true">Tout <span class="nb">{recettes.length}</span></button>
       {
-        typesPresents.map(([t, nom]) => (
-          <button class="puce" type="button" data-filtre={t} aria-pressed="false">
-            {nom === 'Entrée' ? 'Entrées' : nom === 'Plat' ? 'Plats' : `${nom}s`}
+        types.map((t) => (
+          <button class="puce" type="button" data-filtre={t.type} aria-pressed="false">
+            {t.nom} <span class="nb">{t.nombre}</span>
           </button>
         ))
       }
+      <div class="filtres-listes">
+        <label class="filtre-liste">
+          Ranger par
+          <select id="tri">
+            <option value="cuisine">Cuisine</option>
+            <option value="type">Type de plat</option>
+            <option value="duree">Temps, du plus court au plus long</option>
+            <option value="titre">Ordre alphabétique</option>
+          </select>
+        </label>
+        <label class="filtre-liste">
+          Temps
+          <select id="temps">
+            <option value="">Peu importe</option>
+            <option value="20">20 min au plus</option>
+            <option value="40">40 min au plus</option>
+            <option value="60">1 h au plus</option>
+          </select>
+        </label>
+        <label class="filtre-liste">
+          Saison
+          <select id="saison">
+            <option value="">Toute l’année</option>
+            <option value="hiver">Hiver</option>
+            <option value="ete">Été</option>
+          </select>
+        </label>
+      </div>
     </div>
+    <p class="aide-accompagnements" id="aide-accompagnements" hidden>
+      <a href={lien('accompagnements/')}>Que servir avec quel plat ? Voir la page des accompagnements</a>
+    </p>
+    <p class="visuellement-cache" id="compte" aria-live="polite"></p>
+
+    <div id="vue-triee" hidden></div>
 
     {
       cuisines.map((c) => (
@@ -79,41 +121,121 @@ const typesPresents = Object.entries(TYPES).filter(([t]) => recettes.some((r) =>
       Aucune recette ne correspond. Essayer un autre mot, ou jeter un œil aux <a href={lien('idees/')}>idées à tester</a>.
     </p>
   </div>
+
+  <script type="application/json" id="donnees-groupes" set:html={JSON.stringify(groupes)} />
 </Base>
 
 <script>
-  const champ = document.getElementById('recherche') as HTMLInputElement;
+  const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+  const champ = $<HTMLInputElement>('recherche');
+  const tri = $<HTMLSelectElement>('tri');
+  const temps = $<HTMLSelectElement>('temps');
+  const saison = $<HTMLSelectElement>('saison');
+  const vueTriee = $('vue-triee');
+  const aucun = $('aucun-resultat');
+  const aide = $('aide-accompagnements');
+  const compte = $('compte');
   const puces = document.querySelectorAll<HTMLButtonElement>('[data-filtre]');
   const sections = document.querySelectorAll<HTMLElement>('[data-section-cuisine]');
-  const aucun = document.getElementById('aucun-resultat')!;
+  const noms = JSON.parse($('donnees-groupes').textContent!);
+
+  // Chaque ligne garde sa liste d'origine, pour revenir au rangement par cuisine.
+  const lignes = [...document.querySelectorAll<HTMLElement>('.ligne')].map((li) => ({ li, liste: li.parentElement! }));
+  type Ligne = (typeof lignes)[number];
   let filtre = '';
 
   const normaliser = (s: string) =>
     s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/œ/g, 'oe').trim();
+  const parTitre = (a: Ligne, b: Ligne) => a.li.dataset.titre!.localeCompare(b.li.dataset.titre!, 'fr');
+  const parDuree = (a: Ligne, b: Ligne) => Number(a.li.dataset.duree) - Number(b.li.dataset.duree) || parTitre(a, b);
+
+  function groupe(titre: string, contenu: Ligne[]) {
+    const s = document.createElement('section');
+    s.className = 'section-cuisine';
+    if (titre) {
+      const tete = document.createElement('header');
+      const h = document.createElement('h2');
+      h.textContent = titre;
+      tete.append(h);
+      s.append(tete);
+    }
+    const ul = document.createElement('ul');
+    ul.className = 'lignes';
+    ul.append(...contenu.map((l) => l.li));
+    s.append(ul);
+    return s;
+  }
+
+  function parGroupe(visibles: Ligne[], cles: Record<string, string>, cle: (l: Ligne) => string) {
+    return Object.entries(cles)
+      .map(([id, nom]) => ({ nom, contenu: visibles.filter((l) => cle(l) === id).sort(parTitre) }))
+      .filter((g) => g.contenu.length)
+      .map((g) => groupe(g.nom, g.contenu));
+  }
 
   function appliquer() {
     const mots = normaliser(champ.value).split(/\s+/).filter(Boolean);
-    let total = 0;
-    sections.forEach((s) => {
-      let visibles = 0;
-      s.querySelectorAll<HTMLElement>('.ligne').forEach((l) => {
-        const ok = (!filtre || l.dataset.type === filtre) && mots.every((m) => l.dataset.recherche!.includes(m));
-        l.hidden = !ok;
-        if (ok) visibles++;
-      });
-      s.hidden = visibles === 0;
-      total += visibles;
+    const max = Number(temps.value) || Infinity;
+    const visibles = lignes.filter(({ li }) => {
+      const d = li.dataset;
+      const ok =
+        (!filtre || d.types!.split(' ').includes(filtre)) &&
+        Number(d.duree) <= max &&
+        // Une recette sans saison convient toute l'année.
+        (!saison.value || !d.saison || d.saison === saison.value) &&
+        mots.every((m) => d.recherche!.includes(m));
+      li.hidden = !ok;
+      return ok;
     });
-    aucun.hidden = total > 0;
+
+    lignes.forEach((l) => l.liste.append(l.li));
+    const parCuisine = tri.value === 'cuisine';
+    vueTriee.hidden = parCuisine;
+    sections.forEach((s) => (s.hidden = !parCuisine || !s.querySelector('.ligne:not([hidden])')));
+    if (parCuisine) vueTriee.replaceChildren();
+    else if (tri.value === 'type') {
+      vueTriee.replaceChildren(
+        ...(filtre === 'accompagnement'
+          ? parGroupe(visibles, noms.familles, (l) => l.li.dataset.famille!)
+          : parGroupe(visibles, noms.types, (l) => filtre || l.li.dataset.type!)),
+      );
+    } else vueTriee.replaceChildren(groupe('', [...visibles].sort(tri.value === 'duree' ? parDuree : parTitre)));
+
+    puces.forEach((p) => p.setAttribute('aria-pressed', String(p.dataset.filtre === filtre)));
+    aucun.hidden = visibles.length > 0;
+    aide.hidden = filtre !== 'accompagnement';
+    compte.textContent = `${visibles.length} recette${visibles.length > 1 ? 's' : ''}`;
+
+    // Les réglages restent dans l'adresse : on les retrouve en revenant d'une recette.
+    const u = new URL(location.href);
+    const garder = (cle: string, v: string) => (v ? u.searchParams.set(cle, v) : u.searchParams.delete(cle));
+    garder('type', filtre);
+    garder('tri', parCuisine ? '' : tri.value);
+    garder('temps', temps.value);
+    garder('saison', saison.value);
+    garder('q', champ.value.trim());
+    history.replaceState(null, '', u);
   }
 
+  const p = new URL(location.href).searchParams;
+  const reprendre = (s: HTMLSelectElement, v: string | null) => {
+    if (v && [...s.options].some((o) => o.value === v)) s.value = v;
+  };
+  filtre = p.get('type') && p.get('type')! in noms.types ? p.get('type')! : '';
+  reprendre(tri, p.get('tri'));
+  reprendre(temps, p.get('temps'));
+  reprendre(saison, p.get('saison'));
+  if (p.get('q')) champ.value = p.get('q')!;
+
   champ.addEventListener('input', appliquer);
-  puces.forEach((p) =>
-    p.addEventListener('click', () => {
-      filtre = p.dataset.filtre || '';
-      puces.forEach((x) => x.setAttribute('aria-pressed', String(x === p)));
+  [tri, temps, saison].forEach((s) => s.addEventListener('change', appliquer));
+  puces.forEach((b) =>
+    b.addEventListener('click', () => {
+      filtre = b.dataset.filtre || '';
+      // Les accompagnements se cherchent par famille plutôt que par pays.
+      if (filtre === 'accompagnement' && tri.value === 'cuisine') tri.value = 'type';
       appliquer();
     }),
   );
-  if (champ.value) appliquer();
+  appliquer();
 </script>

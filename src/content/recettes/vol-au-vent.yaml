@@ -109,8 +109,8 @@ sources:
 
 assiette:
   - role: feculent
-    choix: [frites-maison, friterie, frites-au-four, puree-maison]
+    choix: [frites-maison, friterie, frites-au-four, puree-maison, croquettes-pommes-de-terre, riz-pilaf]
     defaut: [frites-maison]
   - role: legume
-    choix: [salade-composee]
+    choix: [salade-composee, salade-verte, petits-pois-a-la-francaise, carottes-glacees]
     defaut: [salade-composee]

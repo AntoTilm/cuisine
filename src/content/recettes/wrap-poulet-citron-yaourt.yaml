@@ -71,3 +71,9 @@ chef:
     - "Les hauts de cuisse sans peau fonctionnent aussi : un peu plus gras, encore plus moelleux."
 
 voirAussi: [chawarma-poulet, tzatziki, poulet-au-citron]
+
+assiette:
+  - role: feculent
+    choix: [potatoes-au-four, frites-au-four, batata-harra]
+  - role: legume
+    choix: [coleslaw, fattouche]

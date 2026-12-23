@@ -114,8 +114,13 @@ notes:
   - titre: Le reste du menu
     texte: "Servi avec un gratin dauphinois, préparé à l'avance et repassé 15 min à 200 °C pendant que la viande cuit."
 
+comprend:
+  - { nom: "Salade poire, noix et persil", recette: salade-poire-noix }
+  - { nom: "Sauce au cognac" }
 
 assiette:
   - role: feculent
-    choix: [gratin-dauphinois, pommes-de-terre-hasselback, frites-maison, puree-maison]
+    choix: [gratin-dauphinois, pommes-sarladaises, pommes-de-terre-roties-graisse-canard, pommes-grenaille, pommes-de-terre-hasselback, croquettes-pommes-de-terre, frites-maison, puree-maison]
     defaut: [gratin-dauphinois]
+  - role: legume
+    choix: [haricots-verts-persillade, champignons-persillade, epinards-a-la-creme]

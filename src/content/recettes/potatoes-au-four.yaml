@@ -1,0 +1,46 @@
+titre: Potatoes épicées au four
+cuisine: americaine
+type: accompagnement
+famille: pommes-de-terre
+resume: "Des quartiers de pommes de terre avec la peau, au paprika fumé et à l'ail, rôtis jusqu'à être croustillants. Pour les burgers, les ailes de poulet et les tacos."
+portions:
+  base: 4
+
+ingredients:
+  - items:
+      - { nom: Pommes de terre, qte: 1, unite: kg, note: "à chair ferme ou jaune" }
+      - { nom: Huile d'olive, qte: 3, unite: cs }
+      - { nom: Fécule de maïs, qte: 1, unite: cs, mode: chef }
+      - { nom: Paprika fumé, qte: 2, unite: cc, rayon: epicerie }
+      - { nom: Ail en poudre, qte: 1, unite: cc, rayon: epicerie }
+      - { nom: Origan séché, qte: 1, unite: cc }
+      - { nom: Piment de Cayenne, qte: 1, unite: pincee, optionnel: true, rayon: epicerie }
+      - { nom: Sel, qte: 1, unite: cc }
+      - { nom: Poivre }
+
+simple:
+  temps: { preparation: 10, cuisson: 40 }
+  etapes:
+    - "Préchauffer le four à 210 °C. Laver les pommes de terre et les couper en quartiers sans les éplucher. Bien les sécher."
+    - "Les mélanger avec l'huile, les épices, le sel et le poivre."
+    - texte: "Les étaler côté chair sur une plaque couverte de papier cuisson, sans les superposer. Enfourner 35 à 40 min en les retournant une fois."
+      minuteur: 2250
+
+chef:
+  temps: { preparation: 20, cuisson: 45 }
+  etapes:
+    - titre: Tremper
+      texte: "Couper des quartiers réguliers et les laisser 15 min dans l'eau froide pour retirer l'amidon."
+      minuteur: 900
+    - titre: Précuire
+      texte: "Les blanchir 5 min à l'eau bouillante salée, égoutter et laisser fumer jusqu'à ce qu'ils soient secs."
+      minuteur: 300
+    - titre: Enrober
+      texte: "Mélanger la fécule et les épices, en saupoudrer les quartiers, puis ajouter l'huile : la fécule fait une croûte fine et craquante."
+    - titre: Rôtir
+      texte: "Plaque préchauffée à 220 °C, côté chair en dessous, 20 min sans y toucher. Retourner et poursuivre 10 à 15 min."
+      minuteur: 1200
+  astuces:
+    - "L'ail en poudre, pas de l'ail frais : à 220 °C, le frais brûle."
+
+voirAussi: [frites-au-four]

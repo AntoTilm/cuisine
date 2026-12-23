@@ -1,0 +1,57 @@
+titre: Riz rouge mexicain
+cuisine: americaine
+origine: Mexique
+type: accompagnement
+famille: riz-cereales
+resume: "L'arroz rojo : du riz cuit dans un bouillon à la tomate, à l'ail et à l'oignon. Avec les tacos et le chili."
+portions:
+  base: 4
+
+ingredients:
+  - items:
+      - { nom: Riz long grain, qte: 200, unite: g, cle: riz }
+      - { nom: Bouillon de volaille, qte: 43, unite: cl, cle: bouillon }
+      - { nom: Concentré de tomate, qte: 2.5, unite: cs, mode: simple }
+      - { nom: Tomate, qte: 2, mode: chef, note: "bien mûres" }
+      - { nom: Concentré de tomate, qte: 1, unite: cs, mode: chef }
+      - { nom: Oignon, qte: 0.5 }
+      - { nom: Ail, qte: 2, unite: gousse }
+      - { nom: Huile d'olive, qte: 1.5, unite: cs }
+      - { nom: Piment jalapeño, qte: 1, optionnel: true, note: "entier, il parfume sans piquer" }
+      - { nom: Coriandre fraîche, qte: 3, unite: brin }
+      - { nom: Sel }
+
+simple:
+  temps: { preparation: 5, cuisson: 20, attente: 10 }
+  etapes:
+    - texte: "Faire revenir l'ail et l'oignon hachés 4 à 5 min dans l'huile, à feu moyen."
+      minuteur: 270
+    - "Ajouter le riz, {bouillon} de bouillon, le concentré de tomate et du sel. Remuer jusqu'à ce que le concentré soit dissous."
+    - texte: "Poser le piment entier et un brin de coriandre dessus, couvrir et cuire 15 min à petit frémissement."
+      minuteur: 900
+    - texte: "Laisser reposer 10 min à couvert, retirer le piment et égrainer. Parsemer de coriandre."
+      minuteur: 600
+
+chef:
+  temps: { preparation: 15, cuisson: 25, attente: 10 }
+  etapes:
+    - titre: La base
+      texte: "Griller les tomates, l'oignon et l'ail à sec dans une poêle très chaude jusqu'à ce qu'ils noircissent par endroits. Les mixer avec le concentré."
+    - titre: Le riz
+      texte: "Le rincer, bien le sécher, puis le faire dorer 5 min dans l'huile en remuant : il prend un goût de noisette et reste détaché."
+      minuteur: 300
+    - titre: Saisir la sauce
+      texte: "Verser la purée de tomate sur le riz brûlant et la laisser réduire 2 min."
+      minuteur: 120
+    - titre: Cuire
+      texte: "Ajouter {bouillon} de bouillon chaud moins l'équivalent d'un petit verre, puisque les tomates rendent de l'eau. Piment entier et coriandre dessus, couvrir, 15 min à feu très doux."
+      minuteur: 900
+    - titre: Reposer
+      texte: "10 min à couvert, puis égrainer. Un trait de citron vert si on en a sous la main."
+      minuteur: 600
+
+sources:
+  - titre: "Mexican Red Rice (RecipeTin Eats, en anglais)"
+    url: https://www.recipetineats.com/mexican-red-rice/
+
+voirAussi: [tacos-boeuf-hache, chili-con-carne]

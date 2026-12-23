@@ -1,0 +1,46 @@
+titre: Carottes glacées
+cuisine: francaise
+type: accompagnement
+famille: legumes
+resume: "Cuites à couvert dans un fond d'eau avec du beurre et un peu de sucre, jusqu'à ce que le jus devienne un sirop brillant."
+portions:
+  base: 4
+
+ingredients:
+  - items:
+      - { nom: Carottes, qte: 800, unite: g, note: "nouvelles si possible" }
+      - { nom: Beurre, qte: 40, unite: g, cle: beurre }
+      - { nom: Sucre, qte: 1, unite: cs }
+      - { nom: Eau, qte: 20, unite: cl, mode: simple }
+      - { nom: Jus d'orange, qte: 10, unite: cl, mode: chef, rayon: fruits-legumes }
+      - { nom: Eau, qte: 15, unite: cl, mode: chef }
+      - { nom: Thym, qte: 2, unite: brin, mode: chef }
+      - { nom: Cumin en grains, qte: 0.5, unite: cc, mode: chef, optionnel: true }
+      - { nom: Persil plat, qte: 4, unite: brin }
+      - { nom: Sel }
+      - { nom: Poivre }
+
+simple:
+  temps: { preparation: 10, cuisson: 25 }
+  etapes:
+    - "Éplucher les carottes et les couper en rondelles ou en bâtons de même taille."
+    - texte: "Les mettre dans une sauteuse avec le beurre, le sucre, l'eau et du sel. Couvrir et cuire 15 min à feu moyen."
+      minuteur: 900
+    - texte: "Découvrir et laisser le liquide s'évaporer 5 à 8 min, en remuant, jusqu'à ce que les carottes brillent. Persil et poivre."
+      minuteur: 390
+
+chef:
+  temps: { preparation: 15, cuisson: 30 }
+  etapes:
+    - titre: Tailler
+      texte: "Tourner les carottes ou les couper en sifflets réguliers : une cuisson égale dépend d'une taille égale."
+    - titre: Le cumin
+      texte: "Le torréfier 1 min à sec dans la sauteuse."
+      minuteur: 60
+    - titre: Cuire à blanc
+      texte: "Ranger les carottes en une couche avec {beurre} de beurre, le sucre, le jus d'orange, l'eau, le thym et le sel. Couvrir d'un papier cuisson percé, 15 min à frémissement."
+      minuteur: 900
+    - titre: Glacer
+      texte: "Retirer le papier et réduire à feu vif en faisant rouler les carottes dans le sirop, jusqu'à ce qu'il nappe. S'arrêter avant qu'il ne caramélise."
+  astuces:
+    - "Si le sirop tranche et devient gras, une cuillère d'eau et un coup de poignet le rattrapent."

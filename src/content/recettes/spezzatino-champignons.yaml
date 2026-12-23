@@ -80,10 +80,14 @@ sources:
   - titre: "Spezzatino con funghi e patate, Piovono Ricette (blog GialloZafferano)"
     url: https://blog.giallozafferano.it/piovonoricette/ricetta-spezzatino-con-funghi-e-patate/
 
+comprend:
+  - { nom: "Pommes de terre" }
+  - { nom: "Champignons" }
+
 assiette:
   - role: autre
     titre: Pour saucer
     choix: [pain]
     defaut: [pain]
   - role: legume
-    choix: [salade-composee]
+    choix: [salade-verte, haricots-verts-persillade, salade-composee]

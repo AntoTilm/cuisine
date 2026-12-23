@@ -101,3 +101,7 @@ sources:
     url: https://www.rtbf.be/article/recette-la-choucroute-du-nouvel-an-d-un-gars-un-chef-11296139
   - titre: "Choucroute garnie, Hachette Vins"
     url: https://www.hachette-vins.com/cuisine-vins/274/choucroute-garnie
+
+comprend:
+  - { nom: "Pommes de terre" }
+  - { nom: "Choucroute" }

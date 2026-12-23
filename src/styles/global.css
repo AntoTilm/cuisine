@@ -362,6 +362,56 @@ select {
   color: var(--page);
 }
 
+.nb {
+  margin-left: 4px;
+  font-size: 0.85em;
+  opacity: 0.75;
+  font-variant-numeric: tabular-nums;
+}
+.filtres-listes {
+  flex-basis: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+  margin-top: 6px;
+}
+.filtre-liste {
+  max-width: 100%;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--texte-doux);
+  font-size: 0.95rem;
+}
+.filtre-liste select {
+  min-width: 0;
+  min-height: 40px;
+  max-width: 100%;
+  padding: 6px 8px;
+  color: var(--texte);
+  background: var(--surface);
+  border: 1.5px solid var(--ligne-forte);
+  border-radius: var(--rayon);
+}
+.aide-accompagnements {
+  margin-top: 16px;
+}
+.raccourcis {
+  margin-top: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+}
+.raccourcis a {
+  padding-block: 6px;
+}
+.ligne-avec {
+  display: block;
+  margin-top: 4px;
+  color: var(--marge);
+  font-size: 0.95rem;
+}
+
 .section-cuisine {
   margin-top: 56px;
   scroll-margin-top: 16px;
@@ -440,6 +490,7 @@ select {
     grid-column: 1;
     grid-row: auto;
     text-align: left;
+    white-space: normal;
   }
   .ligne-infos .duree {
     display: inline;
@@ -452,7 +503,7 @@ select {
   padding-block: calc(var(--carreau) * 1.5) var(--carreau);
 }
 .tete-page h1 {
-  font-size: clamp(2.5rem, 8vw, 4.5rem);
+  font-size: clamp(2.1rem, 9.5vw, 4.5rem);
   letter-spacing: -0.01em;
 }
 .tete-page .chapeau {
@@ -470,7 +521,7 @@ select {
   padding-block: calc(var(--carreau) * 1.5) var(--carreau);
 }
 .recette-tete h1 {
-  font-size: clamp(2.4rem, 7.5vw, 4.75rem);
+  font-size: clamp(2.1rem, 9.5vw, 4.75rem);
   letter-spacing: -0.01em;
   max-width: 16ch;
 }
@@ -1510,6 +1561,29 @@ select {
   outline-color: #e8c983;
 }
 
+.ardoise-legende {
+  margin-bottom: 8px;
+  font-family: var(--f-titre);
+  font-size: 1.15rem;
+  color: #e8c983;
+}
+.ardoise-inclus {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+}
+.ardoise-inclus li::before {
+  content: '✓';
+  margin-right: 8px;
+  color: #e8c983;
+}
+.ardoise-inclus a {
+  color: var(--craie);
+}
+
 /* Accompagnements rangés sous leur plat dans la liste de courses. */
 .recette-liste.accompagnement {
   padding-left: 18px;
@@ -1527,6 +1601,51 @@ select {
   display: block;
   font-size: 0.82rem;
   color: var(--texte-doux);
+}
+
+/* --- Accompagnements ------------------------------------------------------------- */
+.servir-avec {
+  margin-top: 40px;
+}
+.servir-avec > label {
+  display: block;
+  font-family: var(--f-titre);
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+}
+.servir-avec > select {
+  width: 100%;
+  max-width: 34rem;
+  min-height: 48px;
+  padding: 8px 12px;
+  background: var(--surface);
+  border: 1.5px solid var(--ligne-forte);
+  border-radius: var(--rayon);
+}
+#resultat-plat {
+  margin-top: 16px;
+  padding: 20px 22px;
+  background: var(--surface);
+  border: 1px solid var(--ligne-forte);
+  border-radius: var(--rayon);
+}
+.servir-groupes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px 32px;
+  margin-bottom: 20px;
+}
+.servir-groupe ul {
+  list-style: none;
+  margin: 6px 0 0;
+  padding: 0;
+}
+.servir-groupe li {
+  padding-block: 5px;
+}
+.servir-groupe .detail {
+  color: var(--texte-doux);
+  font-size: 0.88rem;
 }
 
 /* --- Chaînes à suivre ------------------------------------------------------------- */

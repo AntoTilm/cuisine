@@ -68,7 +68,7 @@ sources:
 
 assiette:
   - role: feculent
-    choix: [riz-blanc, riz-cantonais]
+    choix: [riz-blanc, riz-cantonais, riz-coco, nouilles-sautees-soja]
     defaut: [riz-blanc]
   - role: legume
-    choix: [legumes-sautes-wok]
+    choix: [legumes-sautes-wok, pak-choi-ail-huitre, concombre-ecrase, salade-concombre-wakame]

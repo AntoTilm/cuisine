@@ -1,0 +1,62 @@
+titre: Ratatouille
+cuisine: mediterraneenne
+origine: Nice
+type: accompagnement
+famille: legumes
+saison: ete
+resume: "Aubergines, courgettes, poivrons et tomates mijotés à l'huile d'olive. Chaude avec une viande, froide le lendemain avec des œufs."
+portions:
+  base: 4
+
+ingredients:
+  - items:
+      - { nom: Courgette, qte: 4, note: "petites" }
+      - { nom: Aubergine, qte: 2 }
+      - { nom: Poivron, qte: 2, note: "rouges" }
+      - { nom: Tomate, qte: 4, note: "grosses et mûres" }
+      - { nom: Oignon, qte: 2 }
+      - { nom: Ail, qte: 2, unite: gousse }
+      - { nom: Huile d'olive, qte: 4, unite: cs, mode: simple }
+      - { nom: Huile d'olive, qte: 8, unite: cs, mode: chef }
+      - { nom: Sucre, qte: 0.5, unite: cc }
+      - { nom: Thym, qte: 3, unite: brin, mode: chef }
+      - { nom: Laurier, qte: 1, unite: feuille, mode: chef }
+      - { nom: Basilic frais, qte: 0.5, unite: bouquet }
+      - { nom: Sel }
+      - { nom: Poivre }
+
+simple:
+  temps: { preparation: 20, cuisson: 45 }
+  etapes:
+    - "Couper les aubergines, les courgettes et les poivrons en morceaux de 2 cm. Hacher les oignons."
+    - texte: "Faire fondre les oignons dans l'huile 8 min à feu doux. Ajouter les aubergines et les courgettes, 3 min à feu plus vif."
+      minuteur: 660
+    - texte: "Ajouter les poivrons, l'ail, le sucre, du sel, du poivre et la moitié du basilic. Couvrir et cuire 20 min à feu très doux."
+      minuteur: 1200
+    - texte: "Ajouter les tomates pelées et concassées, et cuire encore 10 min à découvert. Reste du basilic au moment de servir."
+      minuteur: 600
+
+chef:
+  temps: { preparation: 40, cuisson: 75 }
+  etapes:
+    - titre: Dégorger
+      texte: "Couper les aubergines en dés de 2 cm, les saler et les laisser 30 min dans une passoire. Les sécher."
+      minuteur: 1800
+    - titre: Chacun son tour
+      texte: "Sauter séparément, à feu vif et à l'huile d'olive, les aubergines, les courgettes, puis les poivrons, jusqu'à coloration. Les égoutter au fur et à mesure et les saler."
+    - titre: La fondue de tomates
+      texte: "Faire fondre les oignons, ajouter l'ail, les tomates mondées et concassées, le sucre, le thym et le laurier. Réduire 20 min jusqu'à une purée épaisse."
+      minuteur: 1200
+    - titre: Réunir
+      texte: "Mélanger les légumes à la fondue, 15 min à feu très doux à peine frémissant, sans remuer brutalement."
+      minuteur: 900
+    - titre: Reposer
+      texte: "Retirer du feu, laisser tiédir, puis basilic déchiré et un filet d'huile crue."
+  astuces:
+    - "Cuits à part, les légumes gardent leur forme et leur goût ; ensemble dès le départ, ils bouillent."
+
+sources:
+  - titre: "Ratatouille (France.fr)"
+    url: https://www.france.fr/fr/article/goutez-provence-recette-ratatouille/
+
+voirAussi: [legumes-grilles-au-four]

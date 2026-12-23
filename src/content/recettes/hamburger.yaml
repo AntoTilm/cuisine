@@ -62,7 +62,11 @@ chef:
 
 assiette:
   - role: feculent
-    choix: [frites-maison, frites-au-four, friterie, pommes-de-terre-hasselback]
+    choix: [frites-maison, frites-au-four, friterie, potatoes-au-four, pommes-de-terre-hasselback, mac-and-cheese]
     defaut: [frites-maison]
   - role: legume
-    choix: [salade-composee]
+    choix: [coleslaw, mais-grille, salade-composee]
+  - role: sauce
+    choix: [mayonnaise]
+  - role: autre
+    choix: [oignons-rouges-pickles]

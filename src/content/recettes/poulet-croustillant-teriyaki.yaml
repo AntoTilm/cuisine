@@ -67,8 +67,8 @@ voirAussi: [sauce-teriyaki]
 
 assiette:
   - role: feculent
-    choix: [riz-blanc]
+    choix: [riz-blanc, riz-cantonais, nouilles-sautees-soja]
     defaut: [riz-blanc]
   - role: legume
-    choix: [legumes-sautes-wok, salade-concombre-wakame]
+    choix: [legumes-sautes-wok, pak-choi-ail-huitre, concombre-ecrase, salade-concombre-wakame]
     defaut: [legumes-sautes-wok]

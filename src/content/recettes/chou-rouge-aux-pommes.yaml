@@ -1,0 +1,59 @@
+titre: Chou rouge aux pommes
+cuisine: belge
+origine: Flandre
+type: accompagnement
+famille: legumes
+saison: hiver
+resume: "Le chou rouge à la flamande, confit une heure et demie avec des pommes, du vinaigre et des clous de girofle. Encore meilleur réchauffé."
+portions:
+  base: 6
+
+ingredients:
+  - items:
+      - { nom: Chou rouge, qte: 1, note: "environ 1 kg", cle: chou }
+      - { nom: Pomme, qte: 2, note: "acidulées (Boskoop, Granny Smith)" }
+      - { nom: Oignon, qte: 1 }
+      - { nom: Beurre, qte: 30, unite: g }
+      - { nom: Vinaigre de vin rouge, qte: 1, unite: cs, mode: simple }
+      - { nom: Vinaigre de vin rouge, qte: 3, unite: cs, mode: chef }
+      - { nom: Cassonade, qte: 1, unite: cs }
+      - { nom: Clou de girofle, qte: 3 }
+      - { nom: Laurier, qte: 1, unite: feuille }
+      - { nom: Eau, qte: 10, unite: cl, mode: simple }
+      - { nom: Vin rouge, qte: 15, unite: cl, mode: chef }
+      - { nom: Gelée de groseille, qte: 1, unite: cs, mode: chef, optionnel: true, rayon: sucre }
+      - { nom: Sel }
+      - { nom: Poivre }
+
+simple:
+  temps: { preparation: 20, cuisson: 100 }
+  etapes:
+    - "Retirer les premières feuilles et le trognon du chou, puis l'émincer finement. Émincer l'oignon."
+    - texte: "Faire suer l'oignon au beurre 5 min dans une cocotte. Ajouter le chou et le laisser tomber 5 min."
+      minuteur: 600
+    - texte: "Ajouter les pommes en morceaux, le vinaigre, la cassonade, les épices, l'eau, du sel et du poivre. Couvrir et cuire 1 h 30 à feu doux, en remuant à mi-cuisson."
+      minuteur: 5400
+  astuces:
+    - "Le vinaigre dès le début fixe la couleur : sans acide, le chou vire au bleu."
+
+chef:
+  temps: { preparation: 30, cuisson: 105, attente: 720 }
+  etapes:
+    - titre: Mariner
+      texte: "La veille, émincer le chou très fin et le mélanger avec le vinaigre, la cassonade et une cuillère à café de sel. Au frigo une nuit."
+    - titre: Suer
+      texte: "Faire fondre l'oignon au beurre 8 min sans colorer. Ajouter le chou égoutté, garder la marinade."
+      minuteur: 480
+    - titre: Mouiller
+      texte: "Verser le vin rouge et la marinade, réduire d'un tiers, puis ajouter les pommes, le laurier et l'oignon piqué de clous de girofle."
+    - titre: Confire
+      texte: "Papier cuisson au contact, couvercle, 1 h 30 au four à 150 °C."
+      minuteur: 5400
+    - titre: Lustrer
+      texte: "Retirer les aromates, incorporer la gelée de groseille et réduire à découvert jusqu'à ce que le jus nappe."
+
+sources:
+  - titre: "Chou rouge à la flamande (Mad About Macarons, en anglais)"
+    url: https://www.madaboutmacarons.com/wprm_print/german-red-cabbage-recipe-chou-rouge-a-la-flamande
+
+voirAussi: [boulettes-a-la-liegeoise]

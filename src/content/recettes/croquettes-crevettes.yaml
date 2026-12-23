@@ -142,8 +142,10 @@ sources:
 voirAussi: [croquettes-fromage]
 
 assiette:
-  - role: legume
-    choix: [salade-composee]
-    defaut: [salade-composee]
   - role: feculent
     choix: [frites-maison, frites-au-four, friterie]
+  - role: legume
+    choix: [salade-composee, salade-verte]
+    defaut: [salade-composee]
+  - role: sauce
+    choix: [mayonnaise]

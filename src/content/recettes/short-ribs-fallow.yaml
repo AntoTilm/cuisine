@@ -66,5 +66,7 @@ sources:
 
 assiette:
   - role: feculent
-    choix: [puree-maison]
+    choix: [puree-maison, polenta-cremeuse, ecrase-pommes-de-terre, gratin-dauphinois]
     defaut: [puree-maison]
+  - role: legume
+    choix: [carottes-glacees, choux-de-bruxelles-lardons, epinards-a-la-creme, haricots-verts-persillade]

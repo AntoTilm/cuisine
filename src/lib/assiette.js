@@ -15,7 +15,7 @@ export const HORS_RECETTE = {
   },
   pain: {
     titre: 'Du bon pain',
-    resume: 'Un pain de campagne à croûte épaisse, pour la scarpetta : en Italie, un plat en sauce se mange avec du pain, pas avec des pâtes.',
+    resume: 'Un pain de campagne à croûte épaisse, pour saucer jusqu’à la dernière goutte.',
   },
 };
 

@@ -1,0 +1,58 @@
+titre: Pommes de terre sarladaises
+cuisine: francaise
+origine: Périgord
+type: accompagnement
+famille: pommes-de-terre
+saison: hiver
+resume: "De fines rondelles crues cuites à la poêle dans la graisse de canard, à moitié croustillantes, à moitié fondantes, puis une persillade."
+portions:
+  base: 4
+
+ingredients:
+  - items:
+      - { nom: Pommes de terre à chair ferme, qte: 1, unite: kg, note: "Charlotte" }
+      - { nom: Graisse de canard, qte: 5, unite: cs, cle: graisse, rayon: epicerie }
+      - { nom: Ail, qte: 2, unite: gousse }
+      - { nom: Persil plat, qte: 0.5, unite: botte }
+      - { nom: Cèpes, qte: 150, unite: g, mode: chef, optionnel: true, rayon: fruits-legumes, note: "frais ou surgelés" }
+      - { nom: Sel }
+      - { nom: Poivre }
+
+simple:
+  temps: { preparation: 15, cuisson: 25 }
+  etapes:
+    - "Éplucher les pommes de terre, les laver, bien les sécher et les couper en rondelles de 3 mm."
+    - texte: "Chauffer {graisse} de graisse dans une grande poêle à fond épais, à feu moyen, et y mettre les pommes de terre. Cuire 10 min en remuant régulièrement."
+      minuteur: 600
+    - texte: "Monter un peu le feu, couvrir et cuire encore 10 min : elles commencent à attacher, c'est ce qui donne les bords croustillants."
+      minuteur: 600
+    - texte: "Saler, poivrer, ajouter l'ail et le persil hachés, mélanger délicatement et laisser 1 min de plus. Servir aussitôt."
+      minuteur: 60
+  astuces:
+    - "Ne pas saler au début : le sel fait sortir l'eau et ramollit les rondelles."
+
+chef:
+  temps: { preparation: 20, cuisson: 30 }
+  etapes:
+    - titre: Tailler
+      texte: "Couper les pommes de terre en rondelles régulières de 3 mm à la mandoline. Les rincer une fois, puis les sécher dans un torchon."
+    - titre: Les cèpes
+      texte: "Les sauter à feu vif dans une cuillère de graisse jusqu'à ce que leur eau soit partie et qu'ils colorent, 5 min. Réserver."
+      minuteur: 300
+    - titre: Dorer
+      texte: "Chauffer {graisse} de graisse dans une poêle en fonte ou en acier. Étaler les rondelles, laisser prendre couleur 3 min avant le premier coup de spatule, puis retourner par grandes plaques pendant 10 min."
+      minuteur: 600
+    - titre: Étuver
+      texte: "Couvrir et baisser le feu 8 à 10 min : l'intérieur devient fondant pendant que le fond attache. Découvrir et remettre 2 min à feu vif."
+      minuteur: 540
+    - titre: La persillade
+      texte: "Remettre les cèpes, ajouter l'ail et le persil hachés ensemble, saler, poivrer, 1 min de plus et servir."
+      minuteur: 60
+  astuces:
+    - "Une poêle trop pleine cuit à la vapeur : au-delà de 4 personnes, prendre deux poêles."
+
+sources:
+  - titre: "Pommes de terre sarladaises (France Sud-Ouest)"
+    url: https://www.francesudouest.com/wp-content/uploads/2017/04/pommes-de-terre-sarladaises.pdf
+
+voirAussi: [confit-de-canard, pommes-de-terre-roties-graisse-canard]

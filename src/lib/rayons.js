@@ -18,16 +18,17 @@ export const RAYONS = [
 
 // Première règle qui correspond = rayon retenu. Les noms sont comparés sans accents ni majuscules.
 const REGLES = [
-  ['asiatique', /sauce soja|soja (claire|foncee)|kikkoman|mirin|\bsake\b|dashi|huitre|sauce de poisson|nuoc|hoisin|shaoxing|vin de riz|alcool de riz|vin de cuisine chinois|vinaigre de riz|huile de sesame|wakame|tamarin|sirop de riz|saucisse chinoise|shiitake|parfume|kimchi|puree de piment|cinq.epice|5 epice|nouille|vermicelle|galette de riz|lait de soja|sriracha|colorant|pate de cacahuete|ciboulette thai|ciboule chinoise|nori/],
+  ['asiatique', /\bmiso\b|shichimi|tofu|gingembre marine|sauce soja|soja (claire|foncee)|kikkoman|mirin|\bsake\b|dashi|huitre|sauce de poisson|nuoc|hoisin|shaoxing|vin de riz|alcool de riz|vin de cuisine chinois|vinaigre de riz|huile de sesame|wakame|tamarin|sirop de riz|saucisse chinoise|shiitake|parfume|kimchi|puree de piment|cinq.epice|5 epice|nouille|vermicelle|galette de riz|lait de soja|sriracha|colorant|pate de cacahuete|ciboulette thai|ciboule chinoise|nori/],
   ['placard', /^(gros sel|fleur de sel|sel|poivre|huile|glacon)\b/],
-  ['epicerie', /vinaigre|concentre de tomate|coulis|jus de tomate|tomates? (pelee|concassee)|haricots rouges|\bmais\b|chapelure|farine|fecule|maizena|\briz\b|bouillon|moutarde|mayonnaise|ketchup|cornichon|worcestershire|tabasco|piquante|cumin|paprika|origan|muscade|piment (en poudre|d'espelette)|herbes de provence|levure|\bnoix\b|cacahuete|sesame|bicarbonate|poudre d|thym seche|graisse d'oie|genievre|girofle|graines? de coriandre|raifort/],
-  ['sucre', /sucre|cassonade|\bmiel\b|vanille|chocolat|lait de coco|sirop/],
-  ['cave', /\bvin\b|riesling|cognac|kirsch|\bmarc\b|porto|biere|cidre|calvados/],
+  ['fruits-legumes', /pommes? de terre|oignons? nouveau|haricots? verts?|epis de mais|choux? (blanc|rouge|de bruxelles)|oignons? grelots?/],
+  ['epicerie', /semoule|boulgour|lentille|pois chiche|macaroni|spaghetti|linguine|curcuma|cannelle|badiane|anis etoile|cardamome|safran|sumac|sept epices|ras el hanout|harissa|fenouil en graines|graines de fenouil|pignon|pistache|amande|thon au naturel|anchois|tortilla|fond de volaille|vinaigre|concentre de tomate|coulis|jus de tomate|tomates? (pelee|concassee)|haricots rouges|\bmais\b|chapelure|farine|fecule|maizena|\briz\b|bouillon|moutarde|mayonnaise|ketchup|cornichon|worcestershire|tabasco|piquante|cumin|paprika|origan|muscade|piment (en poudre|d'espelette)|herbes de provence|levure|\bnoix\b|cacahuete|sesame|bicarbonate|poudre d|thym seche|graisse d'oie|genievre|girofle|graines? de coriandre|raifort/],
+  ['sucre', /sucre|cacao|confiture|raisins? sec|cassonade|\bmiel\b|vanille|chocolat|lait de coco|sirop/],
+  ['cave', /\bvin\b|riesling|cognac|kirsch|\bmarc\b|porto|biere|cidre|calvados|madere/],
   ['surgeles', /sorbet|glacon|petits? poi|surgele/],
-  ['cremerie', /beurre|creme|\blait\b|\boeuf|fromage|parmesan|emmental|gruyere|comte|beaufort|vacherin|cheddar|mozzarella|burrata|feta|yaourt|roquefort|pate brisee/],
+  ['cremerie', /beurre|creme|\blait\b|\boeuf|fromage|parmesan|emmental|gruyere|comte|beaufort|vacherin|cheddar|mozzarella|burrata|feta|yaourt|roquefort|pate brisee|pecorino|leicester/],
   ['boulangerie', /\bpain|baguette|brioche|\bcroute/],
-  ['boucherie', /choucroute|boeuf|veau|porc|poulet|\bpoule\b|poularde|viande|hache|entrecote|steak|echine|saucisse|pancetta|lardo|\blard|jambon|poitrine|saumon|crevette|scampi|poisson|\bmoules?\b|cuisse/],
-  ['fruits-legumes', /oignon|\bail\b|echalote|tomate|poivron|carotte|poireau|courgette|champignon|concombre|salade|laitue|persil|menthe|coriandre|ciboulette|cebette|ciboule|thym|romarin|laurier|estragon|aneth|basilic|citron|gingembre|pomme|pousse|germe|poire|herbe|piment|celeri|bambou|brocoli|feuille/],
+  ['boucherie', /choucroute|boeuf|\bveau|agneau|merguez|guanciale|black cod|plat de cotes|porc|poulet|\bpoule\b|poularde|viande|hache|entrecote|steak|echine|saucisse|pancetta|lardo|\blard|jambon|poitrine|saumon|crevette|scampi|poisson|\bmoules?\b|cuisse/],
+  ['fruits-legumes', /oignon|\bail\b|echalote|tomate|poivron|carotte|poireau|courgette|champignon|concombre|salade|laitue|persil|menthe|coriandre|ciboulette|cebette|ciboule|thym|romarin|laurier|estragon|aneth|basilic|citron|gingembre|pomme|pousse|germe|poire|herbe|piment|celeri|bambou|brocoli|feuille|epinard|avocat|aubergine|roquette|\bchoux?\b|chicon|navet|potiron|radis|grenade|mangue|ananas|myrtille|peche|truffe/],
 ];
 
 export function sansAccents(s) {

@@ -1,0 +1,68 @@
+titre: Croquettes de pommes de terre
+cuisine: belge
+origine: Belgique
+type: accompagnement
+famille: pommes-de-terre
+saison: hiver
+resume: "Les croquettes des repas de fête belges : une purée sèche liée au jaune d'œuf, panée et frite. Elles se préparent la veille et se congèlent très bien."
+portions:
+  base: 4
+
+ingredients:
+  - groupe: La purée
+    items:
+      - { nom: Pommes de terre à chair farineuse, qte: 800, unite: g, note: "Bintje" }
+      - { nom: Beurre, qte: 40, unite: g, cle: beurre }
+      - { nom: Jaunes d'œuf, qte: 2 }
+      - { nom: Noix de muscade }
+      - { nom: Sel }
+      - { nom: Poivre }
+  - groupe: La panure
+    items:
+      - { nom: Farine, qte: 60, unite: g }
+      - { nom: Œuf, qte: 2 }
+      - { nom: Chapelure, qte: 120, unite: g }
+  - groupe: La cuisson
+    items:
+      - { nom: Huile de friture, qte: 1, unite: l, rayon: placard }
+
+simple:
+  temps: { preparation: 40, cuisson: 35, attente: 120 }
+  etapes:
+    - texte: "Cuire les pommes de terre épluchées à l'eau salée, 20 min. Égoutter, puis les sécher 2 min sur feu doux en remuant."
+      minuteur: 1200
+    - texte: "Les passer au presse-purée. Hors du feu, incorporer {beurre} de beurre, les jaunes, la muscade, du sel et du poivre. Étaler dans un plat et laisser refroidir complètement au frigo, 2 h."
+      minuteur: 7200
+    - "Former des boudins de 2 cm de diamètre et les couper en tronçons de 5 cm. Les passer dans la farine, l'œuf battu, puis la chapelure."
+    - texte: "Frire par petites quantités à 180 °C, 3 à 4 min, jusqu'à ce qu'elles soient bien dorées. Égoutter et saler."
+      minuteur: 210
+  astuces:
+    - "Pour les préparer à l'avance : les congeler crues sur un plateau, puis en sachet. Les frire encore congelées, 1 min de plus."
+
+chef:
+  temps: { preparation: 60, cuisson: 55, attente: 480 }
+  etapes:
+    - titre: Une purée sèche
+      texte: "Cuire les pommes de terre entières, en robe, départ eau froide, 30 min environ. Les peler chaudes et les passer au moulin, grille fine."
+      minuteur: 1800
+    - titre: Dessécher
+      texte: "Remuer la purée 3 à 4 min à la spatule sur feu doux : elle doit se détacher de la casserole. C'est ce qui empêche les croquettes d'éclater."
+      minuteur: 210
+    - titre: Lier
+      texte: "Hors du feu, {beurre} de beurre, puis les jaunes un par un. Muscade, sel, poivre. Filmer au contact et laisser au frigo une nuit."
+    - titre: Façonner
+      texte: "Rouler des boudins réguliers sur un plan fariné, ou les pocher à la poche à douille. Couper à 5 cm."
+    - titre: Paner deux fois
+      texte: "Farine, œuf, chapelure, puis à nouveau œuf et chapelure : la coque double tient à la friture. Remettre 1 h au frigo."
+      minuteur: 3600
+    - titre: Frire
+      texte: "180 °C, six à la fois au plus, 3 à 4 min. Égoutter sur une grille, pas sur du papier, pour qu'elles restent croustillantes."
+      minuteur: 210
+  astuces:
+    - "Si la première croquette s'ouvre, la purée est trop humide ou l'huile pas assez chaude : la repaner et vérifier la température."
+
+sources:
+  - titre: "Croquettes de pomme de terre maison (Au fil du thym)"
+    url: https://aufilduthym.fr/croquettes-pomme-de-terre-maison/?print=pdf
+
+voirAussi: [croquettes-fromage]

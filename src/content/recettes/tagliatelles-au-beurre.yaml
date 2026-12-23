@@ -1,0 +1,43 @@
+titre: Tagliatelles au beurre et à la muscade
+cuisine: francaise
+type: accompagnement
+famille: pates
+resume: "Des pâtes fraîches enrobées d'une émulsion de beurre et d'eau de cuisson. Ce qu'on met à côté d'un bourguignon quand on n'a pas envie d'éplucher."
+portions:
+  base: 4
+
+ingredients:
+  - items:
+      - { nom: Tagliatelles fraîches, qte: 400, unite: g, mode: simple, rayon: epicerie }
+      - { nom: Farine, qte: 300, unite: g, mode: chef, cle: farine, note: "type 00 ou 45" }
+      - { nom: Œuf, qte: 3, mode: chef }
+      - { nom: Beurre, qte: 50, unite: g, cle: beurre }
+      - { nom: Noix de muscade }
+      - { nom: Persil plat, qte: 4, unite: brin, optionnel: true }
+      - { nom: Gros sel }
+      - { nom: Poivre }
+
+simple:
+  temps: { preparation: 5, cuisson: 5 }
+  etapes:
+    - texte: "Cuire les tagliatelles à grande eau bien salée, 1 min de moins que le paquet. Garder une louche d'eau de cuisson."
+      minuteur: 180
+    - texte: "Dans une poêle large, faire fondre {beurre} de beurre avec la moitié de la louche. Ajouter les pâtes et les remuer 1 min, jusqu'à ce que la sauce nappe."
+      minuteur: 60
+    - "Un peu de muscade, du poivre, du persil, et servir."
+
+chef:
+  temps: { preparation: 40, cuisson: 5, attente: 45 }
+  etapes:
+    - titre: La pâte
+      texte: "Creuser {farine} de farine en puits, y casser les œufs, mélanger à la fourchette puis pétrir 10 min jusqu'à une boule lisse. Filmer et laisser reposer 45 min."
+      minuteur: 2700
+    - titre: Abaisser
+      texte: "Étaler au laminoir jusqu'à l'avant-dernier cran, fariner, plier et couper en rubans de 7 mm. Les poser en nids."
+    - titre: Cuire
+      texte: "2 min dans une grande eau très salée : fraîches, elles remontent presque tout de suite."
+      minuteur: 120
+    - titre: Émulsionner
+      texte: "Dans une sauteuse, une demi-louche d'eau de cuisson et {beurre} de beurre froid en dés. Rouler les pâtes à feu vif jusqu'à ce que la sauce devienne brillante. Muscade et poivre."
+  astuces:
+    - "L'eau de cuisson, chargée d'amidon, lie le beurre : sans elle, il tombe au fond de l'assiette."

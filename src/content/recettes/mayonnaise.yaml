@@ -1,0 +1,44 @@
+titre: Mayonnaise maison
+cuisine: belge
+origine: Belgique
+type: sauce
+resume: "Celle des frites : ferme, moutardée et un peu acide. Trois minutes au fouet."
+portions:
+  base: 6
+
+ingredients:
+  - items:
+      - { nom: Jaune d'œuf, qte: 1, note: "à température ambiante" }
+      - { nom: Moutarde de Dijon, qte: 1, unite: cs }
+      - { nom: Huile de tournesol, qte: 20, unite: cl, cle: huile, note: "ou pépins de raisin" }
+      - { nom: Vinaigre blanc, qte: 1, unite: cc }
+      - { nom: Jus de citron, qte: 1, unite: cc, mode: chef }
+      - { nom: Sel }
+      - { nom: Poivre }
+
+simple:
+  temps: { preparation: 5, cuisson: 0 }
+  etapes:
+    - texte: "Dans un bol, mélanger le jaune, la moutarde, du sel et du poivre. Laisser 1 min."
+      minuteur: 60
+    - "Verser {huile} d'huile en filet très fin en fouettant sans arrêt. Quand elle a pris, on peut aller plus vite."
+    - "Détendre avec le vinaigre et goûter."
+  astuces:
+    - "Au mixeur plongeant : tout dans un verre haut, le pied posé sur le jaune, et remonter lentement."
+
+chef:
+  temps: { preparation: 10, cuisson: 0 }
+  etapes:
+    - titre: Tout à la même température
+      texte: "Sortir l'œuf et l'huile une heure avant : c'est la première cause d'une mayonnaise ratée."
+    - titre: L'amorce
+      texte: "Fouetter le jaune, la moutarde et le sel, puis incorporer l'huile goutte à goutte jusqu'à ce que l'émulsion prenne."
+    - titre: Monter
+      texte: "Continuer en filet jusqu'à {huile} d'huile. Une cuillère de vinaigre à mi-parcours si elle devient trop ferme."
+    - titre: Équilibrer
+      texte: "Citron, poivre, et une cuillère d'eau tiède pour la rendre plus légère."
+  astuces:
+    - "À manger dans la journée, conservée au frigo : l'œuf est cru."
+    - "Variantes : ail râpé pour un aïoli rapide ; ketchup, cognac et tabasco pour une cocktail ; câpres, cornichons et herbes pour une tartare."
+
+voirAussi: [frites-maison, sauce-bearnaise]

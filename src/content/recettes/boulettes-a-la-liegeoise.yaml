@@ -111,8 +111,12 @@ voirAussi: [vol-au-vent, polpette-poivrons-aigre-doux]
 
 assiette:
   - role: feculent
-    choix: [frites-maison, friterie, frites-au-four, puree-maison]
+    choix: [frites-maison, friterie, frites-au-four, stoemp-carottes, puree-maison, croquettes-pommes-de-terre]
     defaut: [frites-maison]
   - role: legume
-    choix: [salade-composee, chicons-braises]
+    choix: [salade-composee, salade-verte, chicons-braises, chou-rouge-aux-pommes]
     defaut: [salade-composee]
+  - role: sauce
+    choix: [mayonnaise]
+  - role: autre
+    choix: [compote-de-pommes]

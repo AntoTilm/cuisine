@@ -1,0 +1,44 @@
+titre: Choux de Bruxelles rôtis aux lardons
+cuisine: belge
+origine: Belgique
+type: accompagnement
+famille: legumes
+saison: hiver
+resume: "Coupés en deux et rôtis à four chaud plutôt que bouillis : les feuilles deviennent croustillantes et l'amertume disparaît."
+portions:
+  base: 4
+
+ingredients:
+  - items:
+      - { nom: Choux de Bruxelles, qte: 800, unite: g }
+      - { nom: Lardons fumés, qte: 150, unite: g }
+      - { nom: Huile d'olive, qte: 2, unite: cs }
+      - { nom: Sirop de Liège, qte: 1, unite: cs, mode: chef, note: "ou miel" }
+      - { nom: Vinaigre de cidre, qte: 1, unite: cs, mode: chef }
+      - { nom: Noisettes, qte: 30, unite: g, mode: chef, optionnel: true, rayon: epicerie }
+      - { nom: Sel }
+      - { nom: Poivre }
+
+simple:
+  temps: { preparation: 10, cuisson: 25 }
+  etapes:
+    - "Préchauffer le four à 210 °C. Retirer les premières feuilles des choux et les couper en deux."
+    - "Les mélanger sur une plaque avec l'huile, un peu de sel et du poivre, face coupée vers le bas. Éparpiller les lardons."
+    - texte: "Rôtir 20 à 25 min, sans retourner : la face coupée doit être bien brune."
+      minuteur: 1350
+
+chef:
+  temps: { preparation: 15, cuisson: 28 }
+  etapes:
+    - titre: Une plaque brûlante
+      texte: "Préchauffer le four à 220 °C avec la plaque à l'intérieur : les choux saisissent en la touchant."
+    - titre: Rôtir
+      texte: "Enrober les choux d'huile, les poser vite face coupée en dessous, lardons autour. 20 min sans y toucher."
+      minuteur: 1200
+    - titre: Le glaçage
+      texte: "Pendant ce temps, faire tiédir le sirop de Liège avec le vinaigre et un tour de poivre."
+    - titre: Laquer
+      texte: "Verser sur les choux, mélanger, et remettre 3 min au four. Noisettes torréfiées et concassées par-dessus."
+      minuteur: 180
+  astuces:
+    - "Garder les feuilles qui se détachent : elles font des chips."

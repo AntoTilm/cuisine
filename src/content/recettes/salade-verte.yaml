@@ -1,0 +1,45 @@
+titre: Salade verte, vinaigrette à la moutarde
+cuisine: francaise
+type: accompagnement
+famille: salades
+resume: "Juste des feuilles bien essorées et une vinaigrette qui tient. Celle qu'il faut à côté d'un confit, d'un gratin ou d'une fondue."
+portions:
+  base: 4
+
+ingredients:
+  - items:
+      - { nom: Salade verte, qte: 1, note: "batavia, frisée, scarole ou laitue" }
+      - { nom: Moutarde de Dijon, qte: 1, unite: cc }
+      - { nom: Vinaigre de vin rouge, qte: 1, unite: cs, note: "ou de xérès" }
+      - { nom: Huile de tournesol, qte: 3, unite: cs, mode: simple }
+      - { nom: Huile de noix, qte: 3, unite: cs, mode: chef }
+      - { nom: Échalote, qte: 1, mode: chef }
+      - { nom: Cerneaux de noix, qte: 40, unite: g, mode: chef, optionnel: true }
+      - { nom: Ciboulette, qte: 5, unite: brin, optionnel: true }
+      - { nom: Sel }
+      - { nom: Poivre }
+
+simple:
+  temps: { preparation: 10, cuisson: 0 }
+  etapes:
+    - "Laver la salade et bien l'essorer."
+    - "Dans le fond du saladier, mélanger la moutarde, le vinaigre, du sel et du poivre, puis l'huile en fouettant."
+    - "Poser les feuilles dessus et ne mélanger qu'au moment de passer à table."
+
+chef:
+  temps: { preparation: 15, cuisson: 3 }
+  etapes:
+    - titre: L'échalote
+      texte: "La ciseler et la laisser 5 min dans le vinaigre avec le sel : elle s'adoucit."
+      minuteur: 300
+    - titre: La vinaigrette
+      texte: "Ajouter la moutarde, puis l'huile de noix en filet en fouettant. Poivrer."
+    - titre: Les noix
+      texte: "Les torréfier 3 min à sec dans une poêle et les concasser."
+      minuteur: 180
+    - titre: Fatiguer
+      texte: "Mélanger à la main, au dernier moment, jusqu'à ce que chaque feuille brille sans qu'il reste de sauce au fond."
+  astuces:
+    - "Une feuille mouillée repousse la vinaigrette : l'essorage compte plus que la recette."
+
+voirAussi: [salade-composee]

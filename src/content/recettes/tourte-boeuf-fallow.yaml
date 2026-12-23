@@ -65,9 +65,12 @@ sources:
   - titre: "Beef pie, Fallow (YouTube, en anglais)"
     url: https://www.youtube.com/watch?v=XE6JvrChQ_Q
 
+voirAussi: [boeuf-bourguignon, short-ribs-fallow]
+
 assiette:
   - role: feculent
-    choix: [puree-maison]
+    choix: [puree-maison, pommes-grenaille]
     defaut: [puree-maison]
-
-voirAussi: [boeuf-bourguignon, short-ribs-fallow]
+  - role: legume
+    choix: [petits-pois-a-la-francaise, choux-de-bruxelles-lardons, carottes-glacees, haricots-verts-persillade]
+    defaut: [petits-pois-a-la-francaise]

@@ -1,0 +1,46 @@
+titre: Salade poire, noix et persil
+cuisine: francaise
+type: accompagnement
+famille: salades
+saison: hiver
+resume: "La salade de l'entrecôte du vendredi : du croquant, du sucré, et du roquefort pour ceux qui aiment."
+portions:
+  base: 4
+
+ingredients:
+  - items:
+      - { nom: Salade, qte: 1, note: "mesclun, roquette ou batavia", rayon: fruits-legumes }
+      - { nom: Poire, qte: 2, note: "bien mûres" }
+      - { nom: Noix, qte: 60, unite: g }
+      - { nom: Persil plat, qte: 20, unite: g }
+      - { nom: Citron, qte: 0.25, note: "quelques gouttes" }
+      - { nom: Roquefort, qte: 60, unite: g, optionnel: true }
+      - { nom: Vinaigre de xérès, qte: 1, unite: cs }
+      - { nom: Moutarde de Dijon, qte: 1, unite: cc, mode: chef }
+      - { nom: Huile de noix, qte: 3, unite: cs }
+      - { nom: Sel }
+      - { nom: Poivre }
+
+simple:
+  temps: { preparation: 10, cuisson: 4 }
+  etapes:
+    - texte: "Griller les noix 3 à 4 min à sec dans une poêle, puis les concasser."
+      minuteur: 210
+    - "Couper les poires en fines lamelles et les citronner."
+    - "Mélanger le vinaigre, du sel, du poivre et l'huile. Assaisonner la salade au dernier moment, puis poser les poires, les noix, le persil et le roquefort émietté."
+
+chef:
+  temps: { preparation: 15, cuisson: 6 }
+  etapes:
+    - titre: Les noix
+      texte: "Les griller 4 min, les laisser refroidir et les concasser à la main."
+      minuteur: 240
+    - titre: Les poires
+      texte: "Les tailler en quartiers et les poêler 1 min par face à sec, très chaud : la surface colore, le cœur reste cru."
+      minuteur: 120
+    - titre: La vinaigrette
+      texte: "Dissoudre le sel dans le vinaigre, ajouter la moutarde, puis l'huile de noix en filet."
+    - titre: Dresser
+      texte: "Une pincée de sel sur les feuilles, la vinaigrette, mélanger à la main. Poires, noix, persil effeuillé et roquefort par-dessus."
+
+voirAussi: [entrecote-bleue]

@@ -68,3 +68,7 @@ sources:
   - titre: "Tom Yum Goong (Hot Thai Kitchen, YouTube)"
     url: https://www.youtube.com/watch?v=hXaaZiMgvgI
 voirAussi: [laab-gai]
+
+assiette:
+  - role: feculent
+    choix: [riz-blanc]

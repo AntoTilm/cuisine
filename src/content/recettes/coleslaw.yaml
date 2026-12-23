@@ -1,0 +1,52 @@
+titre: Coleslaw
+cuisine: americaine
+origine: États-Unis
+type: accompagnement
+famille: salades
+saison: ete
+resume: "Chou et carotte râpés dans une sauce crémeuse, relevée au vinaigre et à la moutarde. Meilleur après une heure au frigo."
+portions:
+  base: 6
+
+ingredients:
+  - groupe: Les légumes
+    items:
+      - { nom: Chou blanc, qte: 500, unite: g }
+      - { nom: Carotte, qte: 1 }
+      - { nom: Oignon nouveau, qte: 2, mode: chef }
+  - groupe: La sauce
+    items:
+      - { nom: Mayonnaise, qte: 125, unite: g }
+      - { nom: Yaourt grec, qte: 125, unite: g, note: "ou crème aigre" }
+      - { nom: Vinaigre de cidre, qte: 1.5, unite: cs }
+      - { nom: Moutarde de Dijon, qte: 2, unite: cc }
+      - { nom: Sucre, qte: 1, unite: cs }
+      - { nom: Graines de céleri, qte: 0.25, unite: cc, mode: chef, optionnel: true, rayon: epicerie }
+      - { nom: Sel, qte: 0.5, unite: cc }
+      - { nom: Poivre }
+
+simple:
+  temps: { preparation: 15, cuisson: 0, attente: 20 }
+  etapes:
+    - "Émincer le chou très finement et râper la carotte."
+    - "Mélanger tous les ingrédients de la sauce, puis l'ajouter aux légumes."
+    - texte: "Laisser au moins 20 min au frigo pour que le chou s'assouplisse. Remélanger avant de servir."
+      minuteur: 1200
+
+chef:
+  temps: { preparation: 20, cuisson: 0, attente: 120 }
+  etapes:
+    - titre: Dégorger
+      texte: "Émincer le chou à la mandoline, le mélanger avec le sel et le laisser 1 h dans une passoire. Rincer vite et bien essorer : la sauce ne deviendra pas liquide."
+      minuteur: 3600
+    - titre: La sauce
+      texte: "Fouetter la mayonnaise, le yaourt, le vinaigre, la moutarde, le sucre et les graines de céleri. Goûter : elle doit sembler un peu trop acide."
+    - titre: Mélanger
+      texte: "Enrober le chou, la carotte et l'oignon nouveau, puis 1 h au frigo."
+      minuteur: 3600
+
+sources:
+  - titre: "Coleslaw (RecipeTin Eats, en anglais)"
+    url: https://recipetineats.com/coleslaw/
+
+voirAussi: [hamburger]

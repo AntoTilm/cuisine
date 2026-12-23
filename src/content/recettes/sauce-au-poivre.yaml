@@ -1,0 +1,46 @@
+titre: Sauce au poivre
+cuisine: francaise
+type: sauce
+resume: "Cognac, fond de veau, crème et poivre concassé, montée dans la poêle de la viande. La sauce du steak-frites."
+portions:
+  base: 4
+
+ingredients:
+  - items:
+      - { nom: Poivre vert et noir en grains, qte: 1, unite: cs, rayon: epicerie, note: "concassé" }
+      - { nom: Échalote, qte: 1 }
+      - { nom: Beurre, qte: 20, unite: g }
+      - { nom: Cognac, qte: 4, unite: cs, cle: cognac }
+      - { nom: Fond de veau, qte: 20, unite: cl, cle: fond, rayon: epicerie }
+      - { nom: Crème fraîche épaisse, qte: 20, unite: cl, cle: creme, note: "30 %" }
+      - { nom: Sel }
+
+simple:
+  temps: { preparation: 5, cuisson: 10 }
+  etapes:
+    - texte: "Une fois la viande cuite et au repos, jeter le gras de la poêle. Y faire suer l'échalote hachée dans le beurre, 1 min."
+      minuteur: 60
+    - "Hors du feu, verser {cognac} de cognac, puis remettre sur le feu et gratter les sucs."
+    - texte: "Ajouter {fond} de fond de veau et le poivre concassé, réduire de moitié, puis {creme} de crème. Laisser épaissir 3 min et goûter avant de saler."
+      minuteur: 180
+  astuces:
+    - "Le cognac peut s'enflammer : hotte éteinte, et ne jamais verser depuis la bouteille au-dessus du feu."
+
+chef:
+  temps: { preparation: 10, cuisson: 15 }
+  etapes:
+    - titre: Le poivre
+      texte: "Le concasser grossièrement au fond d'une casserole, le tamiser pour retirer la poudre (c'est elle qui rend la sauce âcre), et le torréfier 1 min."
+      minuteur: 60
+    - titre: Déglacer
+      texte: "Suer l'échalote dans les sucs de la viande, verser {cognac} de cognac hors du feu, flamber et laisser s'éteindre."
+    - titre: Réduire
+      texte: "{fond} de fond de veau, à réduire des deux tiers, jusqu'à un sirop."
+    - titre: Crémer
+      texte: "Verser {creme} de crème, cuire jusqu'à ce que la sauce nappe la cuillère, puis ajouter le jus rendu par la viande au repos et le beurre froid en fouettant."
+
+sources:
+  - titre: "Pavé de rumsteak sauce au poivre (Jardiner Malin)"
+    url: https://www.jardiner-malin.fr/recettes/pave-de-rumsteak-sauce-au-poivre.html
+
+voirAussi: [entrecote, sauce-bearnaise]

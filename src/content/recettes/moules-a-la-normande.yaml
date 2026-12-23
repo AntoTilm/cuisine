@@ -91,3 +91,7 @@ assiette:
   - role: feculent
     choix: [frites-maison, frites-au-four, friterie, pain]
     defaut: [frites-maison]
+  - role: legume
+    choix: [salade-verte]
+  - role: sauce
+    choix: [mayonnaise]

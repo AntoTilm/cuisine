@@ -64,6 +64,9 @@ export const TYPES = {
   dessert: 'Dessert',
 };
 
+/** « Plats », « Entrées »… */
+export const pluriel = (type) => `${TYPES[type]}s`;
+
 export const SAISONS = { hiver: 'Recette d’hiver', ete: 'Recette d’été' };
 
 export function cuisine(slug) {

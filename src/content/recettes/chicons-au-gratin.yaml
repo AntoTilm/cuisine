@@ -53,5 +53,7 @@ chef:
 
 assiette:
   - role: feculent
-    choix: [puree-maison, frites-maison]
+    choix: [puree-maison, frites-maison, pommes-grenaille]
     defaut: [puree-maison]
+  - role: legume
+    choix: [salade-verte]

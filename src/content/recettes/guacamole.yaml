@@ -1,0 +1,38 @@
+titre: Guacamole
+cuisine: americaine
+origine: Mexique
+type: sauce
+resume: "Des avocats mûrs écrasés à la fourchette avec de l'oignon, du citron vert et de la coriandre. Rien de plus."
+portions:
+  base: 4
+
+ingredients:
+  - items:
+      - { nom: Avocat, qte: 3, note: "bien mûrs", rayon: fruits-legumes }
+      - { nom: Citron vert, qte: 1 }
+      - { nom: Oignon rouge, qte: 0.5 }
+      - { nom: Coriandre fraîche, qte: 0.5, unite: bouquet }
+      - { nom: Piment jalapeño, qte: 1, optionnel: true }
+      - { nom: Tomate, qte: 1, mode: simple }
+      - { nom: Sel }
+
+simple:
+  temps: { preparation: 10, cuisson: 0 }
+  etapes:
+    - "Hacher finement l'oignon, la coriandre et le piment. Couper la tomate en petits dés, sans les graines."
+    - "Écraser les avocats à la fourchette avec le jus de citron vert et du sel. Garder des morceaux."
+    - "Mélanger le tout, goûter et servir aussitôt."
+
+chef:
+  temps: { preparation: 15, cuisson: 0 }
+  etapes:
+    - titre: La pâte
+      texte: "Dans un mortier, écraser le piment, la moitié de l'oignon, la moitié de la coriandre et une demi-cuillère à café de sel jusqu'à une pâte verte."
+    - titre: Les avocats
+      texte: "Les ajouter et les écraser grossièrement dans cette pâte : l'assaisonnement est réparti avant même de mélanger."
+    - titre: Finir
+      texte: "Le reste de l'oignon et de la coriandre, puis le citron vert, peu à peu : il doit relever, pas dominer."
+  astuces:
+    - "Pour le garder quelques heures : film posé directement sur la surface, sans air."
+
+voirAussi: [tacos-boeuf-hache]

@@ -95,3 +95,13 @@ notes:
     texte: "Beaucoup trop acide : du citron dans l'oignon, dans la tomate, dans la viande et dans la crème, sans rien pour équilibrer. Le taco avec un peu de fromage était bien meilleur. Recette rééquilibrée : un peu de frais quand même, mais le citron seulement dans la salsa ou l'oignon mariné, un peu de fromage, pas de citron dans la viande."
 
 voirAussi: [chili-con-carne, ramen]
+
+assiette:
+  - role: feculent
+    choix: [riz-rouge-mexicain, potatoes-au-four]
+  - role: legume
+    choix: [mais-grille, coleslaw]
+  - role: sauce
+    choix: [guacamole]
+  - role: autre
+    choix: [oignons-rouges-pickles]

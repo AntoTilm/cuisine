@@ -8,9 +8,12 @@ import {
   noteEnHtml,
   donneesClient,
   dureeSimple,
+  typesDe,
+  platsParAccompagnement,
 } from '../../lib/recettes.js';
 import { ROLES, HORS_RECETTE, personnes } from '../../lib/assiette.js';
 import { formater, formaterDuree } from '../../lib/quantites.js';
+import { FAMILLES } from '../../data/accompagnements.js';
 import { TYPES, SAISONS, cuisine } from '../../data/cuisines.js';
 import { CUISSONS, textesCalcul } from '../../lib/entrecote.js';
 import { libelleDuree } from '../../scripts/minuteur.js';
@@ -18,6 +21,7 @@ import { libelleDuree } from '../../scripts/minuteur.js';
 export async function getStaticPaths() {
   const recettes = await toutesLesRecettes();
   const parSlug = new Map(recettes.map((r) => [r.id, r]));
+  const platsAvec = platsParAccompagnement(recettes);
   const trouver = (r: any, s: string) => {
     const x = parSlug.get(s);
     if (!x) throw new Error(`${r.id} : recette liée introuvable « ${s} »`);
@@ -32,7 +36,7 @@ export async function getStaticPaths() {
       return {
         ...g,
         titre: g.titre ?? ROLES[g.role as keyof typeof ROLES].titre,
-        aucun: ROLES[g.role as keyof typeof ROLES].aucun,
+        aucun: r.data.comprend ? 'Rien de plus' : ROLES[g.role as keyof typeof ROLES].aucun,
         choix: g.choix.map((s: string) => {
           if (s in HORS_RECETTE) return { slug: s, horsRecette: true, ...HORS_RECETTE[s as keyof typeof HORS_RECETTE] };
           const x = trouver(r, s);
@@ -49,22 +53,20 @@ export async function getStaticPaths() {
       : [];
 
     // Les plats qui proposent cette recette à côté (accompagnements, sauces).
-    const accompagne = recettes.filter(
-      (x) =>
-        x.id !== r.id &&
-        !x.data.varianteDe &&
-        ((x.data.assiette ?? []).some((g: any) => g.choix.includes(r.id)) || (x.data.servirAvec ?? []).includes(r.id)),
-    );
+    const accompagne = platsAvec.get(r.id) ?? [];
+    // Pour changer : les autres accompagnements de la même famille.
+    const famille = r.data.famille ? recettes.filter((x) => x.id !== r.id && x.data.famille === r.data.famille) : [];
+    const comprend = (r.data.comprend ?? []).map((c: any) => ({ ...c, recette: c.recette && trouver(r, c.recette).id }));
     const servirAvec = lies(r.data.servirAvec).filter((x) => !accompagne.includes(x));
 
     return {
       params: { slug: r.id },
-      props: { entree: r, servirAvec, voirAussi: lies(r.data.voirAussi), assiette, variantes, accompagne },
+      props: { entree: r, servirAvec, voirAussi: lies(r.data.voirAussi), assiette, variantes, accompagne, famille, comprend },
     };
   });
 }
 
-const { entree, servirAvec, voirAussi, assiette, variantes, accompagne } = Astro.props;
+const { entree, servirAvec, voirAussi, assiette, variantes, accompagne, famille, comprend } = Astro.props;
 const r = entree.data;
 const slug = entree.id;
 const c = cuisine(r.cuisine);
@@ -76,7 +78,7 @@ const MODES = [
 ] as const;
 
 // Un groupe ou un ingrédient propre à une version porte data-version, masqué dans l'autre version.
-const etiquettes = [TYPES[r.type as keyof typeof TYPES], r.origine, r.saison ? SAISONS[r.saison as keyof typeof SAISONS] : null].filter(Boolean);
+const etiquettes = [...typesDe(entree).map((t) => TYPES[t as keyof typeof TYPES]), r.origine, r.saison ? SAISONS[r.saison as keyof typeof SAISONS] : null].filter(Boolean);
 const donnees = JSON.stringify({
   ...donneesClient(entree),
   assiette: assiette.map((g: any) => ({
@@ -98,6 +100,9 @@ const calcul = textesCalcul(3, 'saignant');
         <div class="dans-la-marge">
           <nav class="fil" aria-label="Fil d'Ariane">
             <a href={lien(`cuisine/${r.cuisine}/`)}>{c?.titre}</a>
+            {r.famille && (
+              <> · <a href={lien(`accompagnements/#${r.famille}`)}>{FAMILLES[r.famille as keyof typeof FAMILLES].titre}</a></>
+            )}
           </nav>
           <h1>{r.titre}</h1>
           {
@@ -178,18 +183,30 @@ const calcul = textesCalcul(3, 'saignant');
     </div>
 
     {
-      assiette.length > 0 && (
+      (assiette.length > 0 || comprend.length > 0) && (
         <section class="assiette" aria-labelledby="titre-assiette">
           <div class="conteneur">
             <div class="ardoise">
               <div class="ardoise-tete">
                 <h2 id="titre-assiette">Composer l’assiette</h2>
                 <p>
-                  Pour <span data-personnes>{nbPersonnes}</span> <span data-personnes-unite>{nbPersonnes >= 2 ? 'personnes' : 'personne'}</span>.
-                  Les accompagnements choisis s’ajoutent à la liste de courses.
+                  Pour <span data-personnes>{nbPersonnes}</span> <span data-personnes-unite>{nbPersonnes >= 2 ? 'personnes' : 'personne'}</span>.{' '}
+                  {assiette.length > 0
+                    ? 'Les accompagnements choisis s’ajoutent à la liste de courses.'
+                    : 'L’assiette est complète : rien à ajouter.'}
                 </p>
               </div>
               <div class="ardoise-groupes">
+                {comprend.length > 0 && (
+                  <div class="ardoise-groupe">
+                    <p class="ardoise-legende">Déjà dans la recette</p>
+                    <ul class="ardoise-inclus">
+                      {comprend.map((x: any) => (
+                        <li>{x.recette ? <a href={lien(`recette/${x.recette}/`)}>{x.nom}</a> : x.nom}</li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
                 {assiette.map((g: any, i: number) => (
                   <fieldset class="ardoise-groupe">
                     <legend>{g.titre}</legend>
@@ -221,6 +238,11 @@ const calcul = textesCalcul(3, 'saignant');
                 <li class="plat-principal">
                   <span class="menu-titre">{r.titre}{r.nomVariante && variantes.length > 1 ? `, ${r.nomVariante.toLowerCase()}` : ''}</span>
                 </li>
+                {comprend.map((x: any) => (
+                  <li>
+                    <span class="menu-titre">{x.nom}</span>
+                  </li>
+                ))}
                 {assiette.flatMap((g: any) =>
                   g.choix.map((c: any) => (
                     <li data-menu={c.slug} hidden={!g.defaut.includes(c.slug)}>
@@ -416,13 +438,31 @@ const calcul = textesCalcul(3, 'saignant');
         {
           accompagne.length > 0 && (
             <section class="bloc" aria-labelledby="titre-accompagne">
-              <h2 id="titre-accompagne">{r.type === 'plat' || r.type === 'entree' ? 'Va aussi avec' : 'Se sert avec'}</h2>
+              <h2 id="titre-accompagne">Se sert avec</h2>
               <ul class="liens-recettes">
                 {accompagne.map((x: any) => (
                   <li>
                     <a href={lien(`recette/${x.id}/`)}>
                       <span class="titre">{x.data.titre}</span>
                       <span class="type">{TYPES[x.data.type as keyof typeof TYPES]}</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )
+        }
+
+        {
+          famille.length > 0 && (
+            <section class="bloc" aria-labelledby="titre-famille">
+              <h2 id="titre-famille">Pour changer</h2>
+              <ul class="liens-recettes">
+                {famille.map((x: any) => (
+                  <li>
+                    <a href={lien(`recette/${x.id}/`)}>
+                      <span class="titre">{x.data.titre}</span>
+                      <span class="type">{formaterDuree(dureeSimple(x))}</span>
                     </a>
                   </li>
                 ))}

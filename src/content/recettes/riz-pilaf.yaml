@@ -1,0 +1,51 @@
+titre: Riz pilaf
+cuisine: francaise
+type: accompagnement
+famille: riz-cereales
+resume: "Le riz nacré au beurre avec un oignon, puis cuit au four sans y toucher. Des grains bien séparés, pour les viandes et poissons en sauce."
+portions:
+  base: 4
+
+ingredients:
+  - items:
+      - { nom: Riz long grain, qte: 300, unite: g, cle: riz, note: "ou basmati" }
+      - { nom: Oignon, qte: 1 }
+      - { nom: Beurre, qte: 40, unite: g }
+      - { nom: Bouillon de volaille, qte: 45, unite: cl, cle: bouillon, note: "chaud" }
+      - { nom: Thym, qte: 2, unite: brin }
+      - { nom: Laurier, qte: 1, unite: feuille }
+      - { nom: Sel }
+      - { nom: Poivre }
+
+simple:
+  temps: { preparation: 5, cuisson: 20, attente: 5 }
+  etapes:
+    - texte: "Faire fondre la moitié du beurre dans une cocotte et y faire suer l'oignon ciselé 3 min, sans le colorer."
+      minuteur: 180
+    - texte: "Ajouter le riz et remuer 2 min, jusqu'à ce que les grains deviennent translucides."
+      minuteur: 120
+    - texte: "Verser {bouillon} de bouillon chaud, ajouter le thym, le laurier et du sel. Porter à ébullition, couvrir et cuire 15 min à feu très doux, sans remuer."
+      minuteur: 900
+    - texte: "Laisser reposer 5 min à couvert, puis égrainer à la fourchette avec le reste du beurre."
+      minuteur: 300
+
+chef:
+  temps: { preparation: 10, cuisson: 20, attente: 5 }
+  etapes:
+    - titre: Suer
+      texte: "Préchauffer le four à 180 °C. Ciseler l'oignon très finement et le faire suer au beurre dans une sauteuse qui va au four."
+    - titre: Nacrer
+      texte: "Ajouter {riz} de riz non rincé et remuer 2 min : chaque grain s'enrobe de beurre et ne collera pas."
+      minuteur: 120
+    - titre: Mouiller
+      texte: "Verser {bouillon} de bouillon bouillant, une fois et demie le volume du riz. Bouquet garni, sel. Porter à ébullition."
+    - titre: Au four
+      texte: "Poser un papier cuisson percé au contact, couvrir et enfourner 17 min sans ouvrir."
+      minuteur: 1020
+    - titre: Beurrer
+      texte: "Hors du four, 5 min de repos, puis égrainer à la fourchette avec le reste du beurre froid en dés."
+      minuteur: 300
+  astuces:
+    - "Le liquide doit être bouillant : froid, il arrête la cuisson et le riz devient pâteux."
+
+voirAussi: [riz-libanais]

@@ -51,10 +51,10 @@ chef:
 
 assiette:
   - role: feculent
-    choix: [batata-harra, riz-libanais, frites-au-four]
+    choix: [batata-harra, riz-libanais, potatoes-au-four, frites-au-four, semoule]
     defaut: [batata-harra]
+  - role: legume
+    choix: [fattouche, taboule-libanais, coleslaw, salade-composee, legumes-grilles-au-four]
   - role: sauce
     choix: [toum, tzatziki]
     defaut: [toum]
-  - role: legume
-    choix: [salade-composee, legumes-grilles-au-four]

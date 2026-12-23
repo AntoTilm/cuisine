@@ -1,0 +1,43 @@
+titre: Pommes grenaille au thym et à l'ail
+cuisine: francaise
+type: accompagnement
+famille: pommes-de-terre
+resume: "De toutes petites pommes de terre rôties avec leur peau, au thym et à l'ail en chemise. Rien à éplucher, et ça va avec presque tout."
+portions:
+  base: 4
+
+ingredients:
+  - items:
+      - { nom: Pommes de terre grenaille, qte: 1, unite: kg }
+      - { nom: Huile d'olive, qte: 3, unite: cs }
+      - { nom: Beurre, qte: 30, unite: g, mode: chef }
+      - { nom: Ail, qte: 6, unite: gousse, note: "en chemise" }
+      - { nom: Thym, qte: 4, unite: brin }
+      - { nom: Romarin, qte: 1, unite: brin, optionnel: true }
+      - { nom: Fleur de sel }
+      - { nom: Poivre }
+
+simple:
+  temps: { preparation: 5, cuisson: 40 }
+  etapes:
+    - "Préchauffer le four à 200 °C. Laver les grenailles, bien les sécher et couper les plus grosses en deux."
+    - "Les mélanger sur une plaque avec l'huile, l'ail en chemise écrasé du plat de la main, le thym, du sel et du poivre."
+    - texte: "Enfourner 35 à 40 min, en secouant la plaque à mi-cuisson, jusqu'à ce que la peau se ride et dore."
+      minuteur: 2250
+
+chef:
+  temps: { preparation: 10, cuisson: 40 }
+  etapes:
+    - titre: Précuire
+      texte: "Démarrer les grenailles entières à l'eau froide salée et les cuire 10 min à partir de l'ébullition : elles doivent rester fermes. Égoutter et laisser sécher à la vapeur."
+      minuteur: 600
+    - titre: Rissoler
+      texte: "Chauffer l'huile dans une grande sauteuse et y ranger les pommes de terre en une seule couche. Les dorer 15 min à feu moyen, en les roulant de temps en temps."
+      minuteur: 900
+    - titre: Le beurre aromatique
+      texte: "Ajouter le beurre, l'ail en chemise, le thym et le romarin. Quand le beurre mousse, arroser sans arrêt 5 min à la cuillère : il devient noisette et la peau se laque."
+      minuteur: 300
+    - titre: Finir
+      texte: "Égoutter du beurre, saler à la fleur de sel et poivrer. Presser les gousses confites pour en napper les pommes de terre."
+  astuces:
+    - "Bien sécher la peau : une grenaille mouillée bout au lieu de rôtir."

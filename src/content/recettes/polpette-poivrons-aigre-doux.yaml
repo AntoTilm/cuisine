@@ -110,10 +110,11 @@ sources:
   - titre: "Le reel de Piovono Ricette (Instagram)"
     url: https://www.instagram.com/reel/Dc0hm4sKB7_/
 
-servirAvec: [spaghetti-aglio-olio]
 voirAussi: [salsiccia-e-patate]
 
 assiette:
   - role: feculent
-    choix: [pain, patate-al-forno]
+    choix: [pain, patate-al-forno, polenta-cremeuse, spaghetti-aglio-olio]
     defaut: [pain]
+  - role: legume
+    choix: [salade-roquette-parmesan, broccoli-ripassati, salade-verte]

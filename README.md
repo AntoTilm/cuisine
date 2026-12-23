@@ -35,6 +35,8 @@ titre: Chili con carne
 cuisine: americaine        # francaise, belge, italienne, mediterraneenne, americaine, asiatique, autres-horizons
 origine: Tex-Mex           # facultatif
 type: plat                 # entree, plat, accompagnement, sauce, dessert
+aussi: [accompagnement]    # facultatif : autres types sous lesquels ranger la recette
+famille: legumes           # obligatoire pour un accompagnement (liste ci-dessous)
 saison: hiver              # facultatif : hiver ou ete
 resume: Une phrase qui donne envie.
 portions:
@@ -113,6 +115,26 @@ l'une à l'autre (voir `entrecote.yaml` et `entrecote-bleue.yaml`).
 
 Autres champs d'une recette : `notes` (encadrés « Notes du carnet »), `sources` (liens), `servirAvec` et
 `voirAussi` (noms de fichiers d'autres recettes, sans `.yaml`). Voir les recettes existantes pour des exemples.
+
+### Accompagnements
+
+Un accompagnement (`type: accompagnement`, ou un autre type avec `aussi: [accompagnement]`) indique sa `famille` :
+`pommes-de-terre`, `riz-cereales`, `pates`, `legumes`, `salades`, `pains` ou `a-cote`
+(liste dans `src/data/accompagnements.js`). Il se compte en personnes.
+
+C'est le **plat** qui dit avec quoi il se sert. La page *Accompagnements* et les « Se sert avec » en découlent :
+
+```yaml
+comprend:                  # ce qui est déjà préparé dans la recette
+  - { nom: "Pommes de terre rôties", recette: pommes-de-terre-roties-graisse-canard }  # fiche à part, facultative
+assiette:                  # ce qu'on peut mettre à côté
+  - role: feculent         # feculent, legume, sauce ou autre
+    choix: [frites-maison, puree-maison, friterie]   # noms de fichiers, ou « friterie » et « pain »
+    defaut: [frites-maison]                          # coché à l'ouverture, facultatif
+```
+
+Quand un accompagnement est décrit dans un plat et peut servir ailleurs, lui créer sa propre fiche, le citer dans
+`comprend` et l'ajouter à l'`assiette` des autres plats.
 
 Si un fichier contient une erreur (champ manquant, unité inconnue…), `npm run dev` et `npm run build` l'indiquent
 avec le nom du fichier.

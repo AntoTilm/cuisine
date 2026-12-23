@@ -1,0 +1,58 @@
+titre: Pommes de terre rôties à la graisse de canard
+cuisine: francaise
+origine: Sud-Ouest
+type: accompagnement
+famille: pommes-de-terre
+saison: hiver
+resume: "Les pommes de terre du confit, en accompagnement à part entière : blanchies, secouées pour abîmer les bords, puis rôties dans la graisse brûlante jusqu'à craquer sous la dent."
+portions:
+  base: 4
+
+ingredients:
+  - items:
+      - { nom: Pommes de terre à chair farineuse, qte: 1.2, unite: kg, note: "Bintje ou autre farineuse" }
+      - { nom: Graisse de canard, qte: 5, unite: cs, cle: graisse, rayon: epicerie, note: "en bocal, ou celle d'un confit" }
+      - { nom: Bicarbonate de soude, qte: 0.5, unite: cc, mode: chef, note: "pour l'eau de cuisson" }
+      - { nom: Ail, qte: 3, unite: gousse }
+      - { nom: Persil plat, qte: 0.5, unite: botte }
+      - { nom: Sel fin, qte: 1.5, unite: cc, cle: sel }
+      - { nom: Fleur de sel }
+      - { nom: Poivre }
+
+simple:
+  temps: { preparation: 15, cuisson: 60 }
+  etapes:
+    - "Préchauffer le four à 200 °C. Éplucher les pommes de terre et les couper en gros morceaux de 4 à 5 cm. Les mettre dans une casserole d'eau froide, sans sel, et porter à ébullition."
+    - "Pendant ce temps, verser {graisse} de graisse dans un plat assez grand pour étaler les pommes de terre en une seule couche, et le glisser dans le four pour qu'elle chauffe."
+    - texte: "Cuire les pommes de terre 8 à 10 min à partir de l'ébullition : les bords doivent commencer à s'effriter."
+      minuteur: 540
+    - texte: "Égoutter et laisser fumer 2 min dans la passoire. Remettre dans la casserole, saupoudrer {sel} de sel fin, couvrir et secouer vivement pour abîmer les bords."
+      minuteur: 120
+    - texte: "Verser les pommes de terre dans la graisse chaude avec précaution, les retourner pour bien les enrober et les étaler en une seule couche. Enfourner 45 min, en les retournant une fois quand il reste 20 min."
+      minuteur: 2700
+    - "À la sortie du four, mélanger avec l'ail et le persil hachés : la chaleur suffit à cuire l'ail sans le brûler. Poivrer, un peu de fleur de sel."
+  astuces:
+    - "Pas de graisse de canard ? Graisse d'oie, saindoux, ou huile avec une noix de beurre en fin de cuisson."
+    - "Avec une viande qui cuit au four, les enfourner 30 min avant elle."
+
+chef:
+  temps: { preparation: 20, cuisson: 60 }
+  etapes:
+    - titre: Blanchir
+      texte: "Préchauffer le four à 200 °C, chaleur tournante. Tailler les pommes de terre en morceaux irréguliers de 4 à 5 cm : plus il y a d'arêtes, plus il y a de croûte. Départ à l'eau froide avec le bicarbonate, sans sel, puis 8 à 10 min d'ébullition."
+      minuteur: 540
+    - titre: Chauffer la graisse
+      texte: "Mettre {graisse} de graisse dans un grand plat en métal et le glisser au four pour que la graisse soit brûlante."
+    - titre: Rainurer
+      texte: "Égoutter, laisser fumer 3 min, puis secouer vivement à couvert avec {sel} de sel fin : la surface doit se couvrir d'une fine purée, qui deviendra la croûte."
+      minuteur: 180
+    - titre: Rôtir
+      texte: "Enrober dans la graisse, étaler sans serrer et enfourner 40 min. Retourner les morceaux un à un à mi-cuisson, à la spatule."
+      minuteur: 2400
+    - titre: Persillade
+      texte: "Hacher finement l'ail dégermé et le persil, les mélanger aux pommes de terre brûlantes hors du four. Poivrer et finir à la fleur de sel écrasée entre les doigts."
+  astuces:
+    - "Le bicarbonate rend l'eau légèrement basique : la surface se défait davantage et devient plus craquante."
+    - "Une seule couche, avec de l'espace : serrées, elles cuisent à la vapeur."
+
+voirAussi: [confit-de-canard, pommes-sarladaises]

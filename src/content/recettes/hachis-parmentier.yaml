@@ -59,7 +59,10 @@ chef:
   astuces:
     - "C'est le meilleur usage des restes de pot-au-feu ou de bœuf bourguignon."
 
+comprend:
+  - { nom: "Purée", recette: puree-maison }
+
 assiette:
   - role: legume
-    choix: [salade-composee]
-    defaut: [salade-composee]
+    choix: [salade-verte, salade-composee, haricots-verts-persillade]
+    defaut: [salade-verte]

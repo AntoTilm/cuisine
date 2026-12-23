@@ -20,6 +20,26 @@ export function parCuisine(recettes) {
   );
 }
 
+/** Tous les types d'une recette : le principal, puis les secondaires (`aussi`). */
+export function typesDe(r) {
+  return [r.data.type, ...r.data.aussi];
+}
+
+/** Les plats (et entrées) qui proposent ou contiennent cette recette, par slug d'accompagnement. */
+export function platsParAccompagnement(recettes) {
+  const index = new Map();
+  for (const r of recettes) {
+    if (r.data.varianteDe) continue;
+    const slugs = new Set([
+      ...(r.data.comprend ?? []).map((c) => c.recette).filter(Boolean),
+      ...(r.data.assiette ?? []).flatMap((g) => g.choix),
+      ...(r.data.servirAvec ?? []),
+    ]);
+    for (const s of slugs) if (s !== r.id) index.set(s, [...(index.get(s) ?? []), r]);
+  }
+  return index;
+}
+
 /** Lien interne qui respecte le `base` d'Astro (utile si le site est publié dans un sous-dossier). */
 export function lien(chemin = '') {
   const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;

@@ -97,3 +97,11 @@ notes:
     texte: "Un rouge du Sud-Ouest : Madiran, Cahors ou Marcillac."
 
 voirAussi: [hachis-parmentier]
+
+comprend:
+  - { nom: "Pommes de terre rôties", recette: pommes-de-terre-roties-graisse-canard }
+  - { nom: "Salade verte", recette: salade-verte }
+
+assiette:
+  - role: legume
+    choix: [haricots-verts-persillade, champignons-persillade]
