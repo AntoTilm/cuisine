@@ -67,3 +67,28 @@ export function nombreDansLaListe() {
   const l = lireListe();
   return l.recettes.length + l.extras.length;
 }
+
+const CLE_FAVORIS = 'carnet:favoris';
+const CLE_MENU = 'carnet:menu';
+
+export function lireFavoris() {
+  const f = lire(CLE_FAVORIS, []);
+  return Array.isArray(f) ? f : [];
+}
+
+/** Ajoute ou retire un favori ; renvoie le nouvel état. */
+export function basculerFavori(slug) {
+  const f = lireFavoris();
+  const present = f.includes(slug);
+  ecrire(CLE_FAVORIS, present ? f.filter((s) => s !== slug) : [...f, slug]);
+  return !present;
+}
+
+export function lireMenu() {
+  const m = lire(CLE_MENU, null);
+  return m && typeof m === 'object' ? m : null;
+}
+
+export function ecrireMenu(menu) {
+  ecrire(CLE_MENU, menu);
+}

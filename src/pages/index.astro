@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import Icone from '../components/Icone.astro';
 import ListeRecettes from '../components/ListeRecettes.astro';
 import { recettesListees, parCuisine, typesDe, lien } from '../lib/recettes.js';
 import { TYPES, pluriel } from '../data/cuisines.js';
@@ -36,9 +37,15 @@ const groupes = {
   </section>
 
   <div class="conteneur">
-    <nav class="sommaire" aria-labelledby="titre-sommaire">
+    <nav class="acces" id="acces" aria-label="Raccourcis">
+      <a href={lien('accompagnements/')}><Icone nom="accompagnements" /><span>Que servir avec un plat ?</span></a>
+      <a href={lien('menu/')}><Icone nom="menu" /><span>Composer le menu de la semaine</span></a>
+      <a href={lien('hasard/')}><Icone nom="hasard" /><span>Une idée au hasard</span></a>
+      <button type="button" id="acces-favoris"><Icone nom="favoris" /><span>Mes favoris</span></button>
+    </nav>
+
+    <nav class="sommaire" id="sommaire" aria-labelledby="titre-sommaire">
       <h2 id="titre-sommaire">Sommaire</h2>
-      <a class="bouton-de petit" href={lien('hasard/')}><span aria-hidden="true">🎲</span> Pas d’idée ? Une recette au hasard</a>
       <ol>
         {
           cuisines.map((c) => (
@@ -65,6 +72,7 @@ const groupes = {
           </button>
         ))
       }
+      <button class="puce" type="button" data-filtre="favoris" aria-pressed="false">Favoris <span class="nb" id="nb-favoris">0</span></button>
       <div class="filtres-listes">
         <label class="filtre-liste">
           Ranger par
@@ -99,6 +107,8 @@ const groupes = {
     </p>
     <p class="visuellement-cache" id="compte" aria-live="polite"></p>
 
+    <p class="aucun-resultat" id="sans-favoris" hidden>Pas encore de favori : touche le cœur en haut d’une recette pour la retrouver ici.</p>
+
     <div id="vue-triee" hidden></div>
 
     {
@@ -126,6 +136,8 @@ const groupes = {
 </Base>
 
 <script>
+  import { lireFavoris } from '../scripts/stockage.js';
+
   const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
   const champ = $<HTMLInputElement>('recherche');
   const tri = $<HTMLSelectElement>('tri');
@@ -174,12 +186,13 @@ const groupes = {
   }
 
   function appliquer() {
+    const favoris = new Set(lireFavoris());
     const mots = normaliser(champ.value).split(/\s+/).filter(Boolean);
     const max = Number(temps.value) || Infinity;
     const visibles = lignes.filter(({ li }) => {
       const d = li.dataset;
       const ok =
-        (!filtre || d.types!.split(' ').includes(filtre)) &&
+        (!filtre || (filtre === 'favoris' ? favoris.has(d.slug!) : d.types!.split(' ').includes(filtre))) &&
         Number(d.duree) <= max &&
         // Une recette sans saison convient toute l'année.
         (!saison.value || !d.saison || d.saison === saison.value) &&
@@ -197,12 +210,19 @@ const groupes = {
       vueTriee.replaceChildren(
         ...(filtre === 'accompagnement'
           ? parGroupe(visibles, noms.familles, (l) => l.li.dataset.famille!)
-          : parGroupe(visibles, noms.types, (l) => filtre || l.li.dataset.type!)),
+          : parGroupe(visibles, noms.types, (l) => (filtre && filtre !== 'favoris' ? filtre : l.li.dataset.type!))),
       );
     } else vueTriee.replaceChildren(groupe('', [...visibles].sort(tri.value === 'duree' ? parDuree : parTitre)));
 
     puces.forEach((p) => p.setAttribute('aria-pressed', String(p.dataset.filtre === filtre)));
-    aucun.hidden = visibles.length > 0;
+    $('nb-favoris').textContent = String(lignes.filter((l) => favoris.has(l.li.dataset.slug!)).length);
+    lignes.forEach((l) => l.li.classList.toggle('favori', favoris.has(l.li.dataset.slug!)));
+    const sansFavoris = filtre === 'favoris' && !favoris.size;
+    $('sans-favoris').hidden = !sansFavoris;
+    // Pendant une recherche, les résultats viennent juste sous le champ.
+    document.body.classList.toggle('en-recherche', mots.length > 0);
+    $('acces').hidden = $('sommaire').hidden = mots.length > 0;
+    aucun.hidden = visibles.length > 0 || sansFavoris;
     aide.hidden = filtre !== 'accompagnement';
     compte.textContent = `${visibles.length} recette${visibles.length > 1 ? 's' : ''}`;
 
@@ -221,7 +241,7 @@ const groupes = {
   const reprendre = (s: HTMLSelectElement, v: string | null) => {
     if (v && [...s.options].some((o) => o.value === v)) s.value = v;
   };
-  filtre = p.get('type') && p.get('type')! in noms.types ? p.get('type')! : '';
+  filtre = p.get('type') && (p.get('type') === 'favoris' || p.get('type')! in noms.types) ? p.get('type')! : '';
   reprendre(tri, p.get('tri'));
   reprendre(temps, p.get('temps'));
   reprendre(saison, p.get('saison'));
@@ -237,5 +257,12 @@ const groupes = {
       appliquer();
     }),
   );
+  $('acces-favoris').addEventListener('click', () => {
+    filtre = 'favoris';
+    appliquer();
+    $('recettes').scrollIntoView();
+  });
+  // Retour arrière depuis une recette : le cœur a pu changer.
+  window.addEventListener('pageshow', (ev) => ev.persisted && appliquer());
   appliquer();
 </script>

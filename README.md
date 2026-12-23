@@ -9,6 +9,12 @@ Mes recettes, tirées de mon fichier Excel (`sources/Recettes EXCEL2.xlsx`) et m
   dans une liste globale qui additionne toutes les recettes choisies (page *Liste de courses*). La liste est
   enregistrée dans le navigateur de l'appareil.
 - Minuteurs dans les étapes, étapes à cocher dans la marge, calculateur de cuisson pour l'entrecôte.
+- Page *Accompagnements* : tout par famille, et « Que servir avec… ? » pour un plat donné.
+- Page *Menu* : des repas complets tirés du carnet, à garder ou à changer, versés d'un coup dans la liste de courses.
+- *Cuisiner pas à pas* sur chaque recette : une étape à la fois, en grand, écran allumé, minuteurs compris.
+- Favoris (le cœur en haut d'une recette). Comme la liste et le menu, ils restent dans le navigateur de l'appareil.
+- Le site s'installe sur le téléphone (menu de Chrome, « Ajouter à l'écran d'accueil »). Les pages principales et les
+  recettes déjà ouvertes se lisent sans réseau (`public/sw.js`).
 - La page *Idées à tester* reprend les plats notés dans le fichier sans recette.
 - Le déroulé minuté de l'entrecôte bleue est conservé tel quel dans `public/deroules/entrecote-bleue.html`.
 

@@ -1,4 +1,5 @@
 ---
+import Icone from '../../components/Icone.astro';
 import Base from '../../layouts/Base.astro';
 import {
   toutesLesRecettes,
@@ -117,6 +118,9 @@ const calcul = textesCalcul(3, 'saignant');
             )
           }
           <p class="resume">{r.resume}</p>
+          <button class="coeur" id="favori" type="button" aria-pressed="false">
+            <Icone nom="favoris" /><span>Ajouter à mes favoris</span>
+          </button>
           <ul class="etiquettes" aria-label="Catégories">
             {etiquettes.map((e) => <li>{e}</li>)}
           </ul>
@@ -260,6 +264,11 @@ const calcul = textesCalcul(3, 'saignant');
                   )),
                 )}
               </ul>
+              {(r.assiette || r.comprend) && !r.varianteDe && (
+                <p class="ardoise-pied">
+                  <a href={lien(`accompagnements/?plat=${slug}`)}>Voir les accompagnements en détail</a>
+                </p>
+              )}
             </div>
           </div>
         </section>
@@ -355,7 +364,10 @@ const calcul = textesCalcul(3, 'saignant');
           )
         }
 
-        <h2 id="titre-etapes">Étapes</h2>
+        <div class="tete-etapes">
+          <h2 id="titre-etapes">Étapes</h2>
+          <button class="bouton" id="ouvrir-cuisine" type="button">Cuisiner pas à pas</button>
+        </div>
         {
           MODES.map((m) => (
             <ol class="etapes" data-version={m.id}>
@@ -524,10 +536,33 @@ const calcul = textesCalcul(3, 'saignant');
       </section>
     </div>
 
+    <dialog class="cuisine" id="mode-cuisine" aria-label={`Cuisiner : ${r.titre}`}>
+      <header class="cuisine-tete">
+        <p data-c-compteur aria-live="polite"></p>
+        <button class="puce" type="button" data-c-fermer>Fermer</button>
+        <div class="cuisine-avance"><span data-c-avance></span></div>
+      </header>
+      <div class="cuisine-corps">
+        <div class="cuisine-encours" data-c-encours aria-label="Minuteurs en cours"></div>
+        <p class="cuisine-texte etape-texte" data-c-texte></p>
+        <div class="alerte" data-c-alerte hidden></div>
+        <button class="minuteur" type="button" data-c-minuteur hidden></button>
+        <details>
+          <summary>Ingrédients</summary>
+          <div data-c-ingredients></div>
+        </details>
+      </div>
+      <footer class="cuisine-pied">
+        <button class="bouton secondaire" type="button" data-c-precedent>Précédent</button>
+        <button class="bouton" type="button" data-c-suivant>Suivant</button>
+      </footer>
+    </dialog>
+
     <script type="application/json" id="donnees-recette" set:html={donnees} />
   </article>
 </Base>
 
 <script>
   import '../../scripts/recette.js';
+  import '../../scripts/cuisine.js';
 </script>

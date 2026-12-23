@@ -2,7 +2,7 @@
 import { formater } from '../lib/quantites.js';
 import { lignesRecette, fusionner, parRayon, texteQuantite, enTexte } from '../lib/courses.js';
 import { textesCalcul } from '../lib/entrecote.js';
-import { modePrefere, memoriserMode, ajouterRecette, dansLaListe } from './stockage.js';
+import { modePrefere, memoriserMode, ajouterRecette, dansLaListe, lireFavoris, basculerFavori } from './stockage.js';
 import { brancherMinuteurs } from './minuteur.js';
 import { personnes } from '../lib/assiette.js';
 
@@ -229,6 +229,15 @@ if (article) {
     calc.addEventListener('input', majCalc);
     majCalc();
   }
+
+  // --- Favori -------------------------------------------------------------
+  const coeur = article.querySelector('#favori');
+  const majCoeur = (oui) => {
+    coeur.setAttribute('aria-pressed', String(oui));
+    coeur.querySelector('span').textContent = oui ? 'Dans mes favoris' : 'Ajouter à mes favoris';
+  };
+  coeur.addEventListener('click', () => majCoeur(basculerFavori(recette.slug)));
+  majCoeur(lireFavoris().includes(recette.slug));
 
   // --- Écran allumé ---------------------------------------------------------
   const boutonEcran = article.querySelector('#ecran');

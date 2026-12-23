@@ -5,14 +5,22 @@ import '@fontsource/source-serif-4/latin-400-italic.css';
 import '@fontsource/source-serif-4/latin-600.css';
 import '@fontsource/source-serif-4/latin-700.css';
 import '../styles/global.css';
+import Icone from '../components/Icone.astro';
 import { lien } from '../lib/recettes.js';
 
 interface Props {
   titre: string;
   description?: string;
-  page?: 'recettes' | 'idees' | 'liste' | 'chaines' | 'hasard' | 'accompagnements';
+  page?: 'recettes' | 'idees' | 'liste' | 'chaines' | 'hasard' | 'accompagnements' | 'menu';
 }
 const { titre, description = 'Mes recettes, rangées par cuisine, en version simple ou grande cuisine.', page } = Astro.props;
+// Les quatre pages de la barre du bas, sur téléphone. Elles restent dans l'en-tête sur grand écran.
+const onglets = [
+  { id: 'recettes', nom: 'Recettes', chemin: '' },
+  { id: 'accompagnements', nom: 'Accompagnements', chemin: 'accompagnements/' },
+  { id: 'menu', nom: 'Menu', chemin: 'menu/' },
+  { id: 'liste', nom: 'Courses', chemin: 'liste-de-courses/' },
+] as const;
 const titreComplet = titre === 'Carnet de cuisine' ? titre : `${titre} · Carnet de cuisine`;
 ---
 
@@ -26,6 +34,8 @@ const titreComplet = titre === 'Carnet de cuisine' ? titre : `${titre} · Carnet
     <meta name="theme-color" content="#6e1b29" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#6e1b29" media="(prefers-color-scheme: dark)" />
     <link rel="icon" href={lien('favicon.svg')} type="image/svg+xml" />
+    <link rel="manifest" href={lien('manifest.webmanifest')} />
+    <link rel="apple-touch-icon" href={lien('icones/192.png')} />
   </head>
   <body>
     <a class="evitement" href="#contenu">Aller au contenu</a>
@@ -33,12 +43,13 @@ const titreComplet = titre === 'Carnet de cuisine' ? titre : `${titre} · Carnet
       <div class="conteneur">
         <a class="marque" href={lien()}>Carnet de cuisine<span>.</span></a>
         <nav class="site-nav" aria-label="Navigation principale">
-          <a href={lien()} aria-current={page === 'recettes' ? 'page' : undefined}>Recettes</a>
-          <a href={lien('accompagnements/')} aria-current={page === 'accompagnements' ? 'page' : undefined}>Accompagnements</a>
+          <a class="en-bas" href={lien()} aria-current={page === 'recettes' ? 'page' : undefined}>Recettes</a>
+          <a class="en-bas" href={lien('accompagnements/')} aria-current={page === 'accompagnements' ? 'page' : undefined}>Accompagnements</a>
+          <a class="en-bas" href={lien('menu/')} aria-current={page === 'menu' ? 'page' : undefined}>Menu</a>
           <a href={lien('idees/')} aria-current={page === 'idees' ? 'page' : undefined}>Idées à tester</a>
           <a href={lien('hasard/')} aria-current={page === 'hasard' ? 'page' : undefined}>🎲 Au hasard</a>
           <a href={lien('chaines/')} aria-current={page === 'chaines' ? 'page' : undefined}>Sources</a>
-          <a href={lien('liste-de-courses/')} aria-current={page === 'liste' ? 'page' : undefined}>
+          <a class="en-bas" href={lien('liste-de-courses/')} aria-current={page === 'liste' ? 'page' : undefined}>
             Liste de courses<span class="compteur-liste" data-compteur-liste hidden></span>
           </a>
         </nav>
@@ -62,14 +73,43 @@ const titreComplet = titre === 'Carnet de cuisine' ? titre : `${titre} · Carnet
       </div>
     </footer>
 
+    <nav class="barre-bas" aria-label="Pages principales">
+      {
+        onglets.map((o) => (
+          <a href={lien(o.chemin)} aria-current={page === o.id ? 'page' : undefined}>
+            <Icone nom={o.id === 'liste' ? 'courses' : o.id} />
+            <span>{o.nom}</span>
+            {o.id === 'liste' && <span class="compteur-liste" data-compteur-liste hidden />}
+          </a>
+        ))
+      }
+    </nav>
+
+    {
+      import.meta.env.PROD && (
+    <script is:inline define:vars={{ racine: lien() }}>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker
+            .register(`${racine}sw.js`)
+            .then(() => navigator.serviceWorker.ready)
+            .then((r) => r.active.postMessage({ garder: location.href }))
+            .catch(() => {});
+        });
+      }
+    </script>
+      )
+    }
     <script>
       import { nombreDansLaListe } from '../scripts/stockage.js';
-      const badge = document.querySelector('[data-compteur-liste]');
+      const badges = document.querySelectorAll('[data-compteur-liste]');
       const maj = () => {
         const n = nombreDansLaListe();
-        badge.textContent = String(n);
-        badge.hidden = n === 0;
-        badge.setAttribute('aria-label', `${n} élément${n > 1 ? 's' : ''}`);
+        badges.forEach((badge) => {
+          badge.textContent = String(n);
+          badge.hidden = n === 0;
+          badge.setAttribute('aria-label', `${n} élément${n > 1 ? 's' : ''}`);
+        });
       };
       window.addEventListener('carnet:liste', maj);
       window.addEventListener('storage', maj);

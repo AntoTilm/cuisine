@@ -1,0 +1,99 @@
+---
+import Base from '../layouts/Base.astro';
+import { recettesListees, toutesLesRecettes, dureeSimple, lien } from '../lib/recettes.js';
+import { HORS_RECETTE } from '../lib/assiette.js';
+import { FAMILLES } from '../data/accompagnements.js';
+import { cuisine } from '../data/cuisines.js';
+
+const parSlug = new Map((await toutesLesRecettes()).map((r) => [r.id, r]));
+const roleDe = (slug?: string) => {
+  const f = slug && parSlug.get(slug)?.data.famille;
+  return f ? FAMILLES[f as keyof typeof FAMILLES].role : null;
+};
+
+// Les plats d'un soir : pas les brunchs.
+const HORS_MENU = new Set(['petit-dejeuner-saumon-oeufs-bacon', 'oeufs-benedicte']);
+const plats = (await recettesListees())
+  .filter((r) => r.data.type === 'plat' && !HORS_MENU.has(r.id))
+  .map((r) => {
+    const comprend = r.data.comprend ?? [];
+    const groupes = (r.data.assiette ?? [])
+      .map((g) => {
+        // Un repas complet : le choix habituel du plat, sinon un accompagnement tiré au sort s'il en manque un.
+        const manque =
+          (g.role === 'feculent' && !comprend.length) || (g.role === 'legume' && !comprend.some((c) => roleDe(c.recette) === 'legume'));
+        return g.defaut.length ? { toujours: g.defaut } : manque ? { parmi: g.choix.filter((s) => !(s in HORS_RECETTE)) } : null;
+      })
+      .filter(Boolean);
+    const p = r.data.portions;
+    return {
+      slug: r.id,
+      titre: r.data.titre,
+      cuisine: r.data.cuisine,
+      nomCuisine: cuisine(r.data.cuisine)?.nom,
+      saison: r.data.saison ?? '',
+      duree: dureeSimple(r),
+      comprend: comprend.map((c) => c.nom),
+      groupes,
+      portions: { parPersonne: p.parPersonne, pas: p.pas, min: p.min ?? p.pas },
+    };
+  });
+const noms = {
+  ...Object.fromEntries([...parSlug].map(([s, r]) => [s, r.data.titre])),
+  ...Object.fromEntries(Object.entries(HORS_RECETTE).map(([s, x]) => [s, x.titre])),
+};
+const donnees = { plats, noms, horsRecette: Object.keys(HORS_RECETTE) };
+---
+
+<Base titre="Menu de la semaine" description="Des repas complets tirés du carnet, avec une seule liste de courses." page="menu">
+  <section class="tete-page seyes">
+    <div class="conteneur">
+      <div class="dans-la-marge">
+        <h1>Menu de la semaine</h1>
+        <p class="chapeau">Des repas complets tirés du carnet. Garde ceux qui te plaisent, change les autres, puis envoie tout sur la liste de courses.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="conteneur page-menu" data-base={lien()}>
+    <form class="menu-reglages" id="reglages">
+      <label class="filtre-liste">Repas
+        <select name="repas">{[2, 3, 4, 5, 6, 7].map((n) => <option value={n} selected={n === 5}>{n}</option>)}</select>
+      </label>
+      <label class="filtre-liste">Personnes
+        <select name="personnes">{[1, 2, 3, 4, 5, 6, 8, 10].map((n) => <option value={n} selected={n === 2}>{n}</option>)}</select>
+      </label>
+      <label class="filtre-liste">Temps du plat
+        <select name="temps">
+          <option value="">Peu importe</option>
+          <option value="30">30 min au plus</option>
+          <option value="45">45 min au plus</option>
+          <option value="60">1 h au plus</option>
+        </select>
+      </label>
+      <label class="filtre-liste">Saison
+        <select name="saison">
+          <option value="">Toutes</option>
+          <option value="hiver">Hiver</option>
+          <option value="ete">Été</option>
+        </select>
+      </label>
+      <label class="filtre-liste"><input type="checkbox" name="favoris" /> Mes favoris seulement</label>
+    </form>
+
+    <p class="menu-message" id="message" aria-live="polite" hidden></p>
+    <ol class="menu-jours" id="jours"></ol>
+
+    <div class="menu-actions">
+      <button class="bouton secondaire" id="autre" type="button">Proposer un autre menu</button>
+      <button class="bouton" id="courses" type="button">Tout ajouter à ma liste de courses</button>
+      <p id="ajoute" hidden><a href={lien('liste-de-courses/')}>Voir ma liste de courses</a></p>
+    </div>
+  </div>
+
+  <script type="application/json" id="donnees-menu" set:html={JSON.stringify(donnees).replace(/</g, '\\u003c')} />
+</Base>
+
+<script>
+  import '../scripts/menu.js';
+</script>

@@ -50,6 +50,7 @@ const texteAvec = (r: any) => {
     recettes.map((r) => (
       <li
         class="ligne"
+        data-slug={r.id}
         data-type={r.data.type}
         data-types={typesDe(r).join(' ')}
         data-famille={r.data.famille ?? ''}
