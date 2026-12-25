@@ -24,7 +24,7 @@ ingredients:
       - { nom: Tomates pelées en boîte, qte: 200, unite: g, note: "San Marzano si possible" }
       - { nom: Mozzarella, qte: 2, note: boules de 125 g }
       - { nom: Basilic frais, qte: 6, unite: feuille }
-      - { nom: Origan séché, qte: 0.5, unite: cc }
+      - { nom: Origan séché, qte: 0.5, unite: cc, mode: simple }
       - { nom: Huile d'olive, qte: 2, unite: cs }
       - { nom: Jambon cuit ou salami, qte: 4, unite: tranche, optionnel: true }
 

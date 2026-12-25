@@ -10,56 +10,21 @@
   cuisine: francaise
   note: "Moitié purée, moitié pâte à choux, frites."
   lien: https://www.youtube.com/watch?v=ZD4-WRlF58w
-- id: pommes-boulangere
-  titre: Pommes boulangère
-  cuisine: francaise
-  note: "Pommes de terre et oignons au bouillon, sous un rôti ou un gigot."
-  lien: https://www.youtube.com/watch?v=t2DLcGenktM
-- id: puree-de-celeri
-  titre: Purée de céleri
-  cuisine: francaise
-  note: "Pour changer de la purée avec les viandes braisées."
-  lien: https://www.youtube.com/watch?v=0HuN8K1gWEg
-- id: tian-provencal
-  titre: Tian provençal
-  cuisine: francaise
-  note: "Aubergine, courgette et tomate en rangs serrés."
-  lien: https://www.youtube.com/watch?v=_IJuqjLucJg
 - id: focaccia
   titre: Focaccia genovese
   cuisine: italienne
   note: "Le pain à saucer des plats italiens."
   lien: https://www.youtube.com/watch?v=UX6K-Z67vI4
-- id: peperonata
-  titre: Peperonata
-  cuisine: italienne
-  note: "Poivrons fondus à la tomate."
-  lien: https://www.youtube.com/watch?v=0SMZTuH5K8Y
 - id: onion-rings
   titre: Onion rings
   cuisine: americaine
   note: "À côté du hamburger."
   lien: https://www.youtube.com/watch?v=dcB5VU93AII
-- id: roast-potatoes
-  titre: Roast potatoes
-  cuisine: britannique
-  note: "Les pommes de terre du Sunday roast, à comparer avec celles du confit."
-  lien: https://www.youtube.com/watch?v=_wx__fEyDj0
-- id: yorkshire-puddings
-  titre: Yorkshire puddings
-  cuisine: britannique
-  note: "Avec un rôti de bœuf et son jus."
-  lien: https://www.youtube.com/watch?v=viHkb8v1nT0
 - id: kimchi-maison
   titre: Kimchi maison
   cuisine: asiatique
   note: "Pour le saumon teriyaki, le ramen et le riz sauté."
   lien: https://www.youtube.com/watch?v=aXhJcdXPyYI
-- id: epinards-coreens
-  titre: Épinards à la coréenne (sigeumchi-namul)
-  cuisine: asiatique
-  note: "Blanchis, sésame et ail : un légume vert en dix minutes."
-  lien: https://www.youtube.com/watch?v=P4JgJec4QQI
 - id: aubergines-coreennes
   titre: Aubergines à la sauce soja (gaji-namul)
   cuisine: asiatique

@@ -1,0 +1,57 @@
+titre: Peperonata
+cuisine: italienne
+type: accompagnement
+famille: legumes
+saison: ete
+resume: "Poivrons fondus à la tomate, avec une pointe de vinaigre. Chaude avec la saucisse, froide sur du pain grillé."
+portions:
+  base: 4
+
+ingredients:
+  - items:
+      - { nom: Poivron, qte: 5, note: "rouges et jaunes" }
+      - { nom: Oignon rouge, qte: 2 }
+      - { nom: Tomates pelées en boîte, qte: 400, unite: g, mode: simple }
+      - { nom: Tomates mûres, qte: 500, unite: g, mode: chef }
+      - { nom: Ail, qte: 1, unite: gousse }
+      - { nom: Huile d'olive, qte: 4, unite: cs }
+      - { nom: Vinaigre de vin rouge, qte: 1, unite: cs }
+      - { nom: Sucre, qte: 1, unite: cc }
+      - { nom: Basilic frais, qte: 0.5, unite: bouquet }
+      - { nom: Sel }
+      - { nom: Poivre }
+
+simple:
+  temps: { preparation: 15, cuisson: 45 }
+  etapes:
+    - texte: "Émincer les oignons et les faire fondre 10 min dans l'huile avec l'ail écrasé."
+      minuteur: 600
+    - texte: "Ajouter les poivrons en lanières et du sel. Couvrir et cuire 15 min à feu doux."
+      minuteur: 900
+    - texte: "Ajouter les tomates écrasées et le sucre, et cuire 20 min à découvert, jusqu'à ce que la sauce enrobe les poivrons."
+      minuteur: 1200
+    - "Hors du feu : vinaigre, poivre et basilic."
+
+chef:
+  temps: { preparation: 35, cuisson: 80 }
+  etapes:
+    - titre: Peler les poivrons
+      texte: "Les griller 25 min au four à 240 °C en les tournant, jusqu'à ce que la peau noircisse. Les enfermer 10 min dans un saladier couvert, les peler et garder leur jus filtré."
+      minuteur: 1500
+    - titre: Le fond
+      texte: "Compoter les oignons 20 min dans l'huile à feu très doux avec l'ail en chemise. Verser le vinaigre et le sucre, et laisser réduire à sec."
+      minuteur: 1200
+    - titre: Les tomates
+      texte: "Ajouter les tomates mondées, épépinées et concassées, et le jus des poivrons. Réduire 20 min."
+      minuteur: 1200
+    - titre: Réunir
+      texte: "Ajouter les poivrons en larges lanières, 10 min à feu doux. Retirer l'ail. Sel, poivre, basilic déchiré."
+      minuteur: 600
+  astuces:
+    - "Encore meilleure le lendemain, à température ambiante."
+
+sources:
+  - titre: "Peperonata, vidéo repérée pour aller plus loin (YouTube)"
+    url: https://www.youtube.com/watch?v=0SMZTuH5K8Y
+
+voirAussi: [ratatouille]

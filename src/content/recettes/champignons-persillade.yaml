@@ -36,7 +36,7 @@ chef:
     - titre: Par variété
       texte: "Couper chaque variété à sa taille : les pleurotes déchirés, les shiitakés sans pied, les girolles entières."
     - titre: Saisir en deux fois
-      texte: "Poêle fumante, une seule couche, 3 min sans bouger, puis 2 min en remuant. Recommencer avec le reste."
+      texte: "Poêle très chaude avec l'huile, une seule couche, 3 min sans bouger, puis 2 min en remuant. Recommencer avec le reste."
       minuteur: 300
     - titre: Déglacer
       texte: "Remettre le tout, ajouter le beurre et l'échalote ciselée, 1 min, puis le vin blanc. Réduire à sec."

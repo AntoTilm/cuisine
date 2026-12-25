@@ -73,10 +73,10 @@ sources:
 
 assiette:
   - role: feculent
-    choix: [frites-maison, frites-au-four, friterie, gratin-dauphinois, pommes-sarladaises, pommes-de-terre-roties-graisse-canard, pommes-grenaille, pommes-de-terre-hasselback, puree-maison]
+    choix: [frites-maison, frites-au-four, friterie, gratin-dauphinois, pommes-sarladaises, pommes-de-terre-roties-graisse-canard, pommes-grenaille, pommes-de-terre-hasselback, puree-maison, pommes-boulangere, roast-potatoes]
     defaut: [frites-maison]
   - role: legume
-    choix: [salade-composee, salade-verte, salade-poire-noix, haricots-verts-persillade, epinards-a-la-creme, champignons-persillade, ratatouille, legumes-grilles-au-four]
+    choix: [salade-composee, salade-verte, salade-poire-noix, haricots-verts-persillade, epinards-a-la-creme, champignons-persillade, ratatouille, legumes-grilles-au-four, puree-de-celeri, tian-provencal]
     defaut: [salade-composee]
   - role: sauce
     choix: [sauce-au-poivre, sauce-bearnaise, mayonnaise]

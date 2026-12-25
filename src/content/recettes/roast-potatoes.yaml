@@ -1,0 +1,56 @@
+titre: Roast potatoes
+cuisine: britannique
+type: accompagnement
+famille: pommes-de-terre
+resume: "Les pommes de terre du Sunday roast : bords farineux, croûte épaisse, cœur fondant."
+portions:
+  base: 4
+
+ingredients:
+  - items:
+      - { nom: Pommes de terre à chair farineuse, qte: 1.2, unite: kg, note: "Bintje ou Maris Piper", cle: pdt }
+      - { nom: Huile de tournesol, qte: 6, unite: cs, mode: simple }
+      - { nom: Graisse de bœuf ou de canard, qte: 100, unite: g, mode: chef, cle: graisse }
+      - { nom: Romarin, qte: 2, unite: brin }
+      - { nom: Ail, qte: 4, unite: gousse, note: en chemise }
+      - { nom: Bicarbonate de soude, qte: 0.5, unite: cc, mode: chef }
+      - { nom: Sel }
+      - { nom: Fleur de sel }
+
+simple:
+  temps: { preparation: 15, cuisson: 65 }
+  etapes:
+    - "Préchauffer le four à 200 °C avec l'huile dans une grande plaque. Éplucher {pdt} de pommes de terre et les couper en gros morceaux."
+    - texte: "Les mettre dans l'eau froide salée, porter à ébullition et cuire 10 min : les bords doivent s'effriter."
+      minuteur: 600
+    - "Égoutter, laisser fumer 3 min, puis secouer la casserole couverte pour abîmer la surface."
+    - texte: "Verser dans l'huile brûlante avec précaution, enrober et rôtir 30 min sans y toucher."
+      minuteur: 1800
+    - texte: "Retourner, ajouter l'ail et le romarin, et poursuivre 20 à 25 min. Fleur de sel et servir aussitôt."
+      minuteur: 1380
+
+chef:
+  temps: { preparation: 20, cuisson: 85, attente: 30 }
+  etapes:
+    - titre: Blanchir
+      texte: "Départ eau froide salée avec le bicarbonate, qui attaque la surface. 10 à 12 min après l'ébullition, presque au point de rupture."
+      minuteur: 660
+    - titre: Abîmer et refroidir
+      texte: "Égoutter, secouer pour former une purée en surface, puis étaler sur une grille et laisser refroidir 30 min : plus elles sont sèches, plus elles croustillent."
+      minuteur: 1800
+    - titre: La graisse
+      texte: "Chauffer {graisse} de graisse 10 min au four à 200 °C dans un plat en métal. Elle doit grésiller au contact."
+      minuteur: 600
+    - titre: Rôtir
+      texte: "Enrober les pommes de terre une à une, bien espacées. 60 min, en les retournant toutes les 20 min. Ajouter l'ail et le romarin pour les 20 dernières minutes."
+      minuteur: 3600
+    - titre: Servir
+      texte: "Égoutter sur du papier, fleur de sel, et à table sans attendre."
+  astuces:
+    - "Ne pas les empiler ni les couvrir : la vapeur ramollit la croûte."
+
+sources:
+  - titre: "Roast potatoes, vidéo repérée pour aller plus loin (YouTube)"
+    url: https://www.youtube.com/watch?v=_wx__fEyDj0
+
+voirAussi: [pommes-de-terre-roties-graisse-canard]

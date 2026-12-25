@@ -1,0 +1,57 @@
+titre: Pommes boulangère
+cuisine: francaise
+type: accompagnement
+famille: pommes-de-terre
+saison: hiver
+resume: "Pommes de terre et oignons fondus au bouillon, dorés dessus. Le gratin sans crème, fait pour un gigot ou un rôti."
+portions:
+  base: 4
+
+ingredients:
+  - items:
+      - { nom: Pommes de terre à chair ferme, qte: 1, unite: kg, note: "Charlotte", cle: pdt }
+      - { nom: Oignon, qte: 3 }
+      - { nom: Beurre, qte: 50, unite: g }
+      - { nom: Ail, qte: 1, unite: gousse }
+      - { nom: Bouillon de volaille, qte: 50, unite: cl, cle: bouillon, mode: simple }
+      - { nom: Fond de volaille ou de veau, qte: 50, unite: cl, cle: fond, mode: chef }
+      - { nom: Lardons fumés, qte: 100, unite: g, mode: chef }
+      - { nom: Thym, qte: 3, unite: brin }
+      - { nom: Laurier, qte: 1, unite: feuille }
+      - { nom: Sel }
+      - { nom: Poivre }
+
+simple:
+  temps: { preparation: 20, cuisson: 85 }
+  etapes:
+    - texte: "Préchauffer le four à 180 °C. Émincer les oignons et les faire fondre 15 min dans la moitié du beurre, à feu doux, avec une pincée de sel."
+      minuteur: 900
+    - "Éplucher {pdt} de pommes de terre et les couper en rondelles de 3 mm. Frotter un plat avec l'ail coupé en deux."
+    - "Alterner pommes de terre et oignons en salant et poivrant chaque couche ; finir par des pommes de terre. Glisser le thym et le laurier au milieu."
+    - texte: "Verser {bouillon} de bouillon chaud, juste à hauteur. Parsemer du reste de beurre et enfourner 1 h 10, jusqu'à ce que le dessus soit doré et le bouillon presque absorbé."
+      minuteur: 4200
+  astuces:
+    - "Si le bouillon est salé, ne presque pas saler les couches."
+
+chef:
+  temps: { preparation: 30, cuisson: 115 }
+  etapes:
+    - titre: Les oignons
+      texte: "Faire rendre leur gras aux lardons, les retirer. Dans ce gras et la moitié du beurre, cuire les oignons émincés 25 min à feu doux, jusqu'à une couleur blonde."
+      minuteur: 1500
+    - titre: Le fond
+      texte: "Déglacer les oignons avec un peu de fond, puis chauffer {fond} de fond avec le thym, le laurier et l'ail écrasé. Laisser infuser 10 min et filtrer."
+      minuteur: 600
+    - titre: Le montage
+      texte: "Préchauffer le four à 170 °C. Tailler {pdt} de pommes de terre à la mandoline, 2 à 3 mm, sans les rincer. Alterner avec les oignons et les lardons, poivrer, et ranger la dernière couche en écailles. Verser le fond chaud à hauteur."
+    - titre: La cuisson
+      texte: "Papier cuisson au contact, 40 min au four. Retirer le papier, badigeonner du reste de beurre fondu et poursuivre 40 min, en tassant à la spatule à mi-chemin."
+      minuteur: 4800
+  astuces:
+    - "Pour un gigot, le poser sur une grille au-dessus du plat : son jus tombe dans les pommes de terre."
+
+sources:
+  - titre: "Pommes boulangère, vidéo repérée pour aller plus loin (YouTube)"
+    url: https://www.youtube.com/watch?v=t2DLcGenktM
+
+voirAussi: [gratin-dauphinois]

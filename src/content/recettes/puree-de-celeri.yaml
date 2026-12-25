@@ -1,0 +1,50 @@
+titre: Purée de céleri
+cuisine: francaise
+type: accompagnement
+famille: legumes
+saison: hiver
+resume: "Douce et légèrement anisée, plus fine qu'une purée de pommes de terre. Pour les viandes braisées et le canard."
+portions:
+  base: 4
+
+ingredients:
+  - items:
+      - { nom: Céleri-rave, qte: 1, note: "environ 900 g" }
+      - { nom: Pomme de terre, qte: 1, mode: simple, note: "pour lier" }
+      - { nom: Lait entier, qte: 50, unite: cl, cle: lait }
+      - { nom: Beurre, qte: 40, unite: g, cle: beurre, mode: simple }
+      - { nom: Beurre, qte: 70, unite: g, cle: beurrechef, mode: chef }
+      - { nom: Crème entière, qte: 5, unite: cl, mode: chef }
+      - { nom: Citron, qte: 0.25, mode: chef, note: "quelques gouttes" }
+      - { nom: Noix de muscade }
+      - { nom: Sel }
+      - { nom: Poivre blanc }
+
+simple:
+  temps: { preparation: 15, cuisson: 25 }
+  etapes:
+    - "Éplucher le céleri au couteau, en retirant bien les parties brunes, puis couper le céleri et la pomme de terre en cubes de 2 cm."
+    - texte: "Les cuire dans {lait} de lait complété d'eau à hauteur, avec du sel, 20 à 25 min à petits bouillons, jusqu'à ce qu'ils s'écrasent sans résistance."
+      minuteur: 1380
+    - "Égoutter en gardant le lait. Mixer avec {beurre} de beurre, en ajoutant du lait de cuisson petit à petit jusqu'à la texture voulue. Muscade, sel, poivre."
+
+chef:
+  temps: { preparation: 20, cuisson: 35 }
+  etapes:
+    - titre: Cuire dans le lait
+      texte: "Tailler le céleri en dés réguliers. Les couvrir avec {lait} de lait et un peu d'eau, saler, poser un papier cuisson au contact et cuire 25 à 30 min à frémissement."
+      minuteur: 1620
+    - titre: Sécher
+      texte: "Égoutter en gardant le lait, puis remettre le céleri 2 min dans la casserole à feu doux, en remuant : l'eau part, le goût se concentre."
+      minuteur: 120
+    - titre: Mixer et monter
+      texte: "Mixer 3 min à pleine vitesse avec la crème chaude, puis incorporer {beurrechef} de beurre froid en dés. Détendre au lait de cuisson si besoin."
+      minuteur: 180
+    - titre: Finir
+      texte: "Passer au tamis fin. Sel, poivre blanc, une pointe de muscade et quelques gouttes de citron pour réveiller le tout."
+
+sources:
+  - titre: "Purée de céleri, vidéo repérée pour aller plus loin (YouTube)"
+    url: https://www.youtube.com/watch?v=0HuN8K1gWEg
+
+voirAussi: [puree-maison]

@@ -88,4 +88,4 @@ assiette:
     choix: [puree-maison, tagliatelles-au-beurre, pommes-grenaille, gratin-dauphinois, polenta-cremeuse, frites-maison, pommes-de-terre-hasselback]
     defaut: [puree-maison]
   - role: legume
-    choix: [carottes-glacees, haricots-verts-persillade, salade-verte, salade-composee]
+    choix: [carottes-glacees, haricots-verts-persillade, salade-verte, salade-composee, puree-de-celeri]

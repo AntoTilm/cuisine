@@ -23,7 +23,7 @@ simple:
     - "Essuyer les chicons sans les laver (ils se gorgeraient d'eau), retirer les feuilles abîmées et les couper en deux dans la longueur."
     - texte: "Les dorer dans le beurre à feu moyen, face coupée en dessous, 5 min. Saupoudrer de sucre et les retourner."
       minuteur: 300
-    - texte: "Arroser du jus de citron, saler, poivrer, couvrir et laisser fondre 25 à 30 min à feu doux, en les retournant une fois."
+    - texte: "Arroser du jus de citron, saler, poivrer, râper un peu de muscade, couvrir et laisser fondre 25 à 30 min à feu doux, en les retournant une fois."
       minuteur: 1650
 
 chef:

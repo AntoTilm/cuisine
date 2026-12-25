@@ -1,0 +1,49 @@
+titre: Épinards à la coréenne (sigeumchi-namul)
+cuisine: asiatique
+origine: Corée
+type: accompagnement
+famille: legumes
+resume: "Blanchis, essorés, puis assaisonnés au sésame et à l'ail. Un légume vert en dix minutes, tiède ou froid."
+portions:
+  base: 4
+
+ingredients:
+  - items:
+      - { nom: Épinards frais, qte: 600, unite: g }
+      - { nom: Ail, qte: 1, unite: gousse }
+      - { nom: Cébette, qte: 1 }
+      - { nom: Sauce soja claire, qte: 1, unite: cs }
+      - { nom: Huile de sésame, qte: 1, unite: cs }
+      - { nom: Graines de sésame, qte: 1, unite: cs }
+      - { nom: Sucre, qte: 0.5, unite: cc, mode: chef }
+      - { nom: Sel }
+
+simple:
+  temps: { preparation: 8, cuisson: 2 }
+  etapes:
+    - texte: "Plonger les épinards lavés 40 s dans une grande eau bouillante salée."
+      minuteur: 40
+    - "Les passer aussitôt à l'eau froide, puis les presser fort entre les mains pour chasser l'eau."
+    - "Les mélanger avec l'ail râpé, la cébette hachée, la sauce soja, l'huile et les graines de sésame. Goûter avant de saler."
+
+chef:
+  temps: { preparation: 15, cuisson: 3 }
+  etapes:
+    - titre: Choisir et laver
+      texte: "Garder les épinards en petits bouquets, avec leur base. Les laver trois fois : le sable se cache au pied."
+    - titre: Blanchir
+      texte: "Tremper les tiges 15 s, puis le tout 20 s. Eau glacée aussitôt, pour garder un vert vif."
+      minuteur: 35
+    - titre: Presser
+      texte: "Presser en boudin, sans écraser, et couper en tronçons de 5 cm."
+    - titre: Le sésame
+      texte: "Torréfier les graines à sec 2 min, puis en écraser la moitié au mortier."
+      minuteur: 120
+    - titre: Assaisonner à la main
+      texte: "Mélanger du bout des doigts avec la sauce soja, l'ail râpé, le sucre et la cébette, puis l'huile de sésame en dernier. Finir avec les graines entières."
+
+sources:
+  - titre: "Épinards à la coréenne, vidéo repérée pour aller plus loin (YouTube)"
+    url: https://www.youtube.com/watch?v=P4JgJec4QQI
+
+voirAussi: [pak-choi-ail-huitre]

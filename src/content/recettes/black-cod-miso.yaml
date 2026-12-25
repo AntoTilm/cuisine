@@ -29,7 +29,7 @@ simple:
     - "Porter le saké et le mirin à ébullition 20 secondes, baisser le feu, ajouter le miso et le sucre et fouetter jusqu'à dissolution. Laisser refroidir."
     - texte: "Sécher les pavés, les enrober de marinade dans une boîte, couvrir et laisser au frigo au moins 24 h."
       minuteur: 86400
-    - "Préchauffer le four à 200 °C. Essuyer l'excédent de marinade avec les doigts (sans rincer)."
+    - "Lancer la cuisson du riz. Préchauffer le four à 200 °C. Essuyer l'excédent de marinade avec les doigts (sans rincer)."
     - texte: "Saisir les pavés côté peau 2 min dans une poêle légèrement huilée, puis glisser au four 10 min, jusqu'à ce que le dessus caramélise."
       minuteur: 600
     - "Servir avec le riz, la cébette ciselée et le gingembre mariné."
@@ -43,7 +43,7 @@ chef:
       texte: "Saler très légèrement les pavés, attendre 15 min et les éponger. Les enrober entièrement de marinade, filmer au contact et laisser 2 à 3 jours au frigo."
       minuteur: 259200
     - titre: La cuisson
-      texte: "Préchauffer le four à 200 °C, grill en haut. Essuyer la marinade à la main (une fine pellicule doit rester). Saisir côté peau 2 min dans une poêle allant au four, juste huilée."
+      texte: "Lancer la cuisson du riz. Préchauffer le four à 200 °C, grill en haut. Essuyer la marinade à la main (une fine pellicule doit rester). Saisir côté peau 2 min dans une poêle allant au four, juste huilée."
       minuteur: 120
     - texte: "Enfourner 10 à 12 min. Finir 1 à 2 min sous le gril pour des bords presque noirs. Surveiller : le sucre brûle vite."
       minuteur: 660
@@ -65,5 +65,5 @@ comprend:
 
 assiette:
   - role: legume
-    choix: [salade-concombre-wakame, pak-choi-ail-huitre, concombre-ecrase]
+    choix: [salade-concombre-wakame, pak-choi-ail-huitre, concombre-ecrase, epinards-a-la-coreenne]
     defaut: [salade-concombre-wakame]

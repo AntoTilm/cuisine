@@ -13,7 +13,8 @@ ingredients:
       - { nom: Sel, qte: 0.25, unite: cc, cle: sel }
       - { nom: Blanc d'œuf, qte: 1 }
       - { nom: Fécule de maïs, qte: 3, unite: cs, cle: fecule }
-      - { nom: Huile de friture, qte: 50, unite: cl, cle: friture }
+      - { nom: Huile de friture, qte: 50, unite: cl, cle: friture, mode: chef }
+      - { nom: Huile neutre, qte: 3, unite: cs, mode: simple }
   - groupe: La sauce
     items:
       - { nom: Ketchup, qte: 3, unite: cs }
@@ -54,7 +55,7 @@ chef:
       texte: "Wok avec 1 c. à soupe d'huile : ail, oignon, poivrons 1 min à feu vif (ils restent croquants), ananas 1 min. Verser la sauce mélangée et cuire jusqu'à ce qu'elle soit translucide et brillante."
       minuteur: 120
     - titre: L'enrobage
-      texte: "Hors du feu, ajouter les crevettes, sauter deux fois pour enrober et servir tout de suite, avant que la croûte ne ramollisse."
+      texte: "Hors du feu, ajouter les crevettes, sauter deux fois pour enrober et parsemer de cébette et servir tout de suite, avant que la croûte ne ramollisse."
 
 sources:
   - titre: "Crevettes aigre-douces à l'ananas, Cooking With Morgane (YouTube)"

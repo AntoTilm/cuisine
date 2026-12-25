@@ -1,0 +1,58 @@
+titre: Tian provençal
+cuisine: francaise
+origine: Provence
+type: accompagnement
+famille: legumes
+saison: ete
+resume: "Aubergine, courgette et tomate en rangs serrés, confites au four sur un lit d'oignons."
+portions:
+  base: 4
+
+ingredients:
+  - items:
+      - { nom: Aubergine, qte: 1, note: "longue et fine" }
+      - { nom: Courgette, qte: 2 }
+      - { nom: Tomate, qte: 5, note: "du même diamètre que les courgettes" }
+      - { nom: Oignon, qte: 2 }
+      - { nom: Ail, qte: 2, unite: gousse }
+      - { nom: Huile d'olive, qte: 5, unite: cs }
+      - { nom: Herbes de Provence, qte: 1, unite: cc, mode: simple }
+      - { nom: Thym frais, qte: 4, unite: brin, mode: chef }
+      - { nom: Basilic frais, qte: 0.5, unite: bouquet, mode: chef }
+      - { nom: Sel }
+      - { nom: Poivre }
+
+simple:
+  temps: { preparation: 25, cuisson: 70 }
+  etapes:
+    - texte: "Préchauffer le four à 180 °C. Faire fondre les oignons émincés et l'ail 10 min dans 2 c. à soupe d'huile, puis les étaler au fond d'un plat."
+      minuteur: 600
+    - "Couper l'aubergine, les courgettes et les tomates en rondelles de 5 mm."
+    - "Les ranger debout, en alternant et en serrant bien. Sel, poivre, herbes et le reste de l'huile."
+    - texte: "Enfourner 1 h, en couvrant de papier cuisson la première demi-heure."
+      minuteur: 3600
+
+chef:
+  temps: { preparation: 40, cuisson: 125, attente: 30 }
+  etapes:
+    - titre: Dégorger
+      texte: "Trancher tous les légumes à 4 mm. Saler l'aubergine et la courgette, 30 min dans une passoire, puis les sécher."
+      minuteur: 1800
+    - titre: La compotée
+      texte: "Confire les oignons et l'ail 25 min dans l'huile à feu très doux, avec les parures de tomate et la moitié du thym. L'étaler au fond du plat."
+      minuteur: 1500
+    - titre: Monter
+      texte: "Ranger les rondelles debout, très serrées : elles réduisent beaucoup. Badigeonner d'huile au pinceau, thym, poivre."
+    - titre: Confire
+      texte: "40 min à 150 °C sous un papier cuisson, puis 60 min à découvert, jusqu'à ce que les bords soient caramélisés."
+      minuteur: 6000
+    - titre: Finir
+      texte: "Servir tiède, avec du basilic déchiré et un filet d'huile crue."
+  astuces:
+    - "Meilleur préparé le matin et réchauffé doucement."
+
+sources:
+  - titre: "Tian provençal, vidéo repérée pour aller plus loin (YouTube)"
+    url: https://www.youtube.com/watch?v=_IJuqjLucJg
+
+voirAussi: [ratatouille]

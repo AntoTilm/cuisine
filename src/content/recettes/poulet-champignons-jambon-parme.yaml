@@ -72,7 +72,7 @@ comprend:
 
 assiette:
   - role: feculent
-    choix: [gratin-dauphinois, puree-maison, croquettes-pommes-de-terre, ecrase-pommes-de-terre, pommes-grenaille, pommes-de-terre-hasselback, pommes-de-terre-roties-graisse-canard]
+    choix: [gratin-dauphinois, puree-maison, croquettes-pommes-de-terre, ecrase-pommes-de-terre, pommes-grenaille, pommes-de-terre-hasselback, pommes-de-terre-roties-graisse-canard, pommes-boulangere, roast-potatoes]
     defaut: [gratin-dauphinois]
   - role: legume
     choix: [haricots-verts-persillade, petits-pois-a-la-francaise, carottes-glacees, epinards-a-la-creme, ratatouille, salade-composee, legumes-grilles-au-four]

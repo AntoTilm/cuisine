@@ -64,5 +64,5 @@ comprend:
 
 assiette:
   - role: legume
-    choix: [broccoli-ripassati, salade-roquette-parmesan, salade-composee, ratatouille]
+    choix: [broccoli-ripassati, salade-roquette-parmesan, salade-composee, ratatouille, peperonata]
     defaut: [broccoli-ripassati]

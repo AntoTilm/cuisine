@@ -71,8 +71,8 @@ notes:
 
 assiette:
   - role: feculent
-    choix: [riz-blanc, riz-pilaf, tagliatelles-au-beurre, puree-maison, pommes-grenaille, frites-maison, frites-au-four]
+    choix: [riz-blanc, riz-pilaf, tagliatelles-au-beurre, puree-maison, pommes-grenaille, frites-maison, frites-au-four, pommes-boulangere]
     defaut: [riz-blanc]
   - role: legume
-    choix: [chicons-braises, haricots-verts-persillade, carottes-glacees, champignons-persillade, salade-verte, salade-composee, legumes-grilles-au-four]
+    choix: [chicons-braises, haricots-verts-persillade, carottes-glacees, champignons-persillade, salade-verte, salade-composee, legumes-grilles-au-four, tian-provencal]
     defaut: [chicons-braises]
