@@ -53,10 +53,10 @@ if (article) {
       .map((c) => ({ slug: c.slug, recette: c, portions: nbPersonnes() }));
 
   function majAssiette() {
-    if (!choixAssiette.length) return;
     const n = nbPersonnes();
     article.querySelectorAll('[data-personnes]').forEach((e) => (e.textContent = String(n)));
     article.querySelectorAll('[data-personnes-unite]').forEach((e) => (e.textContent = n >= 2 ? 'personnes' : 'personne'));
+    if (!choixAssiette.length) return;
     const actifs = new Set(choisis());
     article.querySelectorAll('[data-menu]').forEach((li) => {
       li.hidden = !actifs.has(li.dataset.menu);
