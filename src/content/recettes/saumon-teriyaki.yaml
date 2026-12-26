@@ -43,7 +43,7 @@ simple:
     - "Parsemer de ciboulette et de sésame, puis servir avec le riz."
 
 chef:
-  temps: { preparation: 20, cuisson: 15, attente: 30 }
+  temps: { preparation: 20, cuisson: 15, attente: 30, fin: 15 }
   etapes:
     - titre: Le saumon
       texte: "Retirer les écailles du pavé sans enlever la peau. Sécher le saumon avec du papier absorbant."

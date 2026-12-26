@@ -1,7 +1,7 @@
 // Page « Recevoir » : une entrée, un plat et ses accompagnements, un dessert, et le déroulé du soir.
 import { lireRecevoir, ecrireRecevoir, ajouterRecette, modePrefere, lireHeure, ecrireHeure } from './stockage.js';
-import { libelleTemps, formaterDuree } from '../lib/quantites.js';
-import { deroule, heure, jour, MARGE } from '../lib/horaire.js';
+import { libelleTemps } from '../lib/quantites.js';
+import { deroule, titreGeste, detail, heure, quand, laVeille } from '../lib/horaire.js';
 
 const { plats, entrees, desserts, noms, temps, horsRecette } = JSON.parse(document.getElementById('donnees-repas').textContent);
 const LISTES = { entree: entrees, plat: plats, dessert: desserts };
@@ -48,18 +48,9 @@ function services() {
   ];
 }
 
-const suite = ({ cuisson = 0, attente = 0 }, compris) =>
-  [!compris && cuisson && `${formaterDuree(cuisson)} de cuisson`, attente >= 5 && `${formaterDuree(attente)} d’attente`].filter(Boolean).join(' et ');
-
 function phrase(g) {
-  const t = g.plat?.titre;
   if (g.geste === 'servir') return [g.a === minutes() ? 'À table' : 'Servir', g.plats.map((p) => p.titre).join(', ')];
-  if (g.geste === 'lancer') return [`Lancer la cuisson : ${t}`, formaterDuree(g.duree)];
-  if (g.geste === 'cuire') return [`Cuire : ${t}`, `${formaterDuree(g.duree)}, sans s’éloigner`];
-  if (g.geste === 'minute') return [`Préparer au dernier moment : ${t}`, formaterDuree(g.duree)];
-  const compris = g.duree > (g.plat.temps.preparation ?? 0);
-  const apres = suite(g.plat.temps, compris);
-  return [t, `${formaterDuree(g.duree)} de préparation${compris ? ' et de cuisson' : ''}${apres ? `, puis ${apres}` : ''}`];
+  return [titreGeste(g), detail(g) + laVeille(g)];
 }
 
 let texte = '';
@@ -83,9 +74,8 @@ function rendre() {
   const fin = minutes();
   const l = deroule(services(), fin);
   const lignes = l.map((g) => {
-    const nuit = g.geste === 'preparer' && ((g.a % 1440) + 1440) % 1440 < 420;
-    const [titre, detail] = phrase(g);
-    return { quand: [jour(g.a), heure(g.a)].filter(Boolean).join(', '), titre, detail: detail + (nuit ? (g.a < 0 ? ' ; ou le soir d’avant' : ' ; ou la veille au soir') : ''), geste: g.geste };
+    const [titre, texteGeste] = phrase(g);
+    return { quand: quand(g.a), titre, detail: texteGeste, geste: g.geste };
   });
   $('deroule').replaceChildren(
     ...lignes.map((x) => {
@@ -107,7 +97,7 @@ function rendre() {
   $('note-deroule').textContent =
     fin > ici && l[0].a < ici
       ? `Trop tard pour ce soir : en commençant maintenant, on passerait à table vers ${heure(Math.ceil((ici + fin - l[0].a) / 5) * 5)}.`
-      : `${MARGE} min de marge avant de passer à table. Les heures se déplacent avec les invités : ce qui compte, c’est l’ordre.`;
+      : 'Les heures se déplacent avec les invités : ce qui compte, c’est l’ordre.';
   texte = `Repas pour ${personnes()}, à table à ${heure(fin)}\n${lignes.map((x) => `${x.quand} : ${x.titre} (${x.detail})`).join('\n')}`;
   $('courses').textContent = 'Tout ajouter à ma liste de courses';
   $('ajoute').hidden = true;

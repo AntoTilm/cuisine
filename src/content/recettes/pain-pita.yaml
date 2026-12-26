@@ -20,7 +20,7 @@ ingredients:
       - { nom: Sel, qte: 8, unite: g }
 
 simple:
-  temps: { preparation: 30, cuisson: 10, attente: 105 }
+  temps: { preparation: 30, cuisson: 10, attente: 105, fin: 10 }
   etapes:
     - texte: "Délayer la levure et le sucre dans {eau} d'eau tiède. Ajouter {farine} de farine, le sel et l'huile, et pétrir 8 min : la pâte devient lisse et souple."
       minuteur: 480
@@ -37,7 +37,7 @@ simple:
     - "Refroidis, ils se congèlent. Une minute au grille-pain ou à la poêle suffit ensuite."
 
 chef:
-  temps: { preparation: 40, cuisson: 15, attente: 1160 }
+  temps: { preparation: 40, cuisson: 15, attente: 1160, fin: 15 }
   etapes:
     - titre: La pâte, la veille
       texte: "Mélanger {farinechef} de farine T55, {complete} de farine complète, la levure, le sucre et {eau} d'eau. Attendre 20 min, ajouter le sel et l'huile, puis pétrir 8 min. Couvrir et mettre au frigo une nuit, 18 h environ : plus de goût et une mie plus tendre."

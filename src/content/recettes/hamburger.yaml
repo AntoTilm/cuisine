@@ -44,7 +44,7 @@ simple:
     - "Monter : pain, sauce, salade, steak au cheddar, lardo, tomate, oignon, cornichons, un peu de sauce, pain."
 
 chef:
-  temps: { preparation: 20, cuisson: 30, attente: 60 }
+  temps: { preparation: 20, cuisson: 30, attente: 60, fin: 30 }
   etapes:
     - titre: La sauce
       texte: "Mélanger les ingrédients de la sauce et la laisser reposer 1 h au frais : les poudres d'ail et d'oignon ont besoin de temps pour se réhydrater."

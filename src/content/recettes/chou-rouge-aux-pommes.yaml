@@ -37,7 +37,7 @@ simple:
     - "Le vinaigre dès le début fixe la couleur : sans acide, le chou vire au bleu."
 
 chef:
-  temps: { preparation: 30, cuisson: 105, attente: 720 }
+  temps: { preparation: 30, cuisson: 105, attente: 720, fin: 105 }
   etapes:
     - titre: Mariner
       texte: "La veille, émincer le chou très fin et le mélanger avec le vinaigre, la cassonade et {1 cc} de sel. Au frigo une nuit."

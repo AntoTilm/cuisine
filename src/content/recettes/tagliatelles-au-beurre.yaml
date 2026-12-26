@@ -27,7 +27,7 @@ simple:
     - "Un peu de muscade, du poivre, du persil, et servir."
 
 chef:
-  temps: { preparation: 40, cuisson: 5, attente: 45 }
+  temps: { preparation: 40, cuisson: 5, attente: 45, fin: 5 }
   etapes:
     - titre: La pâte
       texte: "Creuser {farine} de farine en puits, y casser les œufs, mélanger à la fourchette puis pétrir 10 min jusqu'à une boule lisse. Filmer et laisser reposer 45 min."

@@ -25,7 +25,7 @@ ingredients:
       - { nom: Gros sel }
 
 simple:
-  temps: { preparation: 25, cuisson: 20, attente: 150 }
+  temps: { preparation: 25, cuisson: 20, attente: 150, fin: 20 }
   etapes:
     - texte: "Délayer la levure et le miel dans {eau} d'eau tiède. Ajouter {farine} de farine, puis le sel et {huile} d'huile, et pétrir 8 min : la pâte reste souple et un peu collante."
       minuteur: 480
@@ -42,7 +42,7 @@ simple:
     - "Ces quantités remplissent une plaque de 30 × 40 cm. Pour 4, prendre un plat de 20 × 30 cm."
 
 chef:
-  temps: { preparation: 40, cuisson: 17, attente: 1500 }
+  temps: { preparation: 40, cuisson: 17, attente: 1500, fin: 17 }
   etapes:
     - titre: La pâte, la veille
       texte: "Dissoudre la levure et le miel dans {eau} d'eau à température ambiante. Mélanger avec {farine} de farine, attendre 30 min, puis ajouter le sel et {huile} d'huile."

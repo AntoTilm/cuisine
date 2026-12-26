@@ -30,7 +30,7 @@ simple:
       minuteur: 1380
 
 chef:
-  temps: { preparation: 20, cuisson: 85, attente: 30 }
+  temps: { preparation: 20, cuisson: 85, attente: 30, fin: 70 }
   etapes:
     - titre: Blanchir
       texte: "Départ eau froide salée avec le bicarbonate, qui attaque la surface. 10 à 12 min après l'ébullition, presque au point de rupture."

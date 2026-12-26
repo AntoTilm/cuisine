@@ -32,11 +32,17 @@ const etape = z.union([
   }),
 ]);
 
-const temps = z.object({
-  preparation: z.number().int().nonnegative().default(0),
-  cuisson: z.number().int().nonnegative().default(0),
-  attente: z.number().int().nonnegative().default(0),
-});
+const temps = z
+  .object({
+    preparation: z.number().int().nonnegative().default(0),
+    cuisson: z.number().int().nonnegative().default(0),
+    attente: z.number().int().nonnegative().default(0),
+    // Ce qui reste à faire après l'attente, juste avant de servir (compris dans la préparation et la cuisson).
+    fin: z.number().int().positive().optional(),
+  })
+  .refine((t) => !t.fin || (t.attente > 0 && t.fin <= t.preparation + t.cuisson), {
+    message: '« fin » se compte après une attente, et fait partie de la préparation et de la cuisson',
+  });
 
 const version = z.object({
   temps,

@@ -26,7 +26,7 @@ ingredients:
       - { nom: Poivre moulu }
 
 simple:
-  temps: { preparation: 20, cuisson: 15, attente: 180 }
+  temps: { preparation: 20, cuisson: 15, attente: 180, fin: 15 }
   etapes:
     - "Cuire le riz la veille, ou au moins 3 h avant, et le laisser refroidir au frigo : un riz froid ne colle pas au wok."
     - texte: "Faire tremper les champignons 20 min dans l'eau chaude, puis les émincer. Couper la saucisse, la poitrine et la carotte en petits dés et émincer l'oignon."
@@ -36,7 +36,7 @@ simple:
     - "Ajouter le riz et le faire sauter 3 à 4 min à feu vif en l'égrainant. Ajouter la sauce soja, les œufs, la ciboulette et la coriandre ciselées. Saler et poivrer."
 
 chef:
-  temps: { preparation: 30, cuisson: 20, attente: 720 }
+  temps: { preparation: 30, cuisson: 20, attente: 720, fin: 20 }
   etapes:
     - titre: Le riz, la veille
       texte: "Rincer le riz jusqu'à ce que l'eau soit claire, le cuire, puis l'étaler sur une plaque et le laisser sécher une nuit au frigo, sans couvrir."

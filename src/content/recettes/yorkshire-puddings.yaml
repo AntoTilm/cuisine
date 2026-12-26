@@ -16,7 +16,7 @@ ingredients:
       - { nom: Graisse de bœuf, qte: 60, unite: g, mode: chef, note: "celle du rôti, sinon de l'huile" }
 
 simple:
-  temps: { preparation: 10, cuisson: 35, attente: 30 }
+  temps: { preparation: 10, cuisson: 35, attente: 30, fin: 35 }
   etapes:
     - texte: "Fouetter {farine} de farine, le sel et les œufs, puis {lait} de lait petit à petit, jusqu'à une pâte lisse. Laisser reposer 30 min."
       minuteur: 1800
@@ -26,7 +26,7 @@ simple:
     - "Servir tout de suite, avec beaucoup de jus."
 
 chef:
-  temps: { preparation: 15, cuisson: 35, attente: 720 }
+  temps: { preparation: 15, cuisson: 35, attente: 720, fin: 35 }
   etapes:
     - titre: La veille
       texte: "Préparer la pâte avec {farine} de farine, les œufs, {lait} de lait et le sel. La passer au tamis et la garder une nuit au frigo : elle lève mieux et a plus de goût."

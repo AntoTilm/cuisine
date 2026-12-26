@@ -52,7 +52,7 @@ simple:
     - "Pour emporter : sauce dans un pot à part, on roule au dernier moment."
 
 chef:
-  temps: { preparation: 30, cuisson: 15, attente: 240 }
+  temps: { preparation: 30, cuisson: 15, attente: 240, fin: 15 }
   etapes:
     - titre: La marinade
       texte: "Ouvrir les blancs en portefeuille pour obtenir une épaisseur régulière, puis les masser avec la marinade (yaourt, zeste et jus de citron, ail râpé, huile, paprika fumé, cumin, origan, sel). 4 h au frais : l'acide du yaourt attendrit sans rendre la viande farineuse."

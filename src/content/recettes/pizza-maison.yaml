@@ -29,7 +29,7 @@ ingredients:
       - { nom: Jambon cuit ou salami, qte: 4, unite: tranche, optionnel: true }
 
 simple:
-  temps: { preparation: 20, cuisson: 12, attente: 90 }
+  temps: { preparation: 20, cuisson: 12, attente: 90, fin: 12 }
   etapes:
     - texte: "Délayer la levure dans l'eau tiède. Mélanger avec la farine, puis le sel et l'huile, et pétrir 8 à 10 min jusqu'à ce que la pâte soit lisse. La couvrir et la laisser doubler de volume 1 h 30 dans un endroit tiède."
       minuteur: 5400
@@ -39,7 +39,7 @@ simple:
       minuteur: 540
 
 chef:
-  temps: { preparation: 30, cuisson: 10, attente: 1440 }
+  temps: { preparation: 30, cuisson: 10, attente: 1440, fin: 10 }
   etapes:
     - titre: La pâte, la veille
       texte: "Dissoudre la levure dans {eau} d'eau à température ambiante. Ajouter {farine} de farine, mélanger, laisser reposer 20 min (autolyse), puis ajouter le sel et l'huile et pétrir 10 min. Couvrir et mettre 24 h au réfrigérateur : la fermentation lente donne une pâte légère, alvéolée et digeste."

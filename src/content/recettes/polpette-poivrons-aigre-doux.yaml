@@ -38,7 +38,7 @@ ingredients:
       - { nom: Pain de campagne, optionnel: true, note: "pour la scarpetta" }
 
 simple:
-  temps: { preparation: 25, cuisson: 60, attente: 20 }
+  temps: { preparation: 25, cuisson: 60, attente: 20, fin: 60 }
   etapes:
     - texte: "Passer la mie de pain grossièrement au mixeur, la mettre dans un saladier, l'arroser de {lait} de lait et malaxer pour bien l'imbiber. Laisser 10 min."
       minuteur: 600
@@ -66,7 +66,7 @@ simple:
     - "Aussi bon tiède ou à température ambiante, et encore meilleur réchauffé le lendemain."
 
 chef:
-  temps: { preparation: 35, cuisson: 50, attente: 30 }
+  temps: { preparation: 35, cuisson: 50, attente: 30, fin: 50 }
   etapes:
     - titre: La panade
       texte: "Retirer la croûte du pain, passer la mie grossièrement au mixeur, l'arroser de {lait} de lait et malaxer. Laisser 10 min, puis presser pour qu'elle soit humide sans goutter."

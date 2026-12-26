@@ -24,7 +24,7 @@ ingredients:
       - { nom: Pain libanais, qte: 4 }
 
 simple:
-  temps: { preparation: 15, cuisson: 45, attente: 60 }
+  temps: { preparation: 15, cuisson: 45, attente: 60, fin: 45 }
   etapes:
     - "Piler l'ail avec le sel. Mélanger avec le jus de citron, l'huile d'olive, le paprika, le sumac et le poivre."
     - texte: "Enrober les ailes de cette marinade et les laisser au frais au moins 1 h (jusqu'à une nuit)."
@@ -34,7 +34,7 @@ simple:
     - "Arroser d'un filet de citron frais, parsemer de coriandre et servir avec le pain et le toum."
 
 chef:
-  temps: { preparation: 25, cuisson: 50, attente: 480 }
+  temps: { preparation: 25, cuisson: 50, attente: 480, fin: 50 }
   etapes:
     - titre: Sécher la peau
       texte: "Couper les ailes aux articulations (garder les pointes pour un bouillon). Les sécher au papier absorbant, les saler et les enrober de levure chimique, puis les laisser une nuit au frigo sur une grille, sans couvrir : la peau sèche et deviendra très croustillante."

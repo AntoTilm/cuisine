@@ -50,7 +50,7 @@ simple:
     - "Cuire les nouilles, les répartir dans les bols avec le paleron émincé et le bœuf cru. Verser le bouillon bouillant dessus et servir avec les herbes, le soja, le citron vert et le piment."
 
 chef:
-  temps: { preparation: 45, cuisson: 390, attente: 720 }
+  temps: { preparation: 45, cuisson: 390, attente: 720, fin: 20 }
   etapes:
     - titre: Blanchir les os
       texte: "Couvrir les os d'eau froide, porter à gros bouillon 10 min. Égoutter, rincer chaque os à l'eau froide et laver la marmite."

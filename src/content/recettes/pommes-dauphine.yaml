@@ -41,7 +41,7 @@ simple:
     - "Une fois frites et refroidies, elles se congèlent. 15 min au four à 190 °C, sans décongeler, les remettent en forme."
 
 chef:
-  temps: { preparation: 45, cuisson: 65, attente: 20 }
+  temps: { preparation: 45, cuisson: 65, attente: 20, fin: 10 }
   etapes:
     - titre: Une purée très sèche
       texte: "Cuire {pdt} de pommes de terre entières, en robe, 30 min à l'eau salée. Les peler chaudes, les passer au moulin, grille fine, et les dessécher 3 min sur feu doux."

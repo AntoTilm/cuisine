@@ -55,7 +55,7 @@ simple:
     - "Pour un chili plus doux, diviser le piment par deux et servir le Tabasco à table."
 
 chef:
-  temps: { preparation: 40, cuisson: 150, attente: 720 }
+  temps: { preparation: 40, cuisson: 150, attente: 720, fin: 150 }
   etapes:
     - titre: La veille
       texte: "Faire tremper les haricots rouges 12 heures dans un grand volume d'eau froide."

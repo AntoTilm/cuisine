@@ -60,7 +60,7 @@ simple:
     - "Mélanger les ingrédients de la sauce et servir à côté."
 
 chef:
-  temps: { preparation: 90, cuisson: 20, attente: 60 }
+  temps: { preparation: 90, cuisson: 20, attente: 60, fin: 20 }
   etapes:
     - titre: La pâte
       texte: "Tamiser {farine} de farine. Dissoudre le sel dans {eaupate} d'eau, verser sur la farine, mélanger à la spatule puis pétrir 10 min : la pâte devient lisse et élastique. La couper en deux boudins, les filmer et laisser reposer 1 h à température ambiante."

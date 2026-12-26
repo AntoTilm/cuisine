@@ -46,7 +46,7 @@ ingredients:
       - { nom: Vinaigrette, maison: true, note: environ 15 g par personne }
 
 simple:
-  temps: { preparation: 15, cuisson: 25, attente: 60 }
+  temps: { preparation: 15, cuisson: 25, attente: 60, fin: 25 }
   etapes:
     - "Saler l'entrecôte au gros sel sur toutes les faces 1 h avant la cuisson et la laisser à température ambiante, sur une grille. Préchauffer le four à 180 °C."
     - texte: "L'éponger soigneusement. Chauffer la poêle à fond avec l'huile et saisir la viande 2 min par face, puis 1 min sur le gras, tenue debout à la pince."
@@ -59,7 +59,7 @@ simple:
     - "Assaisonner la salade au dernier moment : feuilles, poire en lamelles citronnées, noix grillées, persil. Trancher la viande à contresens des fibres, puis fleur de sel et poivre."
 
 chef:
-  temps: { preparation: 30, cuisson: 90, attente: 60 }
+  temps: { preparation: 30, cuisson: 90, attente: 60, fin: 90 }
   etapes:
     - titre: Saler
       texte: "Saler l'entrecôte avec {sel} de gros sel sur toutes les faces, gras compris. La poser sur une grille, à température ambiante, jusqu'à l'enfournement. Pas de poivre."

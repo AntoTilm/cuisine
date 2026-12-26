@@ -1,7 +1,7 @@
 // Page « Menu de la semaine » : tirage de repas complets, gardé dans le navigateur.
 import { lireFavoris, lireMenu, ecrireMenu, ajouterRecette, modePrefere, lireHeure } from './stockage.js';
 import { libelleTemps } from '../lib/quantites.js';
-import { horaire, heure, jour } from '../lib/horaire.js';
+import { deroule, heure, quand } from '../lib/horaire.js';
 
 const { plats, noms, temps, horsRecette } = JSON.parse(document.getElementById('donnees-menu').textContent);
 const parSlug = new Map(plats.map((p) => [p.slug, p]));
@@ -76,8 +76,8 @@ function carte(r, i) {
   // L'heure du repas se règle sur la page d'une recette, sous « Composer l'assiette ».
   const [hh, mm] = lireHeure().split(':').map(Number);
   const table = hh * 60 + mm;
-  const debut = horaire([r.slug, ...r.avec].filter((s) => temps[s]).map((s) => ({ temps: temps[s][modePrefere()] })), table)[0].debut;
-  li.append(el('p', 'menu-infos', `Pour ${heure(table)} : commencer ${jour(debut) ? `${jour(debut)}, ` : ''}à ${heure(debut)}`));
+  const debut = deroule([r.slug, ...r.avec].filter((s) => temps[s]).map((s) => ({ temps: temps[s][modePrefere()] })), table)[0].a;
+  li.append(el('p', 'menu-infos', `Pour ${heure(table)} : commencer ${debut < 0 ? quand(debut) : `à ${heure(debut)}`}`));
 
   const actions = el('div', 'menu-boutons');
   const garder = el('button', 'puce', r.garde ? 'Gardé' : 'Garder');

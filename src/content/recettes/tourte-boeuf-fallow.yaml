@@ -32,7 +32,7 @@ ingredients:
       - { nom: Lait, qte: 1, unite: cs }
 
 simple:
-  temps: { preparation: 30, cuisson: 200, attente: 30 }
+  temps: { preparation: 30, cuisson: 200, attente: 30, fin: 30 }
   etapes:
     - "Couper le bœuf en gros cubes, le saler, le fariner et le dorer en plusieurs fois dans l'huile. Réserver."
     - "Faire revenir les oignons, les carottes et les champignons 10 min, ajouter l'ail et le concentré de tomate."
@@ -43,7 +43,7 @@ simple:
       minuteur: 1800
 
 chef:
-  temps: { preparation: 60, cuisson: 220, attente: 720 }
+  temps: { preparation: 60, cuisson: 220, attente: 720, fin: 65 }
   etapes:
     - titre: Le ragoût
       texte: "Saisir {boeuf} de bœuf fariné en petites quantités jusqu'à une croûte bien brune. Dans la même cocotte, colorer oignons, carottes et champignons, puis l'ail et le concentré."

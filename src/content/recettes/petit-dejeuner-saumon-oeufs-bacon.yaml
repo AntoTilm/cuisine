@@ -60,7 +60,7 @@ simple:
     - "L'avocat noircit vite : l'écraser au dernier moment, le citron le protège quelques minutes."
 
 chef:
-  temps: { preparation: 30, cuisson: 20, attente: 1440 }
+  temps: { preparation: 30, cuisson: 20, attente: 1440, fin: 20 }
   etapes:
     - titre: La veille, le gravlax
       texte: "Mélanger {sel} de gros sel, {sucre} de sucre, le zeste du citron, un tour de poivre concassé et la moitié de l'aneth haché. Poser le saumon côté peau sur un grand film alimentaire, le couvrir entièrement du mélange et l'emballer serré."

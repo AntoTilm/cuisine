@@ -40,7 +40,7 @@ ingredients:
       - { nom: Pousses de soja, qte: 150, unite: g }
 
 simple:
-  temps: { preparation: 40, cuisson: 20, attente: 60 }
+  temps: { preparation: 40, cuisson: 20, attente: 60, fin: 20 }
   etapes:
     - "Hacher finement l'échalote et l'ail. Les mélanger avec le nuoc-mâm, le sucre, le poivre et l'huile de la marinade."
     - texte: "Répartir la marinade entre le haché et les tranches de poitrine. Laisser 1 h au frais."
@@ -52,7 +52,7 @@ simple:
     - "Cuire les vermicelles, les rincer à l'eau froide. Mettre les viandes grillées dans des bols de bouillon. Servir avec vermicelles, salade et herbes à part : on trempe et on se sert."
 
 chef:
-  temps: { preparation: 60, cuisson: 25, attente: 240 }
+  temps: { preparation: 60, cuisson: 25, attente: 240, fin: 25 }
   etapes:
     - titre: La marinade
       texte: "Piler l'échalote et l'ail avec le sucre. Ajouter le nuoc-mâm, le poivre, l'huile et la sauce caramel (pour la couleur). Diviser en deux."

@@ -53,7 +53,7 @@ simple:
     - "Encore meilleur réchauffé le lendemain."
 
 chef:
-  temps: { preparation: 60, cuisson: 330, attente: 60 }
+  temps: { preparation: 60, cuisson: 330, attente: 60, fin: 30 }
   etapes:
     - titre: Fariner et saisir
       texte: "Mettre la farine salée sur un plateau, y passer toute la viande et tapoter pour retirer l'excédent. Dans une cocotte en fonte, à feu moyen, dorer la viande sur toutes les faces en plusieurs fournées. Réserver."

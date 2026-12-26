@@ -50,7 +50,7 @@ ingredients:
       - { nom: Feuille de nori, qte: 2, mode: chef, optionnel: true }
 
 simple:
-  temps: { preparation: 30, cuisson: 20, attente: 240 }
+  temps: { preparation: 30, cuisson: 20, attente: 240, fin: 20 }
   etapes:
     - titre: Les œufs, le matin
       texte: "Porter à ébullition la sauce soja, le mirin, le dashi et l'eau, puis laisser refroidir. Cuire les œufs 6 min 30 dans l'eau bouillante, les plonger dans l'eau glacée, les écaler et les laisser mariner au moins 4 h au frigo dans un sac avec la sauce."
@@ -66,7 +66,7 @@ simple:
       texte: "Répartir les nouilles dans des bols chauds, verser le bouillon, ajouter le porc, les pousses, l'œuf coupé en deux et le vert de cébette ciselé."
 
 chef:
-  temps: { preparation: 60, cuisson: 180, attente: 2880 }
+  temps: { preparation: 60, cuisson: 180, attente: 2880, fin: 20 }
   etapes:
     - titre: Les œufs, deux jours avant
       texte: "Faire cuire tous les ingrédients de la sauce dans une casserole et laisser refroidir. Cuire les œufs 6 min et les plonger aussitôt dans un grand volume d'eau fraîche. Les écaler et les mettre au frigo 2 jours dans un sac de congélation avec la sauce."

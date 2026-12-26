@@ -14,7 +14,7 @@ ingredients:
       - { nom: Sel fin }
 
 simple:
-  temps: { preparation: 20, cuisson: 15, attente: 20 }
+  temps: { preparation: 20, cuisson: 15, attente: 20, fin: 10 }
   etapes:
     - "Éplucher les pommes de terre et les tailler en bâtonnets de 1 cm."
     - "Les rincer à l'eau froide puis les sécher soigneusement dans un essuie : l'eau fait mousser l'huile et ramollit les frites."
@@ -26,7 +26,7 @@ simple:
       minuteur: 150
 
 chef:
-  temps: { preparation: 30, cuisson: 20, attente: 60 }
+  temps: { preparation: 30, cuisson: 20, attente: 60, fin: 10 }
   etapes:
     - titre: La taille
       texte: "Éplucher {pdt} de Bintje et les tailler en bâtonnets réguliers de 12 mm. Écarter les petits bouts, qui brûleraient avant les autres."

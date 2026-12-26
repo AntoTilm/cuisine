@@ -19,7 +19,7 @@ ingredients:
       - { nom: Cassonade, qte: 50, unite: g }
 
 simple:
-  temps: { preparation: 15, cuisson: 70, attente: 480 }
+  temps: { preparation: 15, cuisson: 70, attente: 480, fin: 5 }
   etapes:
     - "Préchauffer le four à 110 °C. Séparer les jaunes des blancs."
     - "Mélanger immédiatement les jaunes avec le sucre et fouetter jusqu'à ce que le mélange blanchisse. Ne jamais laisser le sucre au contact des jaunes sans mélanger : il les « cuit »."
@@ -31,7 +31,7 @@ simple:
     - "Saupoudrer uniformément de cassonade et caraméliser au chalumeau, en surveillant : ça va très vite."
 
 chef:
-  temps: { preparation: 20, cuisson: 60, attente: 420 }
+  temps: { preparation: 20, cuisson: 60, attente: 420, fin: 5 }
   etapes:
     - titre: L'infusion
       texte: "Fendre la gousse de vanille, gratter les graines et les mettre avec la gousse dans la crème et le lait. Porter à frémissement, couvrir hors du feu et laisser infuser 30 min."

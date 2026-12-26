@@ -33,7 +33,7 @@ simple:
       minuteur: [1800, 1800]
 
 chef:
-  temps: { preparation: 40, cuisson: 125, attente: 30 }
+  temps: { preparation: 40, cuisson: 125, attente: 30, fin: 125 }
   etapes:
     - titre: Dégorger
       texte: "Trancher tous les légumes à 4 mm. Saler l'aubergine et la courgette, 30 min dans une passoire, puis les sécher."

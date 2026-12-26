@@ -49,7 +49,7 @@ simple:
     - "Ajouter {sojacuisson} de sauce soja foncée, la sauce d'huître et l'alcool de riz, puis tous les légumes. Remuer 20 s, ajouter le vert de l'oignon nouveau et couper le feu."
 
 chef:
-  temps: { preparation: 35, cuisson: 15, attente: 20 }
+  temps: { preparation: 35, cuisson: 15, attente: 20, fin: 15 }
   etapes:
     - titre: Les champignons noirs
       texte: "Faire tremper les champignons noirs dans l'eau tiède pendant toute la préparation."

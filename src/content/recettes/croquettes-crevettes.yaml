@@ -57,7 +57,7 @@ ingredients:
       - { nom: Persil frisé, qte: 1, unite: bouquet, mode: chef, note: à frire }
 
 simple:
-  temps: { preparation: 45, cuisson: 20, attente: 270 }
+  temps: { preparation: 45, cuisson: 20, attente: 270, fin: 15 }
   etapes:
     - "Faire tremper {gelatine} de gélatine dans un bol d'eau froide."
     - texte: "Faire fondre {beurre} de beurre à feu moyen dans une casserole à fond épais. Ajouter {farine} de farine d'un coup et cuire 2 min en remuant, sans coloration : c'est le roux."
@@ -79,7 +79,7 @@ simple:
     - "Les croquettes panées se congèlent crues. Les frire encore surgelées, 4 à 5 min à 180 °C."
 
 chef:
-  temps: { preparation: 120, cuisson: 50, attente: 750 }
+  temps: { preparation: 120, cuisson: 50, attente: 750, fin: 15 }
   etapes:
     - titre: Décortiquer
       texte: "Décortiquer {entieres} de crevettes en gardant les têtes et les carapaces, et mettre de côté quelques crevettes entières pour le dressage. Compter une bonne heure : c'est le moment de trouver de l'aide."

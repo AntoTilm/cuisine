@@ -5,7 +5,7 @@ import { textesCalcul } from '../lib/entrecote.js';
 import { modePrefere, memoriserMode, ajouterRecette, dansLaListe, lireFavoris, basculerFavori, lireEtapes, ecrireEtapes, lireHeure, ecrireHeure } from './stockage.js';
 import { brancherMinuteurs } from './minuteur.js';
 import { personnes } from '../lib/assiette.js';
-import { horaire, detail, heure, jour, MARGE } from '../lib/horaire.js';
+import { deroule, titreGeste, detail, heure, quand, laVeille, MARGE } from '../lib/horaire.js';
 
 const article = document.querySelector('article.recette');
 if (article) {
@@ -76,48 +76,40 @@ if (article) {
   const champHeure = article.querySelector('[data-heure]');
   function majHoraire() {
     if (!blocHeure) return;
-    const plats = [recette, ...accompagnementsAAcheter().map((a) => a.recette)].map((r) => ({ slug: r.slug, titre: r.titre, temps: r.temps[mode] }));
+    const plats = [...accompagnementsAAcheter().map((a) => a.recette), recette].reverse().map((r) => ({ slug: r.slug, titre: r.titre, temps: r.temps[mode] }));
     const [h, m] = (champHeure.value || '19:30').split(':').map(Number);
     const fin = h * 60 + m;
-    const l = horaire(plats, fin);
-    const creer = (quand, titre, texte, lien) => {
-      const li = document.createElement('li');
-      const b = document.createElement('b');
-      b.textContent = quand;
-      const t = document.createElement(lien ? 'a' : 'span');
-      t.className = 'horaire-titre';
-      t.textContent = titre;
-      if (lien) t.href = lien;
-      li.append(b, t);
-      if (texte) {
-        const d = document.createElement('span');
-        d.className = 'horaire-detail';
-        d.textContent = texte;
-        li.append(d);
-      }
-      return li;
-    };
+    const l = deroule(plats, fin);
     article.querySelector('[data-depart]').replaceChildren(
-      ...l.map((p) => {
-        // Personne ne se lève à 4 h pour un bourguignon : il se fait aussi bien la veille.
-        const nuit = ((p.debut % 1440) + 1440) % 1440 < 420 && (p.temps.attente >= 240 || p.temps.cuisson >= 120);
-        const avance = fin - MARGE - p.pret >= 15 ? ` ; prêt vers ${heure(p.pret)}` : '';
-        const a = p.slug !== recette.slug && article.querySelector(`[data-menu="${p.slug}"] a`);
-        return creer([jour(p.debut), heure(p.debut)].filter(Boolean).join(', '), p.titre, detail(p) + avance + (nuit ? (p.debut < 0 ? ' ; ou le soir d’avant' : ' ; ou la veille au soir') : ''), a && a.href);
+      ...l.map((g) => {
+        const li = document.createElement('li');
+        const b = document.createElement('b');
+        b.textContent = quand(g.a);
+        const a = g.plat && g.plat.slug !== recette.slug && article.querySelector(`[data-menu="${g.plat.slug}"] a`);
+        const t = document.createElement(a ? 'a' : 'span');
+        t.className = 'horaire-titre';
+        t.textContent = g.geste === 'servir' ? 'À table' : titreGeste(g);
+        if (a) t.href = a.href;
+        li.append(b, t);
+        if (g.geste !== 'servir') {
+          const d = document.createElement('span');
+          d.className = 'horaire-detail';
+          d.textContent = detail(g) + (g.pret && fin - MARGE - g.pret >= 15 ? ` ; prêt vers ${heure(g.pret)}` : '') + laVeille(g);
+          li.append(d);
+        }
+        return li;
       }),
-      creer(heure(fin), 'À table', ''),
     );
     // Trop tard pour ce soir ? On dit quand ce serait prêt en commençant maintenant.
     const d = new Date();
     const ici = d.getHours() * 60 + d.getMinutes();
-    const debut = Math.min(...l.map((p) => p.debut));
-    const note = article.querySelector('[data-horaire-note]');
-    note.textContent =
+    const debut = l[0].a;
+    article.querySelector('[data-horaire-note]').textContent =
       fin > ici && debut < ici
         ? `En commençant maintenant, ce serait prêt vers ${heure(Math.ceil((ici + fin - debut) / 5) * 5)}${ici + fin - debut >= 1440 ? ', demain' : ''}.`
-        : l.length > 1
-          ? `Pour une personne seule en cuisine, avec ${MARGE} min de marge.`
-          : `Avec ${MARGE} min de marge.`;
+        : plats.length > 1
+          ? 'Pour une personne seule en cuisine, avec un peu de marge.'
+          : 'Avec un peu de marge.';
     blocHeure.hidden = false;
   }
   if (champHeure) {

@@ -31,7 +31,7 @@ ingredients:
       - { nom: Frites, optionnel: true, mode: chef }
 
 simple:
-  temps: { preparation: 20, cuisson: 15, attente: 60 }
+  temps: { preparation: 20, cuisson: 15, attente: 60, fin: 15 }
   etapes:
     - texte: "Mélanger tous les ingrédients de la marinade avec l'ail râpé, y enrober le poulet et laisser au frais au moins 1 h."
       minuteur: 3600
@@ -41,7 +41,7 @@ simple:
     - "Tartiner le pain de toum, ajouter le poulet, les pickles, la tomate et le persil, puis rouler serré."
 
 chef:
-  temps: { preparation: 30, cuisson: 30, attente: 720 }
+  temps: { preparation: 30, cuisson: 30, attente: 720, fin: 30 }
   etapes:
     - titre: La veille
       texte: "Mélanger la marinade (yaourt, citron, ail râpé, huile, vinaigre, épices, sel). Y masser {poulet} de hauts de cuisse et laisser mariner une nuit au frais : le vinaigre et le yaourt attendrissent, les épices pénètrent."

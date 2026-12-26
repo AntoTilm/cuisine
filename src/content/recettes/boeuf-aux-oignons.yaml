@@ -40,7 +40,7 @@ ingredients:
       - { nom: Poivre moulu }
 
 simple:
-  temps: { preparation: 15, cuisson: 8, attente: 20 }
+  temps: { preparation: 15, cuisson: 8, attente: 20, fin: 8 }
   etapes:
     - "Trancher finement le bœuf. Le mélanger avec le sel, la sauce soja foncée, la sauce d'huître, {huilemarinade} d'huile et la farine. Laisser mariner 20 min au frais."
     - "Couper les oignons en quartiers, puis séparer les pétales."
@@ -50,7 +50,7 @@ simple:
       minuteur: 150
 
 chef:
-  temps: { preparation: 25, cuisson: 8, attente: 30 }
+  temps: { preparation: 25, cuisson: 8, attente: 30, fin: 8 }
   etapes:
     - titre: Trancher
       texte: "Passer le bœuf 30 min au congélateur : il se tranche plus facilement. Le couper en tranches fines, perpendiculairement aux fibres : les fibres restent courtes et la viande tendre."

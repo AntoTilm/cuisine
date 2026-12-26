@@ -44,7 +44,7 @@ simple:
     - "Remettre le poulet, verser la sauce et remuer 1 min jusqu'à ce qu'elle nappe. Ajouter la cébette et servir."
 
 chef:
-  temps: { preparation: 30, cuisson: 12, attente: 20 }
+  temps: { preparation: 30, cuisson: 12, attente: 20, fin: 12 }
   etapes:
     - titre: Mariner
       texte: "Couper les hauts de cuisse en morceaux réguliers. Les assaisonner de {selmarinade} de sel, de poivre, de l'alcool de riz et de {sojamarinade} de sauce soja claire, et masser. Ajouter {fecmarinade} de fécule, puis {huilemarinade} d'huile pour que les morceaux ne collent pas. Laisser reposer 20 min."

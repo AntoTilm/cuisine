@@ -27,7 +27,7 @@ ingredients:
       - { nom: Huile de friture, qte: 1, unite: l, rayon: placard }
 
 simple:
-  temps: { preparation: 40, cuisson: 35, attente: 120 }
+  temps: { preparation: 40, cuisson: 35, attente: 120, fin: 10 }
   etapes:
     - texte: "Cuire les pommes de terre épluchées à l'eau salée, 20 min. Égoutter, puis les sécher 2 min sur feu doux en remuant."
       minuteur: [1200, 120]
@@ -40,7 +40,7 @@ simple:
     - "Pour les préparer à l'avance : les congeler crues sur un plateau, puis en sachet. Les frire encore congelées, 1 min de plus."
 
 chef:
-  temps: { preparation: 60, cuisson: 55, attente: 480 }
+  temps: { preparation: 60, cuisson: 55, attente: 480, fin: 10 }
   etapes:
     - titre: Une purée sèche
       texte: "Cuire les pommes de terre entières, en robe, départ eau froide, 30 min environ. Les peler chaudes et les passer au moulin, grille fine."

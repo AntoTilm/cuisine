@@ -38,7 +38,7 @@ ingredients:
       - { nom: Citron, qte: 1 }
 
 simple:
-  temps: { preparation: 45, cuisson: 25, attente: 210 }
+  temps: { preparation: 45, cuisson: 25, attente: 210, fin: 15 }
   etapes:
     - "Faire tremper {gelatine} de gélatine dans un bol d'eau froide."
     - "Préparer une sauce blanche avec le beurre, la farine et le lait. La laisser cuire en remuant jusqu'à ce qu'elle soit très épaisse et se décolle de la casserole."
@@ -52,7 +52,7 @@ simple:
       minuteur: 180
 
 chef:
-  temps: { preparation: 60, cuisson: 35, attente: 750 }
+  temps: { preparation: 60, cuisson: 35, attente: 750, fin: 15 }
   etapes:
     - titre: Le roux
       texte: "Faire tremper {gelatine} de gélatine dans un bol d'eau froide. Faire fondre {beurre} de beurre à feu moyen dans une casserole à fond épais, sans coloration. Verser {farine} de farine d'un coup et mélanger énergiquement avec une cuillère en bois ou un fouet : c'est le roux. Le cuire 1 à 2 min pour éliminer le goût de farine crue, sans le laisser brunir."

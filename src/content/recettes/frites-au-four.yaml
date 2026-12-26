@@ -16,7 +16,7 @@ ingredients:
       - { nom: Sel fin }
 
 simple:
-  temps: { preparation: 15, cuisson: 35, attente: 30 }
+  temps: { preparation: 15, cuisson: 35, attente: 30, fin: 35 }
   etapes:
     - "Éplucher les pommes de terre et les tailler en bâtonnets de 1 cm."
     - texte: "Les faire tremper 30 min dans l'eau froide, puis les sécher soigneusement dans un essuie."

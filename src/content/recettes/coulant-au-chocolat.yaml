@@ -41,7 +41,7 @@ simple:
     - "Cuits à l'avance puis réchauffés, ils perdent leur cœur coulant : mieux vaut cuire au dernier moment."
 
 chef:
-  temps: { preparation: 20, cuisson: 11, attente: 60 }
+  temps: { preparation: 20, cuisson: 11, attente: 60, fin: 11 }
   etapes:
     - titre: Les moules
       texte: "Beurrer les ramequins au pinceau, en remontant bien sur les bords, puis les poudrer de farine ou de cacao et tapoter l'excédent. Les garder au frais pendant la préparation de la pâte : le beurre fige et le démoulage est net."

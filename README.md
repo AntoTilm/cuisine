@@ -17,7 +17,8 @@ Mes recettes, tirées de mon fichier Excel (`sources/Recettes EXCEL2.xlsx`) et m
   prépare avant l'arrivée des invités ; pendant le repas, il ne reste qu'à lancer une cuisson ou à cuire à la minute.
 - *À table à 19 h 30* : sous « Composer l'assiette », l'heure où commencer chaque plat pour que tout soit prêt ensemble,
   avec une seule personne en cuisine (`src/lib/horaire.js`). Le calcul vient des `temps` de chaque recette : préparation,
-  cuisson, attente.
+  cuisson, attente, et `fin`, ce qui reste à faire après l'attente juste avant de servir (frire les croquettes, saisir la
+  viande marinée).
 - *Cuisiner pas à pas* sur chaque recette : une étape à la fois, en grand, écran allumé, minuteurs compris.
 - Favoris (le cœur en haut d'une recette). Comme la liste et le menu, ils restent dans le navigateur de l'appareil.
 - Le site s'installe sur le téléphone (menu de Chrome, « Ajouter à l'écran d'accueil »). Les pages principales et les
@@ -72,7 +73,7 @@ ingredients:
       - { nom: Crème aigre, qte: 150, unite: g }
 
 simple:
-  temps: { preparation: 15, cuisson: 30 }   # en minutes ; « attente » aussi possible
+  temps: { preparation: 15, cuisson: 30 }   # en minutes ; « attente » aussi possible, et « fin » (ce qui suit l'attente)
   etapes:
     - "Une étape, en une phrase ou deux."
     - texte: "Verser {vin} de vin et laisser mijoter 20 min."   # {vin} affiche la quantité recalculée

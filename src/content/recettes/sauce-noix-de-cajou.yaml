@@ -30,7 +30,7 @@ simple:
     - "Se garde 4 jours au frigo dans un bocal fermé."
 
 chef:
-  temps: { preparation: 15, cuisson: 15, attente: 480 }
+  temps: { preparation: 15, cuisson: 15, attente: 480, fin: 15 }
   etapes:
     - "Faire tremper les noix de cajou 8 h dans l'eau froide, puis les cuire 10 min à l'eau frémissante. Garder l'eau de cuisson."
     - texte: "Blanchir l'ail 2 min dans l'eau bouillante pour adoucir son piquant."

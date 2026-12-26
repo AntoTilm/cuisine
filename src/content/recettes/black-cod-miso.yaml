@@ -24,7 +24,7 @@ ingredients:
       - { nom: Graines de sésame, qte: 1, unite: cs, mode: chef }
 
 simple:
-  temps: { preparation: 15, cuisson: 15, attente: 1440 }
+  temps: { preparation: 15, cuisson: 15, attente: 1440, fin: 15 }
   etapes:
     - "Porter le saké et le mirin à ébullition 20 secondes, baisser le feu, ajouter le miso et le sucre et fouetter jusqu'à dissolution. Laisser refroidir."
     - texte: "Sécher les pavés, les enrober de marinade dans une boîte, couvrir et laisser au frigo au moins 24 h."
@@ -35,7 +35,7 @@ simple:
     - "Servir avec le riz, la cébette ciselée et le gingembre mariné."
 
 chef:
-  temps: { preparation: 20, cuisson: 15, attente: 4320 }
+  temps: { preparation: 20, cuisson: 15, attente: 4320, fin: 15 }
   etapes:
     - titre: La marinade saikyo
       texte: "Porter le saké et le mirin à ébullition 20 secondes pour évaporer l'alcool. Baisser à feu doux, ajouter {miso} de miso en fouettant, puis le sucre petit à petit. Cuire 3 à 4 min sans laisser attacher. Refroidir complètement."

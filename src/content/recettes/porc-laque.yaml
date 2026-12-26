@@ -28,7 +28,7 @@ ingredients:
       - { nom: Colorant alimentaire rouge, optionnel: true }
 
 simple:
-  temps: { preparation: 10, cuisson: 20, attente: 180 }
+  temps: { preparation: 10, cuisson: 20, attente: 180, fin: 20 }
   etapes:
     - "Couper le porc en lanières de 1,5 cm d'épaisseur, plus fines que pour le four, pour une cuisson à la poêle."
     - "Mélanger tous les ingrédients de la marinade et y faire mariner la viande au moins 3 h, idéalement une nuit, dans un sac de congélation."
@@ -42,7 +42,7 @@ simple:
     - "Version express : remplacer la marinade par un mélange de sauce hoisin, de miel et de sauce soja."
 
 chef:
-  temps: { preparation: 15, cuisson: 55, attente: 720 }
+  temps: { preparation: 15, cuisson: 55, attente: 720, fin: 55 }
   etapes:
     - "Découper le porc en longues lanières épaisses de 2 à 3 cm."
     - "Mélanger tous les ingrédients de la marinade et y faire mariner la viande toute une nuit."

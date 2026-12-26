@@ -48,7 +48,7 @@ simple:
     - "Servir avec le riz blanc et des légumes sautés."
 
 chef:
-  temps: { preparation: 30, cuisson: 10, attente: 35 }
+  temps: { preparation: 30, cuisson: 10, attente: 35, fin: 10 }
   etapes:
     - titre: Trancher
       texte: "Placer le bœuf 20 min au congélateur pour le raffermir, puis le trancher en lamelles de 3 mm, perpendiculairement aux fibres."

@@ -32,7 +32,7 @@ simple:
     - "Des anneaux gras viennent d'une huile trop froide : attendre qu'elle remonte à 180 °C entre deux fournées."
 
 chef:
-  temps: { preparation: 40, cuisson: 25, attente: 80 }
+  temps: { preparation: 40, cuisson: 25, attente: 80, fin: 25 }
   etapes:
     - titre: Les anneaux
       texte: "Trancher à 12 mm, garder les grands anneaux et retirer leur membrane. Les laisser 1 h au frais dans {babeurre} de babeurre salé : il adoucit l'oignon et retient la farine."

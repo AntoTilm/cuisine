@@ -45,7 +45,7 @@ simple:
     - "Réchauffer les pains 1 min à la poêle, les ouvrir et les garnir de poulet, de légumes et de sauce."
 
 chef:
-  temps: { preparation: 40, cuisson: 20, attente: 120 }
+  temps: { preparation: 40, cuisson: 20, attente: 120, fin: 20 }
   etapes:
     - titre: La marinade
       texte: "Couper le poulet en lanières. Le mélanger avec le yaourt de la marinade, le paprika fumé, la moitié du cumin, l'ail râpé, l'huile d'olive, du sel et du poivre. Laisser mariner au moins 2 h au frais."

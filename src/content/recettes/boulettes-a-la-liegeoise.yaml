@@ -62,7 +62,7 @@ simple:
     - "Encore meilleur réchauffé le lendemain : la sauce a eu le temps de prendre le goût des boulets."
 
 chef:
-  temps: { preparation: 40, cuisson: 70, attente: 30 }
+  temps: { preparation: 40, cuisson: 70, attente: 30, fin: 70 }
   etapes:
     - titre: La panade
       texte: "Retirer la croûte du pain de mie, le déchirer, l'arroser de {lait} de lait et laisser gonfler 10 min. Presser : la mie doit être humide sans goutter."
