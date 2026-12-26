@@ -36,7 +36,7 @@ simple:
     - texte: "Mélanger tous les ingrédients de la marinade avec l'ail râpé, y enrober le poulet et laisser au frais au moins 1 h."
       minuteur: 3600
     - texte: "Cuire le poulet dans une grande poêle bien chaude huilée, 5 à 6 min par face, jusqu'à ce qu'il soit doré et un peu noirci par endroits."
-      minuteur: 660
+      minuteur: [330, 330]
     - "Laisser reposer 5 min puis émincer finement."
     - "Tartiner le pain de toum, ajouter le poulet, les pickles, la tomate et le persil, puis rouler serré."
 
@@ -61,7 +61,7 @@ sources:
     url: https://www.youtube.com/results?search_query=chicken+shawarma+at+home
 
 comprend:
-  - { nom: "Pain libanais" }
+  - { nom: "Pain libanais", recette: pain-pita }
   - { nom: "Toum", recette: toum }
 
 assiette:

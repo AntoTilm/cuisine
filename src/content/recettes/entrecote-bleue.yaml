@@ -50,9 +50,9 @@ simple:
   etapes:
     - "Saler l'entrecôte au gros sel sur toutes les faces 1 h avant la cuisson et la laisser à température ambiante, sur une grille. Préchauffer le four à 180 °C."
     - texte: "L'éponger soigneusement. Chauffer la poêle à fond avec l'huile et saisir la viande 2 min par face, puis 1 min sur le gras, tenue debout à la pince."
-      minuteur: 120
+      minuteur: [120, 120, 60]
     - texte: "Ajouter le beurre, l'ail et le thym et arroser 1 min. Enfourner ensuite 6 à 10 min, jusqu'à 40 °C à cœur au thermomètre."
-      minuteur: 480
+      minuteur: [60, 480]
     - texte: "Laisser reposer 7 min sous une feuille d'alu posée sans serrer."
       minuteur: 420
     - "Pendant le repos, faire la sauce dans la même poêle : l'échalote 1 min dans un peu de beurre aromatique, puis hors du feu le cognac, en grattant les sucs. Ajouter le vin et réduire de moitié. Hors du feu, ajouter le jus de la viande et le beurre froid en fouettant."
@@ -120,7 +120,7 @@ comprend:
 
 assiette:
   - role: feculent
-    choix: [gratin-dauphinois, pommes-sarladaises, pommes-de-terre-roties-graisse-canard, pommes-grenaille, pommes-de-terre-hasselback, croquettes-pommes-de-terre, frites-maison, puree-maison]
+    choix: [gratin-dauphinois, pommes-sarladaises, pommes-de-terre-roties-graisse-canard, pommes-grenaille, pommes-de-terre-hasselback, croquettes-pommes-de-terre, pommes-anna, pommes-dauphine, frites-maison, puree-maison]
     defaut: [gratin-dauphinois]
   - role: legume
     choix: [haricots-verts-persillade, champignons-persillade, epinards-a-la-creme]

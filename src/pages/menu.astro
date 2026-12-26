@@ -33,6 +33,7 @@ const plats = (await recettesListees())
       nomCuisine: cuisine(r.data.cuisine)?.nom,
       saison: r.data.saison ?? '',
       duree: dureeSimple(r),
+      attente: r.data.simple.temps.attente,
       comprend: comprend.map((c) => c.nom),
       groupes,
       portions: { parPersonne: p.parPersonne, pas: p.pas, min: p.min ?? p.pas },
@@ -63,7 +64,7 @@ const donnees = { plats, noms, horsRecette: Object.keys(HORS_RECETTE) };
       <label class="filtre-liste">Personnes
         <select name="personnes">{[1, 2, 3, 4, 5, 6, 8, 10].map((n) => <option value={n} selected={n === 2}>{n}</option>)}</select>
       </label>
-      <label class="filtre-liste">Temps du plat
+      <label class="filtre-liste">Temps en cuisine
         <select name="temps">
           <option value="">Peu importe</option>
           <option value="30">30 min au plus</option>

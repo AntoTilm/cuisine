@@ -43,13 +43,13 @@ chef:
   etapes:
     - titre: Les pommes de terre
       texte: "Couper les pommes de terre en cubes de 2 cm et les rincer à l'eau froide jusqu'à ce qu'elle soit claire. Les précuire 5 min dans l'eau bouillante salée, égoutter et laisser fumer 5 min pour sécher la surface : les arêtes un peu farineuses deviendront très croustillantes."
-      minuteur: 300
+      minuteur: [300, 300]
     - titre: Les saucisses
       texte: "Retirer la peau des saucisses et les détailler en grosses boulettes irrégulières. Les dorer à feu moyen dans un filet d'huile avec les graines de fenouil légèrement écrasées, 8 min, jusqu'à une belle croûte. Réserver en gardant la graisse."
       minuteur: 480
     - titre: Rissoler
       texte: "Mettre les pommes de terre en une seule couche dans la graisse chaude, sans les serrer. Laisser 5 min sans y toucher, puis retourner et poursuivre 12 à 15 min, avec l'ail en chemise écrasé et le romarin à mi-cuisson."
-      minuteur: 900
+      minuteur: [300, 810]
     - titre: Déglacer
       texte: "Remettre les saucisses, verser {vin} de vin blanc et gratter les sucs. Laisser le vin s'évaporer presque entièrement à feu vif, sans couvrir, pour garder le croustillant."
       minuteur: 180

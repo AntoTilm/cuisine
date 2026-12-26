@@ -88,7 +88,7 @@ chef:
       minuteur: 300
     - titre: Les aromates
       texte: "Ajouter l'échalote, la carotte, le céleri et l'ail émincés et cuire 3 min. Ajouter le concentré de tomate et remuer encore 1 min."
-      minuteur: 240
+      minuteur: [180, 60]
     - titre: Déglacer
       texte: "Verser le cognac puis {vin} de vin blanc, et laisser réduire presque à sec : moins il reste d'acidité, moins le lait risque de trancher."
     - titre: Le lait de crevettes

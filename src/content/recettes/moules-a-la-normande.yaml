@@ -42,7 +42,7 @@ simple:
     - texte: "Verser {cidre} de cidre et porter à ébullition. Ajouter les moules, couvrir et cuire à feu vif en secouant la cocotte de temps en temps, jusqu'à ce qu'elles soient toutes ouvertes."
       minuteur: 360
     - texte: "Sortir les moules à l'écumoire et les garder au chaud. Laisser reposer le jus 1 à 2 min, puis le verser doucement dans une casserole en laissant le dernier centimètre au fond de la cocotte : c'est là qu'est le sable. Le réduire de moitié, ajouter {creme} de crème et laisser réduire encore 2 min, jusqu'à ce que la sauce nappe. Poivrer, sans saler : le jus des moules l'est déjà."
-      minuteur: 300
+      minuteur: [90, 120]
     - "Remettre les moules dans la sauce, mélanger, parsemer de persil ciselé et servir aussitôt."
   astuces:
     - "Pour une sauce plus légère, compter 100 g de crème au lieu de 150 pour 2 : on garde le goût du cidre sans alourdir."

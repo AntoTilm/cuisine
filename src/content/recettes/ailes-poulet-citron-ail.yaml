@@ -30,7 +30,7 @@ simple:
     - texte: "Enrober les ailes de cette marinade et les laisser au frais au moins 1 h (jusqu'à une nuit)."
       minuteur: 3600
     - texte: "Préchauffer le four à 220 °C. Étaler les ailes sur une plaque couverte de papier cuisson, sans qu'elles se touchent, et les rôtir 40 à 45 min en les retournant à mi-cuisson, jusqu'à ce qu'elles soient bien dorées."
-      minuteur: 2700
+      minuteur: [1260, 1260]
     - "Arroser d'un filet de citron frais, parsemer de coriandre et servir avec le pain et le toum."
 
 chef:

@@ -1,8 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
 import ListeRecettes from '../components/ListeRecettes.astro';
-import { recettesListees, toutesLesRecettes, parCuisine, platsParAccompagnement, typesDe, dureeSimple, lien } from '../lib/recettes.js';
-import { formaterDuree } from '../lib/quantites.js';
+import { recettesListees, toutesLesRecettes, parCuisine, platsParAccompagnement, typesDe, lien } from '../lib/recettes.js';
+import { libelleTemps } from '../lib/quantites.js';
 import { ROLES, HORS_RECETTE } from '../lib/assiette.js';
 import { FAMILLES } from '../data/accompagnements.js';
 
@@ -24,7 +24,7 @@ const choix = (slug: string) => {
   const hors = HORS_RECETTE[slug as keyof typeof HORS_RECETTE];
   if (hors) return { titre: hors.titre };
   const x = parSlug.get(slug)!;
-  return { titre: x.data.titre, url: lien(`recette/${slug}/`), duree: formaterDuree(dureeSimple(x)) };
+  return { titre: x.data.titre, url: lien(`recette/${slug}/`), duree: libelleTemps(x.data.simple.temps) };
 };
 const donnees = Object.fromEntries(
   aComposer.map((r) => [
@@ -86,7 +86,7 @@ const donnees = Object.fromEntries(
         ))
       }
       <label class="filtre-liste">
-        Temps
+        Prêt en
         <select id="temps">
           <option value="">Peu importe</option>
           <option value="15">15 min au plus</option>

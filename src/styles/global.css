@@ -482,6 +482,10 @@ select {
   font-weight: 700;
   font-variant-numeric: tabular-nums;
 }
+.ligne-infos .attente {
+  display: block;
+  color: var(--texte);
+}
 @media (max-width: 560px) {
   .ligne a {
     grid-template-columns: minmax(0, 1fr);
@@ -492,7 +496,8 @@ select {
     text-align: left;
     white-space: normal;
   }
-  .ligne-infos .duree {
+  .ligne-infos .duree,
+  .ligne-infos .attente {
     display: inline;
     margin-right: 8px;
   }
@@ -953,8 +958,12 @@ select {
   grid-column: 2;
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 8px;
   margin-top: 10px;
+}
+.outils-etape .puis {
+  font-style: italic;
 }
 .minuteur {
   font-family: var(--f-titre);
@@ -1939,8 +1948,10 @@ select {
   font-family: var(--f-titre);
   color: var(--encre-fonce);
 }
-.cuisine .minuteur {
+.cuisine .cuisine-minuteurs {
   margin-top: 24px;
+}
+.cuisine .minuteur {
   min-height: 60px;
   padding: 10px 26px;
   font-size: 1.4rem;
@@ -2069,6 +2080,7 @@ select {
   .onglets,
   .actions-panneau,
   .minuteur,
+  .puis,
   #courses,
   .deroule,
   .liens-recettes {

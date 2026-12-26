@@ -37,7 +37,7 @@ chef:
   etapes:
     - titre: Peler les poivrons
       texte: "Les griller 25 min au four à 240 °C en les tournant, jusqu'à ce que la peau noircisse. Les enfermer 10 min dans un saladier couvert, les peler et garder leur jus filtré."
-      minuteur: 1500
+      minuteur: [1500, 600]
     - titre: Le fond
       texte: "Compoter les oignons 20 min dans l'huile à feu très doux avec l'ail en chemise. Verser le vinaigre et le sucre, et laisser réduire à sec."
       minuteur: 1200

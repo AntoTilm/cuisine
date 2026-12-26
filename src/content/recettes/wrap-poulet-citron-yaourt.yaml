@@ -63,7 +63,7 @@ chef:
       texte: "Mélanger {yaourt} de yaourt, le jus de citron, l'ail râpé, la menthe et l'aneth ciselés, une pincée de sel. Finir d'une pincée de sumac."
     - titre: La cuisson
       texte: "Essuyer l'excès de marinade et saisir les blancs entiers dans une poêle-gril très chaude à peine huilée, 4 min par face, jusqu'à 68 °C à cœur. Laisser reposer 5 min, puis trancher en biais : il reste juteux."
-      minuteur: 480
+      minuteur: [240, 240, 300]
     - titre: Le montage
       texte: "Tortilla chauffée, sauce, romaine, concombre, tomates, oignons pickles égouttés, poulet, feta. Rouler serré, puis remettre le wrap 1 min dans la poêle, jointure en dessous, pour le sceller et le marquer."
   astuces:

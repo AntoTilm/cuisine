@@ -33,7 +33,7 @@ simple:
     - "Couper le porc en lanières de 1,5 cm d'épaisseur, plus fines que pour le four, pour une cuisson à la poêle."
     - "Mélanger tous les ingrédients de la marinade et y faire mariner la viande au moins 3 h, idéalement une nuit, dans un sac de congélation."
     - texte: "Mettre la viande égouttée dans une poêle antiadhésive à feu moyen avec 3 c. à soupe d'eau. Couvrir et cuire 8 min en retournant à mi-cuisson."
-      minuteur: 480
+      minuteur: [240, 240]
     - texte: "Retirer le couvercle, verser le reste de la marinade et laisser réduire 4 à 5 min en retournant sans arrêt : la sauce devient un glaçage brillant qui caramélise."
       minuteur: 300
     - texte: "Laisser reposer 5 min avant de trancher finement."
@@ -64,5 +64,7 @@ assiette:
     choix: [riz-blanc, riz-cantonais, nouilles-sautees-soja]
     defaut: [riz-blanc]
   - role: legume
-    choix: [legumes-sautes-wok, pak-choi-ail-huitre, concombre-ecrase, salade-concombre-wakame, epinards-a-la-coreenne]
+    choix: [legumes-sautes-wok, pak-choi-ail-huitre, concombre-ecrase, salade-concombre-wakame, epinards-a-la-coreenne, aubergines-coreennes]
     defaut: [legumes-sautes-wok]
+  - role: autre
+    choix: [kimchi-maison]

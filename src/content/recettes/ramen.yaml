@@ -94,3 +94,7 @@ sources:
   - titre: "Recette japonaise : le ramen (YouTube)"
     url: https://www.youtube.com/watch?v=QvAq2i7mrnU
 voirAussi: [porc-laque]
+
+assiette:
+  - role: autre
+    choix: [kimchi-maison]

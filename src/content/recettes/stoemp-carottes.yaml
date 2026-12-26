@@ -30,7 +30,7 @@ simple:
   etapes:
     - "Éplucher les pommes de terre et les couper en morceaux. Couper les carottes en rondelles plus fines : elles cuisent moins vite."
     - texte: "Faire revenir l'oignon émincé 5 min dans une noix de beurre, dans la casserole. Ajouter les légumes, couvrir d'eau à hauteur, saler et cuire 20 min."
-      minuteur: 1200
+      minuteur: [300, 1200]
     - "Bien égoutter, puis écraser au presse-purée avec le reste du beurre et {lait} de lait chaud. Garder des morceaux : un stoemp n'est pas une purée lisse."
     - "Poivrer, râper un peu de muscade et parsemer de persil."
   astuces:

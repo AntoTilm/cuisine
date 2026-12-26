@@ -39,7 +39,7 @@ simple:
   temps: { preparation: 40, cuisson: 35, attente: 120 }
   etapes:
     - texte: "Préchauffer le four à 180 °C. Foncer un moule de 24 cm avec la pâte, piquer le fond et le couvrir de papier cuisson et de légumes secs. Cuire 20 min, retirer les légumes secs et cuire encore 5 min."
-      minuteur: 1200
+      minuteur: [1200, 300]
     - "Presser les citrons et chauffer le jus avec le sucre jusqu'à frémissement."
     - "Fouetter les œufs avec la fécule, verser le jus chaud dessus en fouettant, puis remettre le tout dans la casserole à feu moyen. Fouetter sans arrêt jusqu'à ce que la crème épaississe, aux premiers bouillons."
     - "Hors du feu, incorporer le beurre en morceaux. Verser sur le fond de tarte cuit et laisser refroidir au moins 2 h au frigo."
@@ -54,7 +54,7 @@ chef:
       texte: "Sabler du bout des doigts la farine, le sucre et le sel avec le beurre froid. Ajouter juste assez d'eau froide pour rassembler la pâte, sans la travailler. L'aplatir en disque, la filmer et la laisser reposer 1 h au frais."
     - texte: "L'étaler sur 3 mm, foncer un cercle de 24 cm et le mettre 30 min au congélateur : la pâte ne se rétractera pas à la cuisson."
     - texte: "Cuire à blanc à 170 °C : 20 min avec des billes de cuisson, puis 10 min sans, jusqu'à ce que le fond soit bien doré."
-      minuteur: 1200
+      minuteur: [1200, 600]
     - titre: Le crémeux citron
       texte: "Chauffer le jus de citron avec la moitié du sucre jusqu'à 50 °C seulement, au thermomètre : à partir de 62 °C, les blancs commencent à coaguler."
     - texte: "Fouetter les œufs avec le reste du sucre et la fécule. Verser le jus tiède dessus en fouettant, remettre en casserole à feu doux et cuire en fouettant sans arrêt jusqu'à 72–75 °C : la crème épaissit grâce à la fécule, sans grumeaux d'œuf cuit."

@@ -29,7 +29,7 @@ simple:
     - texte: "Égoutter et laisser fumer 2 min dans la passoire. Remettre dans la casserole, saupoudrer {sel} de sel fin, couvrir et secouer vivement pour abîmer les bords."
       minuteur: 120
     - texte: "Verser les pommes de terre dans la graisse chaude avec précaution, les retourner pour bien les enrober et les étaler en une seule couche. Enfourner 45 min, en les retournant une fois quand il reste 20 min."
-      minuteur: 2700
+      minuteur: [1500, 1200]
     - "À la sortie du four, mélanger avec l'ail et le persil hachés : la chaleur suffit à cuire l'ail sans le brûler. Poivrer, un peu de fleur de sel."
   astuces:
     - "Pas de graisse de canard ? Graisse d'oie, saindoux, ou huile avec une noix de beurre en fin de cuisson."
@@ -48,7 +48,7 @@ chef:
       minuteur: 180
     - titre: Rôtir
       texte: "Enrober dans la graisse, étaler sans serrer et enfourner 40 min. Retourner les morceaux un à un à mi-cuisson, à la spatule."
-      minuteur: 2400
+      minuteur: [1200, 1200]
     - titre: Persillade
       texte: "Hacher finement l'ail dégermé et le persil, les mélanger aux pommes de terre brûlantes hors du four. Poivrer et finir à la fleur de sel écrasée entre les doigts."
   astuces:

@@ -79,7 +79,7 @@ chef:
     - texte: "Verser le lait, baisser à feu moyen et laisser frémir environ 10 min en remuant de temps en temps, jusqu'à ce qu'il ait réduit de moitié. Il attendrit la viande et adoucit l'acidité de la tomate."
       minuteur: 600
     - texte: "Pendant que le lait réduit, chauffer le reste de l'huile à feu vif dans une poêle. Étaler les champignons, les laisser 2 min sans y toucher, puis les sauter 3 min jusqu'à ce qu'ils soient dorés."
-      minuteur: 300
+      minuteur: [120, 180]
     - texte: "Ajouter dans la marmite les champignons, les tomates écrasées, le concentré, le coulis, l'eau, le bouillon cube émietté, le laurier, le thym, le piment et la croûte de parmesan. Ne pas saler à ce stade : le bouillon et le parmesan salent déjà. Mélanger et porter à petits frémissements (de petites bulles en surface)."
     - titre: Le mijotage
       texte: "Baisser à feu très doux, couvercle entrouvert, et laisser mijoter 3 h. Remuer toutes les 20 à 30 min en raclant bien le fond. Si la sauce épaissit trop ou attache, ajouter un peu d'eau."
@@ -95,3 +95,6 @@ assiette:
     choix: [tagliatelles-au-beurre, polenta-cremeuse]
   - role: legume
     choix: [salade-roquette-parmesan, salade-composee, salade-verte]
+  - role: autre
+    titre: Pour saucer
+    choix: [focaccia-genovese, pain-a-l-ail]

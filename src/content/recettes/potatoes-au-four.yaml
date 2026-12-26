@@ -39,7 +39,7 @@ chef:
       texte: "Mélanger la fécule et les épices, en saupoudrer les quartiers, puis ajouter l'huile : la fécule fait une croûte fine et craquante."
     - titre: Rôtir
       texte: "Plaque préchauffée à 220 °C, côté chair en dessous, 20 min sans y toucher. Retourner et poursuivre 10 à 15 min."
-      minuteur: 1200
+      minuteur: [1200, 750]
   astuces:
     - "L'ail en poudre, pas de l'ail frais : à 220 °C, le frais brûle."
 

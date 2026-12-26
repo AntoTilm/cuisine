@@ -1,4 +1,4 @@
-// Minuteurs des étapes : un bouton par étape, plusieurs peuvent tourner en même temps.
+// Minuteurs des étapes : un bouton par temps de cuisson, plusieurs peuvent tourner en même temps.
 
 let audio = null;
 

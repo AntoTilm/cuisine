@@ -32,7 +32,7 @@ simple:
       minuteur: 180
     - "Brouiller l'œuf dans un peu d'huile et le réserver."
     - texte: "Le reste d'huile, l'oignon et l'ail 1 min, puis le riz émietté et le curcuma, en remuant 3 min."
-      minuteur: 240
+      minuteur: [60, 180]
     - "Ajouter {soja} de sauce soja, le sucre, le sel, l'ananas, le poulet, l'œuf et les cajous. Sauter 2 min et finir avec la cébette et la coriandre."
 
 chef:
@@ -59,3 +59,5 @@ voirAussi: [riz-cantonais, poulet-ananas]
 assiette:
   - role: legume
     choix: [concombre-ecrase, pak-choi-ail-huitre, salade-concombre-wakame]
+  - role: autre
+    choix: [kimchi-maison]

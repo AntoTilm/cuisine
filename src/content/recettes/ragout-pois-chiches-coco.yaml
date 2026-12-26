@@ -71,6 +71,6 @@ sources:
 
 assiette:
   - role: feculent
-    choix: [riz-blanc, semoule, pain]
+    choix: [riz-blanc, semoule, pain-pita, pain]
   - role: legume
     choix: [concombre-ecrase, fattouche]

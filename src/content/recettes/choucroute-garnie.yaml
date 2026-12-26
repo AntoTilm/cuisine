@@ -70,7 +70,7 @@ chef:
       texte: "Réunir le genièvre légèrement écrasé, la coriandre, le poivre en grains, les clous de girofle, le laurier et le thym dans une mousseline ou une grosse boule à thé : ils parfument tout le plat, et personne ne croque une baie de genièvre."
     - titre: Fondre les oignons
       texte: "Émincer les oignons. Dans une cocotte en fonte, faire fondre {graisse} de graisse d'oie et y faire suer les oignons 10 min à feu doux, sans coloration : ils doivent devenir fondants et translucides. Ajouter l'ail haché pour 1 min."
-      minuteur: 600
+      minuteur: [600, 60]
     - titre: Monter la cocotte
       texte: "Étaler la moitié de la choucroute, y poser le jarret, la palette et le lard, le sachet au milieu, et couvrir avec le reste du chou. Mouiller avec le riesling ({vin}), en gardant un petit verre pour la fin, et {bouillon} de bouillon : le liquide doit arriver aux trois quarts de la hauteur. Ne pas saler."
     - titre: Braiser

@@ -1,37 +1,9 @@
 # Recettes à écrire : notées dans le fichier Excel ou repérées sur les chaînes, sans quantités ni étapes.
 # Quand une recette est prête, créer son fichier dans src/content/recettes/ et la retirer d'ici.
-- id: pommes-anna
-  titre: Pommes Anna
-  cuisine: francaise
-  note: "Un gâteau de fines rondelles de pommes de terre au beurre clarifié, pour les jours de fête."
-  lien: https://www.youtube.com/watch?v=QLHhOaYXiSY
-- id: pommes-dauphine
-  titre: Pommes dauphine
-  cuisine: francaise
-  note: "Moitié purée, moitié pâte à choux, frites."
-  lien: https://www.youtube.com/watch?v=ZD4-WRlF58w
-- id: focaccia
-  titre: Focaccia genovese
-  cuisine: italienne
-  note: "Le pain à saucer des plats italiens."
-  lien: https://www.youtube.com/watch?v=UX6K-Z67vI4
-- id: onion-rings
-  titre: Onion rings
-  cuisine: americaine
-  note: "À côté du hamburger."
-  lien: https://www.youtube.com/watch?v=dcB5VU93AII
-- id: kimchi-maison
-  titre: Kimchi maison
-  cuisine: asiatique
-  note: "Pour le saumon teriyaki, le ramen et le riz sauté."
-  lien: https://www.youtube.com/watch?v=aXhJcdXPyYI
-- id: aubergines-coreennes
-  titre: Aubergines à la sauce soja (gaji-namul)
-  cuisine: asiatique
-  note: "Vapeur, puis assaisonnées."
-  lien: https://www.youtube.com/watch?v=763VL30t8vg
-- id: pain-pita
-  titre: Pain pita maison
-  cuisine: mediterraneenne
-  note: "Pour le chawarma, le toum et le tzatziki."
-  lien: https://www.youtube.com/watch?v=IFn0hIBD988
+# Liste vide : le lien « Idées à tester » disparaît du menu et revient dès qu'une idée est ajoutée. Modèle :
+# - id: gnocchi-maison
+#   titre: Gnocchi maison
+#   cuisine: italienne
+#   note: "Une phrase qui donne envie."
+#   lien: https://www.youtube.com/watch?v=…
+[]

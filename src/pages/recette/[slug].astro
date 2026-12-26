@@ -8,12 +8,11 @@ import {
   etapeEnHtml,
   noteEnHtml,
   donneesClient,
-  dureeSimple,
   typesDe,
   platsParAccompagnement,
 } from '../../lib/recettes.js';
 import { ROLES, HORS_RECETTE, personnes } from '../../lib/assiette.js';
-import { formater, formaterDuree } from '../../lib/quantites.js';
+import { formater, formaterDuree, libelleTemps } from '../../lib/quantites.js';
 import { FAMILLES } from '../../data/accompagnements.js';
 import { TYPES, SAISONS, cuisine } from '../../data/cuisines.js';
 import { CUISSONS, textesCalcul } from '../../lib/entrecote.js';
@@ -42,7 +41,7 @@ export async function getStaticPaths() {
           if (s in HORS_RECETTE) return { slug: s, horsRecette: true, ...HORS_RECETTE[s as keyof typeof HORS_RECETTE] };
           const x = trouver(r, s);
           if (x.data.portions.unite !== 'personne') throw new Error(`${r.id} : l'accompagnement ${s} doit se compter en personnes`);
-          return { slug: s, titre: x.data.titre, resume: x.data.resume, duree: dureeSimple(x), donnees: donneesClient(x) };
+          return { slug: s, titre: x.data.titre, resume: x.data.resume, duree: libelleTemps(x.data.simple.temps), donnees: donneesClient(x) };
         }),
       };
     });
@@ -258,7 +257,7 @@ const calcul = textesCalcul(3, 'saignant');
                         </a>
                       )}
                       <span class="menu-detail">
-                        {c.horsRecette ? c.resume : `${formaterDuree(c.duree)} en version simple`}
+                        {c.horsRecette ? c.resume : `${c.duree} en version simple`}
                       </span>
                     </li>
                   )),
@@ -384,9 +383,14 @@ const calcul = textesCalcul(3, 'saignant');
                     </p>
                     {etape.minuteur && (
                       <div class="outils-etape">
-                        <button class="minuteur" type="button" data-s={etape.minuteur}>
-                          ▶ {libelleDuree(etape.minuteur)}
-                        </button>
+                        {[etape.minuteur].flat().map((s: number, k: number) => (
+                          <>
+                            {k > 0 && <span class="puis">puis</span>}
+                            <button class="minuteur" type="button" data-s={s}>
+                              ▶ {libelleDuree(s)}
+                            </button>
+                          </>
+                        ))}
                       </div>
                     )}
                     {etape.alerte && (
@@ -474,7 +478,7 @@ const calcul = textesCalcul(3, 'saignant');
                   <li>
                     <a href={lien(`recette/${x.id}/`)}>
                       <span class="titre">{x.data.titre}</span>
-                      <span class="type">{formaterDuree(dureeSimple(x))}</span>
+                      <span class="type">{libelleTemps(x.data.simple.temps)}</span>
                     </a>
                   </li>
                 ))}
@@ -546,7 +550,7 @@ const calcul = textesCalcul(3, 'saignant');
         <div class="cuisine-encours" data-c-encours aria-label="Minuteurs en cours"></div>
         <p class="cuisine-texte etape-texte" data-c-texte></p>
         <div class="alerte" data-c-alerte hidden></div>
-        <button class="minuteur" type="button" data-c-minuteur hidden></button>
+        <div class="cuisine-minuteurs outils-etape" data-c-minuteurs hidden></div>
         <details>
           <summary>Ingrédients</summary>
           <div data-c-ingredients></div>

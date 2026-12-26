@@ -23,7 +23,7 @@ simple:
     - "Préchauffer le four à 200 °C. Laver les grenailles, bien les sécher et couper les plus grosses en deux."
     - "Les mélanger sur une plaque avec l'huile, l'ail en chemise écrasé du plat de la main, le thym, du sel et du poivre."
     - texte: "Enfourner 35 à 40 min, en secouant la plaque à mi-cuisson, jusqu'à ce que la peau se ride et dore."
-      minuteur: 2250
+      minuteur: [1140, 1140]
 
 chef:
   temps: { preparation: 10, cuisson: 40 }

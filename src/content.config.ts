@@ -26,7 +26,8 @@ const etape = z.union([
   z.object({
     titre: z.string().optional(),
     texte: z.string(),
-    minuteur: z.number().int().positive().optional(), // en secondes
+    // En secondes. Une liste quand l'étape a plusieurs temps : [2400, 3600] = 40 min couvert, puis 1 h découvert.
+    minuteur: z.union([z.number().int().positive(), z.array(z.number().int().positive()).min(2)]).optional(),
     alerte: z.array(z.string()).optional(),
   }),
 ]);

@@ -50,9 +50,14 @@ export function portionsDefaut(r) {
   return r.portions.defaut ?? r.portions.base;
 }
 
-/** Durée totale, pour la liste des recettes. */
-export function dureeTotale(temps) {
+/** Temps en cuisine : préparation et cuisson, sans l'attente. */
+export function dureeActive(temps) {
   return (temps.preparation || 0) + (temps.cuisson || 0);
+}
+
+/** Du premier geste à l'assiette, attente comprise : c'est ce que regardent les filtres « Prêt en ». */
+export function dureeTotale(temps) {
+  return dureeActive(temps) + (temps.attente || 0);
 }
 
 const echapper = (s) =>
@@ -113,7 +118,7 @@ export function donneesClient(entree) {
   };
 }
 
-/** Temps total de la version simple, pour les petites fiches d'accompagnement. */
+/** Temps en cuisine de la version simple, pour composer un menu. */
 export function dureeSimple(r) {
-  return dureeTotale(r.data.simple.temps);
+  return dureeActive(r.data.simple.temps);
 }

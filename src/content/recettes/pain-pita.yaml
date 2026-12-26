@@ -1,0 +1,63 @@
+titre: Pain pita
+cuisine: mediterraneenne
+origine: Proche-Orient
+type: accompagnement
+famille: pains
+resume: "Des pains ronds qui gonflent en trois minutes sur une plaque brûlante et s'ouvrent comme une poche. Pour le chawarma, le toum et le tzatziki."
+portions:
+  base: 4
+
+ingredients:
+  - items:
+      - { nom: Farine T55, qte: 400, unite: g, cle: farine, mode: simple }
+      - { nom: Farine T55, qte: 300, unite: g, cle: farinechef, mode: chef }
+      - { nom: Farine complète, qte: 100, unite: g, cle: complete, mode: chef }
+      - { nom: Eau tiède, qte: 250, unite: ml, cle: eau }
+      - { nom: Levure de boulanger sèche, qte: 5, unite: g, mode: simple }
+      - { nom: Levure de boulanger sèche, qte: 2, unite: g, mode: chef }
+      - { nom: Huile d'olive, qte: 1, unite: cs }
+      - { nom: Sucre, qte: 1, unite: cc }
+      - { nom: Sel, qte: 8, unite: g }
+
+simple:
+  temps: { preparation: 30, cuisson: 10, attente: 105 }
+  etapes:
+    - texte: "Délayer la levure et le sucre dans {eau} d'eau tiède. Ajouter {farine} de farine, le sel et l'huile, et pétrir 8 min : la pâte devient lisse et souple."
+      minuteur: 480
+    - texte: "Couvrir et laisser doubler de volume, 1 h 30 dans un endroit tiède."
+      minuteur: 5400
+    - "Préchauffer le four au maximum, 250 °C si possible, avec une plaque à l'intérieur."
+    - texte: "Former des boules de 80 g environ, deux par personne. Les étaler au rouleau en disques de 15 cm, épais de 4 à 5 mm et sans pli. Laisser reposer 15 min sous un linge."
+      minuteur: 900
+    - texte: "Poser les pains sur la plaque brûlante, trois ou quatre à la fois. Ils gonflent en 3 à 4 min : les sortir encore pâles."
+      minuteur: 210
+    - "Les empiler aussitôt dans un linge propre : leur vapeur les garde souples."
+  astuces:
+    - "Un pain qui ne gonfle pas a un pli, un trou, ou une plaque trop froide. Il reste très bon à tartiner."
+    - "Refroidis, ils se congèlent. Une minute au grille-pain ou à la poêle suffit ensuite."
+
+chef:
+  temps: { preparation: 40, cuisson: 15, attente: 1160 }
+  etapes:
+    - titre: La pâte, la veille
+      texte: "Mélanger {farinechef} de farine T55, {complete} de farine complète, la levure, le sucre et {eau} d'eau. Attendre 20 min, ajouter le sel et l'huile, puis pétrir 8 min. Couvrir et mettre au frigo une nuit, 18 h environ : plus de goût et une mie plus tendre."
+    - titre: Les pâtons
+      texte: "Former des boules serrées de 80 g, deux par personne. 1 h à température ambiante, sous un linge."
+      minuteur: 3600
+    - titre: Le four
+      texte: "Mettre une pierre ou une plaque en acier en haut du four et préchauffer au maximum pendant 45 min."
+      minuteur: 2700
+    - titre: Étaler
+      texte: "Au rouleau, 16 cm de diamètre et 4 mm d'épaisseur, en tournant d'un quart de tour à chaque passage : une épaisseur égale fait un pain qui gonfle d'un bloc. 10 min de repos."
+      minuteur: 600
+    - titre: Cuire
+      texte: "Faire glisser les pains sur la pierre, 2 min 30 à 3 min 30, sans ouvrir la porte avant qu'ils gonflent."
+      minuteur: 180
+  astuces:
+    - "Sans four : une poêle en fonte très chaude, 30 s d'un côté, 1 min 30 de l'autre, puis retourner encore une fois. Le pain gonfle à la fin."
+
+sources:
+  - titre: "Pain pita, vidéo repérée pour aller plus loin (YouTube)"
+    url: https://www.youtube.com/watch?v=IFn0hIBD988
+
+voirAussi: [pita-libanaise, chawarma-poulet, toum, tzatziki]

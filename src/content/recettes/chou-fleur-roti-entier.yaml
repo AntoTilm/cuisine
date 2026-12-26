@@ -36,7 +36,7 @@ simple:
   etapes:
     - "Préchauffer le four à 220 °C. Retirer les feuilles abîmées du chou-fleur en gardant les plus tendres."
     - texte: "Plonger le chou-fleur entier dans une grande casserole d'eau bouillante salée, tête en bas, 6 min. Égoutter tête en bas 10 min pour qu'il sèche."
-      minuteur: 360
+      minuteur: [360, 600]
     - "Le poser dans un plat, l'enduire d'huile d'olive, de cumin, de paprika et de gros sel."
     - texte: "Rôtir 45 min, jusqu'à ce qu'il soit bien doré et qu'une lame s'enfonce sans résistance."
       minuteur: 2700
@@ -48,7 +48,7 @@ chef:
   etapes:
     - titre: Le pochage
       texte: "Porter à ébullition une grande marmite d'eau salée comme la mer. Y plonger le chou-fleur entier tête en bas et cuire 6 à 8 min, juste pour l'attendrir. Égoutter tête en bas sur une grille 10 min : il doit être bien sec pour colorer."
-      minuteur: 420
+      minuteur: [420, 600]
     - titre: Le rôtissage
       texte: "Four à 230 °C chaleur tournante. Masser le chou-fleur avec l'huile, le beurre fondu, les épices et le gros sel. Rôtir 45 min à 1 h en l'arrosant deux fois avec le gras du plat, jusqu'à ce que le dessus soit brun profond et les feuilles croustillantes."
       minuteur: 3000
@@ -72,6 +72,6 @@ voirAussi: [aubergines-roties-yaourt-safran, mejadra]
 
 assiette:
   - role: feculent
-    choix: [mejadra, semoule, pain]
+    choix: [mejadra, semoule, pain-pita, pain]
   - role: legume
     choix: [fattouche, taboule-libanais]

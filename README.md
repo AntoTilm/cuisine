@@ -70,6 +70,8 @@ simple:
     - "Une étape, en une phrase ou deux."
     - texte: "Verser {vin} de vin et laisser mijoter 20 min."   # {vin} affiche la quantité recalculée
       minuteur: 1200                                            # en secondes
+    - texte: "40 min sous un papier, puis 1 h à découvert."
+      minuteur: [2400, 3600]                                    # deux temps, deux minuteurs
   astuces:
     - "Facultatif."
 

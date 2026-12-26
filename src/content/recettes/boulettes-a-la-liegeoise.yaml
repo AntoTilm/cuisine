@@ -85,7 +85,7 @@ chef:
       minuteur: 900
     - titre: Le mijotage
       texte: "Remettre les boulets dans la sauce, couvrir et laisser mijoter 25 min à tout petit feu, en les retournant à mi-cuisson. Ils sont cuits quand le cœur atteint 70 °C et que le jus qui en sort est clair."
-      minuteur: 1500
+      minuteur: [750, 750]
     - titre: La liaison
       texte: "Sortir les boulets et la boule à thé. Écraser le beurre avec la farine à la fourchette, l'incorporer à la sauce par petits morceaux en fouettant et laisser cuire 3 min : la sauce devient brillante et nappante. Ajouter les raisins égouttés."
       minuteur: 180

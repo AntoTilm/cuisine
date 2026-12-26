@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import Icone from '../components/Icone.astro';
 import ListeRecettes from '../components/ListeRecettes.astro';
 import { recettesListees, parCuisine, typesDe, lien } from '../lib/recettes.js';
+import { resteDesIdees } from '../lib/idees.js';
 import { TYPES, pluriel } from '../data/cuisines.js';
 import { FAMILLES } from '../data/accompagnements.js';
 
@@ -84,7 +85,7 @@ const groupes = {
           </select>
         </label>
         <label class="filtre-liste">
-          Temps
+          Prêt en
           <select id="temps">
             <option value="">Peu importe</option>
             <option value="20">20 min au plus</option>
@@ -128,7 +129,7 @@ const groupes = {
     }
 
     <p class="aucun-resultat" id="aucun-resultat" hidden>
-      Aucune recette ne correspond. Essayer un autre mot, ou jeter un œil aux <a href={lien('idees/')}>idées à tester</a>.
+      Aucune recette ne correspond. Essayer un autre mot{resteDesIdees ? <>, ou jeter un œil aux <a href={lien('idees/')}>idées à tester</a></> : <>, ou un <a href={lien('hasard/')}>plat au hasard</a></>}.
     </p>
   </div>
 

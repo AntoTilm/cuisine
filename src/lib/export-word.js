@@ -7,6 +7,7 @@ import { CUISINES, TYPES, SAISONS } from '../data/cuisines.js';
 import { formater, formaterDuree, QUANTITE_DIRECTE } from './quantites.js';
 import { textesCalcul } from './entrecote.js';
 import { ROLES, HORS_RECETTE } from './assiette.js';
+import { libelleDuree } from '../scripts/minuteur.js';
 
 const POLICE = 'Georgia';
 const BORDEAUX = '6E1B29';
@@ -64,7 +65,7 @@ function version(r, mode, nom) {
     const runs = [];
     if (o.titre) runs.push(new TextRun({ text: `${o.titre}. `, bold: true }));
     runs.push(new TextRun(texteEtape(o.texte, r)));
-    if (o.minuteur) runs.push(new TextRun({ text: ` (⏱ ${formaterDuree(Math.round(o.minuteur / 60)) || `${o.minuteur} s`})`, italics: true }));
+    if (o.minuteur) runs.push(new TextRun({ text: ` (⏱ ${[o.minuteur].flat().map(libelleDuree).join(', puis ')})`, italics: true }));
     out.push(new Paragraph({ numbering: { reference: `etapes-${r._id}-${mode}`, level: 0 }, children: runs, spacing: { after: 80 } }));
   });
   if (v.astuces?.length) {

@@ -28,7 +28,7 @@ chef:
       texte: "Laver {riz} de riz dans un saladier d'eau froide en le frottant entre les mains, vider l'eau trouble et recommencer quatre ou cinq fois, jusqu'à ce qu'elle soit presque claire."
     - titre: Tremper
       texte: "Laisser tremper 20 min, puis égoutter soigneusement 5 min : le grain trempé cuit plus régulièrement. Réduire alors l'eau de cuisson de {50 ml}."
-      minuteur: 1200
+      minuteur: [1200, 300]
     - titre: Cuire à l'étouffée
       texte: "Riz et eau dans une casserole à fond épais avec un couvercle qui ferme bien. Porter à ébullition, couvrir, feu au minimum : 12 min sans jamais ouvrir."
       minuteur: 720

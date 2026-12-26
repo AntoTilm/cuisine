@@ -63,7 +63,7 @@ chef:
       texte: "Remettre les os avec l'eau froide, porter à frémissement (jamais à gros bouillon) et écumer soigneusement pendant 30 min. Ajouter le paleron, les aromates et le sucre."
       minuteur: 1800
     - texte: "Retirer le paleron au bout de 1 h 30, le plonger 10 min dans de l'eau glacée et le réserver au frais. Ajouter les épices pour la dernière heure seulement (elles deviennent amères au-delà). Frémir 6 h au total."
-      minuteur: 21600
+      minuteur: [5400, 12600, 3600]
     - titre: Dégraisser
       texte: "Filtrer au chinois et à l'étamine. Idéalement, refroidir une nuit : la graisse fige et se retire d'un bloc."
       minuteur: 43200

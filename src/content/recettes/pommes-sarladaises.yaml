@@ -41,10 +41,10 @@ chef:
       minuteur: 300
     - titre: Dorer
       texte: "Chauffer {graisse} de graisse dans une poêle en fonte ou en acier. Étaler les rondelles, laisser prendre couleur 3 min avant le premier coup de spatule, puis retourner par grandes plaques pendant 10 min."
-      minuteur: 600
+      minuteur: [180, 600]
     - titre: Étuver
       texte: "Couvrir et baisser le feu 8 à 10 min : l'intérieur devient fondant pendant que le fond attache. Découvrir et remettre 2 min à feu vif."
-      minuteur: 540
+      minuteur: [540, 120]
     - titre: La persillade
       texte: "Remettre les cèpes, ajouter l'ail et le persil hachés ensemble, saler, poivrer, 1 min de plus et servir."
       minuteur: 60

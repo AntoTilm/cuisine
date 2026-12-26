@@ -1,9 +1,10 @@
 ---
 import Base from '../layouts/Base.astro';
-import { getCollection } from 'astro:content';
+import { lireIdees } from '../lib/idees.js';
 import { CUISINES } from '../data/cuisines.js';
+import { lien } from '../lib/recettes.js';
 
-const idees = await getCollection('idees');
+const idees = await lireIdees();
 const groupes = CUISINES.map((c) => ({ ...c, idees: idees.filter((i) => i.data.cuisine === c.slug) })).filter(
   (g) => g.idees.length,
 );
@@ -14,10 +15,18 @@ const groupes = CUISINES.map((c) => ({ ...c, idees: idees.filter((i) => i.data.c
     <div class="conteneur">
       <div class="dans-la-marge">
         <h1>Idées à tester</h1>
-        <p class="chapeau">
-          Notées dans le fichier ou repérées sur les chaînes, mais pas encore écrites : ni quantités ni étapes. Quand une recette est au point, elle
-          rejoint le carnet.
-        </p>
+        {
+          idees.length ? (
+            <p class="chapeau">
+              Notées dans le fichier ou repérées sur les chaînes, mais pas encore écrites : ni quantités ni étapes. Quand une recette est au point, elle
+              rejoint le carnet.
+            </p>
+          ) : (
+            <p class="chapeau">
+              La réserve est vide : toutes les idées notées ont leur recette. <a href={lien()}>Retour au carnet</a>.
+            </p>
+          )
+        }
       </div>
     </div>
   </section>

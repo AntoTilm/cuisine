@@ -73,5 +73,7 @@ comprend:
 
 assiette:
   - role: legume
-    choix: [salade-concombre-wakame, pak-choi-ail-huitre, concombre-ecrase, epinards-a-la-coreenne]
+    choix: [salade-concombre-wakame, pak-choi-ail-huitre, concombre-ecrase, epinards-a-la-coreenne, aubergines-coreennes]
     defaut: [salade-concombre-wakame]
+  - role: autre
+    choix: [kimchi-maison]

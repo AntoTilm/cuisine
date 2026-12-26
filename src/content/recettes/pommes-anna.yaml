@@ -1,0 +1,59 @@
+titre: Pommes Anna
+cuisine: francaise
+type: accompagnement
+famille: pommes-de-terre
+resume: "Un gâteau de fines rondelles de pommes de terre au beurre clarifié, croustillant dehors et fondant dedans. Pour les rôtis de fête."
+portions:
+  base: 4
+
+ingredients:
+  - items:
+      - { nom: Pommes de terre à chair ferme, qte: 1, unite: kg, note: "Charlotte, de même diamètre", cle: pdt }
+      - { nom: Beurre doux, qte: 100, unite: g, mode: simple, cle: beurre }
+      - { nom: Beurre doux, qte: 150, unite: g, mode: chef, cle: beurrechef, note: "à clarifier" }
+      - { nom: Thym, qte: 3, unite: brin, mode: chef }
+      - { nom: Sel fin }
+      - { nom: Fleur de sel, mode: chef }
+      - { nom: Poivre }
+
+simple:
+  temps: { preparation: 25, cuisson: 65 }
+  etapes:
+    - "Préchauffer le four à 200 °C. Faire fondre {beurre} de beurre à feu doux et l'utiliser sans le dépôt blanc du fond, qui brûlerait."
+    - "Éplucher {pdt} de pommes de terre et les trancher à 2 mm, à la mandoline avec le protège-doigts. Les sécher sans les rincer : l'amidon colle les couches."
+    - "Beurrer largement une poêle de 22 cm qui va au four. Ranger les rondelles en rosace, en les faisant se chevaucher. Beurre au pinceau, sel et poivre entre chaque couche."
+    - texte: "Dorer le dessous 8 min à feu moyen, en tassant à la spatule."
+      minuteur: 480
+    - texte: "Couvrir et enfourner 30 min, puis découvrir et poursuivre 20 à 25 min, jusqu'à ce qu'une lame entre sans résistance."
+      minuteur: [1800, 1380]
+    - "Laisser reposer 5 min, vider l'excédent de beurre en retenant le gâteau avec un couvercle, puis retourner sur une assiette."
+  astuces:
+    - "Au-delà de 6 personnes, faire deux gâteaux : trop épais, le cœur ne cuit pas."
+
+chef:
+  temps: { preparation: 40, cuisson: 70 }
+  etapes:
+    - titre: Clarifier le beurre
+      texte: "Faire fondre {beurrechef} de beurre 10 min à feu très doux, sans remuer. Écumer la mousse, puis verser le beurre jaune en laissant le petit-lait au fond."
+      minuteur: 600
+    - titre: Tailler
+      texte: "Égaliser les pommes de terre en cylindres, puis les trancher à 1,5 mm à la mandoline, avec le protège-doigts. Les éponger, sans les rincer."
+    - titre: Monter
+      texte: "Dans une poêle en fonte ou en cuivre de 20 cm beurrée, serrer une première rosace parfaite : c'est elle qu'on verra. Monter les couches en changeant de sens à chaque fois, avec du beurre, du sel, du poivre et du thym effeuillé."
+    - titre: Colorer
+      texte: "8 à 10 min à feu moyen, jusqu'à ce que les bords blondissent."
+      minuteur: 540
+    - titre: Cuire
+      texte: "Poser un papier beurré au contact et une petite casserole lourde dessus. 30 min au four à 210 °C, puis 20 min à découvert, en pressant à la spatule."
+      minuteur: [1800, 1200]
+    - titre: Démouler
+      texte: "Égoutter le beurre, laisser reposer 5 min et retourner d'un geste sur une planche. Couper en parts au couteau-scie, fleur de sel."
+  astuces:
+    - "Cuit le matin et gardé au frigo, il redevient croustillant en 15 à 20 min au four à 190 °C, sorti de sa poêle."
+    - "Le beurre récupéré, filtré, dore très bien des haricots verts."
+
+sources:
+  - titre: "Pommes Anna, vidéo repérée pour aller plus loin (YouTube)"
+    url: https://www.youtube.com/watch?v=QLHhOaYXiSY
+
+voirAussi: [gratin-dauphinois, pommes-boulangere]

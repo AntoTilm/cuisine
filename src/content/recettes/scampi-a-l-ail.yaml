@@ -66,4 +66,4 @@ assiette:
     choix: [salade-composee, salade-verte, haricots-verts-persillade, legumes-grilles-au-four]
     defaut: [salade-composee]
   - role: autre
-    choix: [pain-a-l-ail]
+    choix: [pain-a-l-ail, focaccia-genovese]

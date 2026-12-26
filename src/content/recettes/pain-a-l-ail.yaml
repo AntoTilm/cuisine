@@ -22,7 +22,7 @@ simple:
     - "Préchauffer le four à 200 °C. Mélanger {beurre} de beurre avec l'ail pressé, le persil haché et du sel."
     - "Inciser la baguette tous les 2 cm sans aller jusqu'au bout, et glisser le beurre dans les entailles."
     - texte: "L'emballer dans du papier alu, 8 min au four, puis ouvrir le papier et laisser 4 min de plus pour qu'elle croustille."
-      minuteur: 720
+      minuteur: [480, 240]
 
 chef:
   temps: { preparation: 15, cuisson: 30 }
@@ -36,6 +36,6 @@ chef:
       texte: "Fendre la baguette en deux dans la longueur et tartiner jusqu'aux bords."
     - titre: Cuire
       texte: "8 min à 200 °C, puis 1 à 2 min sous le gril sans quitter le four des yeux."
-      minuteur: 480
+      minuteur: [480, 90]
 
 voirAussi: [scampi-a-l-ail]

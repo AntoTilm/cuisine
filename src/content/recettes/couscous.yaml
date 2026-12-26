@@ -46,7 +46,7 @@ simple:
   temps: { preparation: 30, cuisson: 75 }
   etapes:
     - texte: "Dans un grand faitout, dorer les cuisses de poulet dans l'huile avec les oignons émincés, 8 min. Ajouter les épices, le concentré et les tomates coupées, remuer 2 min, puis couvrir d'eau, saler et porter à frémissement."
-      minuteur: 600
+      minuteur: [480, 120]
     - texte: "Ajouter les carottes et les navets coupés en gros tronçons et le céleri, et laisser cuire 30 min."
       minuteur: 1800
     - texte: "Ajouter les courgettes en tronçons, les pois chiches et la moitié de la coriandre : encore 20 min."
@@ -66,12 +66,12 @@ chef:
       minuteur: 2700
     - titre: La semoule, première vapeur
       texte: "Mouiller la semoule d'un verre d'eau salée, la rouler entre les mains avec l'huile pour enrober chaque grain, et laisser gonfler 15 min. La mettre dans le haut du couscoussier, sans tasser, et compter 15 min à partir du moment où la vapeur traverse."
-      minuteur: 900
+      minuteur: [900, 900]
     - titre: Les légumes
       texte: "Ajouter dans le bouillon les carottes, les navets et le céleri. 15 min plus tard, les courgettes, le potiron et les pois chiches."
     - titre: Deuxième et troisième vapeur
       texte: "Verser la semoule dans un grand plat, l'arroser d'un verre d'eau froide salée, l'égrainer à la main en écrasant les paquets, laisser reposer 10 min et la remettre à la vapeur 15 min. Recommencer une troisième fois, puis l'égrainer avec le beurre : elle devient légère et chaque grain se sépare."
-      minuteur: 900
+      minuteur: [600, 900]
     - titre: Les merguez et le service
       texte: "Griller les merguez. Dresser la semoule en dôme, les viandes et les légumes autour, le bouillon en soupière, la harissa délayée dans un bol de bouillon, et les raisins secs gonflés dans un peu de bouillon."
   astuces:

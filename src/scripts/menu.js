@@ -1,6 +1,6 @@
 // Page « Menu de la semaine » : tirage de repas complets, gardé dans le navigateur.
 import { lireFavoris, lireMenu, ecrireMenu, ajouterRecette, modePrefere } from './stockage.js';
-import { formaterDuree } from '../lib/quantites.js';
+import { libelleTemps } from '../lib/quantites.js';
 
 const { plats, noms, horsRecette } = JSON.parse(document.getElementById('donnees-menu').textContent);
 const parSlug = new Map(plats.map((p) => [p.slug, p]));
@@ -71,7 +71,7 @@ function carte(r, i) {
   li.append(h);
   const avec = [...p.comprend, ...r.avec.map((s) => noms[s])];
   if (avec.length) li.append(el('p', 'menu-avec', `Avec : ${avec.join(', ')}`));
-  li.append(el('p', 'menu-infos', `${p.nomCuisine}, ${formaterDuree(p.duree)}`));
+  li.append(el('p', 'menu-infos', `${p.nomCuisine}, ${libelleTemps({ preparation: p.duree, attente: p.attente })}`));
 
   const actions = el('div', 'menu-boutons');
   const garder = el('button', 'puce', r.garde ? 'Gardé' : 'Garder');

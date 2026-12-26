@@ -1,0 +1,73 @@
+titre: Pommes dauphine
+cuisine: francaise
+type: accompagnement
+famille: pommes-de-terre
+saison: hiver
+resume: "Moitié purée, moitié pâte à choux : des boules qui gonflent dans l'huile, fines et croustillantes, presque creuses."
+portions:
+  base: 4
+
+ingredients:
+  - groupe: La purée
+    items:
+      - { nom: Pommes de terre à chair farineuse, qte: 500, unite: g, note: "Bintje", cle: pdt }
+      - { nom: Noix de muscade }
+      - { nom: Sel }
+      - { nom: Poivre }
+  - groupe: La pâte à choux
+    items:
+      - { nom: Eau, qte: 12, unite: cl, cle: eau }
+      - { nom: Beurre, qte: 50, unite: g, cle: beurre }
+      - { nom: Farine, qte: 75, unite: g, cle: farine }
+      - { nom: Œuf, qte: 2 }
+  - groupe: La cuisson
+    items:
+      - { nom: Huile de friture, qte: 1, unite: l, rayon: placard }
+
+simple:
+  temps: { preparation: 30, cuisson: 45 }
+  etapes:
+    - texte: "Cuire {pdt} de pommes de terre épluchées et coupées en morceaux, 20 min à l'eau salée. Égoutter, sécher 2 min sur feu doux en remuant, puis passer au presse-purée."
+      minuteur: [1200, 120]
+    - "Porter à ébullition {eau} d'eau, {beurre} de beurre et une pincée de sel. Hors du feu, verser {farine} de farine d'un coup et mélanger vivement."
+    - texte: "Remettre 1 à 2 min sur feu doux, sans cesser de remuer, jusqu'à ce que la pâte se détache de la casserole. Laisser tiédir 5 min, puis incorporer les œufs un par un."
+      minuteur: [90, 300]
+    - "Mélanger la purée et la pâte à choux. Muscade, sel, poivre."
+    - texte: "Chauffer l'huile à 170 °C dans une casserole remplie à la moitié au plus. Y faire glisser des noix de pâte avec deux petites cuillères, par six ou huit : 4 à 5 min, en les retournant, jusqu'à ce qu'elles soient bien dorées."
+      minuteur: 270
+    - "Égoutter, saler et servir aussitôt."
+  astuces:
+    - "Ouvrir la première pour vérifier : si l'intérieur est encore pâteux, baisser un peu l'huile et prolonger d'une minute."
+    - "Une fois frites et refroidies, elles se congèlent. 15 min au four à 190 °C, sans décongeler, les remettent en forme."
+
+chef:
+  temps: { preparation: 45, cuisson: 65, attente: 20 }
+  etapes:
+    - titre: Une purée très sèche
+      texte: "Cuire {pdt} de pommes de terre entières, en robe, 30 min à l'eau salée. Les peler chaudes, les passer au moulin, grille fine, et les dessécher 3 min sur feu doux."
+      minuteur: [1800, 180]
+    - titre: La pâte à choux
+      texte: "Porter à ébullition {eau} d'eau, {beurre} de beurre et le sel. Verser {farine} de farine tamisée hors du feu, puis dessécher 2 min : une pellicule se forme au fond."
+      minuteur: 120
+    - titre: Les œufs
+      texte: "Laisser tomber la vapeur, puis ajouter les œufs battus peu à peu. S'arrêter quand la pâte retombe de la spatule en ruban épais."
+    - titre: Réunir
+      texte: "Mélanger la purée encore tiède et la pâte, à poids égal. Muscade, sel, poivre blanc."
+    - titre: Pocher
+      texte: "À la poche, douille unie de 14 mm, dresser des boules de 3 cm sur des petits carrés de papier cuisson. 20 min au frigo."
+      minuteur: 1200
+    - titre: Frire
+      texte: "Huile à 170 °C. Glisser huit boules avec leur papier et retirer les papiers à la pince dès qu'ils se décollent. 5 min, en les arrosant d'huile, et laisser remonter la température entre deux fournées."
+      minuteur: 300
+    - titre: Servir
+      texte: "Égoutter sur une grille, sel fin, et à table."
+  astuces:
+    - "Avec 50 g de gruyère râpé dans l'appareil, ce sont des pommes Lorette."
+
+sources:
+  - titre: "Pommes dauphine (Meilleur du Chef)"
+    url: https://meilleurduchef.com/fr/recette/pomme-dauphine.html
+  - titre: "Pommes dauphine, vidéo repérée pour aller plus loin (YouTube)"
+    url: https://www.youtube.com/watch?v=ZD4-WRlF58w
+
+voirAussi: [croquettes-pommes-de-terre]

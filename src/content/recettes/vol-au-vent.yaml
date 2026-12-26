@@ -59,7 +59,7 @@ simple:
       minuteur: 300
     - "Couper les champignons en quatre. Les cuire 2 min à couvert sur feu vif avec 2 cm d'eau, le jus du citron et du poivre. Garder le jus."
     - texte: "Dans une grande casserole, faire fondre le beurre, ajouter la farine et cuire 2 min en fouettant. Verser petit à petit le bouillon chaud et le jus des champignons, sans cesser de fouetter, jusqu'à ce que la sauce nappe la cuillère. Garder un peu de bouillon pour la détendre. Laisser cuire 10 min à feu doux."
-      minuteur: 600
+      minuteur: [120, 600]
     - "Ajouter le poulet en morceaux, les boulettes, les champignons et la crème. Réchauffer, puis assaisonner : sel, poivre, muscade."
     - "Chauffer les croûtes 5 min au four à 180 °C et les garnir au dernier moment. Servir avec des frites ou une purée."
   astuces:
@@ -109,7 +109,7 @@ sources:
 
 assiette:
   - role: feculent
-    choix: [frites-maison, friterie, frites-au-four, puree-maison, croquettes-pommes-de-terre, riz-pilaf]
+    choix: [frites-maison, friterie, frites-au-four, puree-maison, croquettes-pommes-de-terre, pommes-dauphine, riz-pilaf]
     defaut: [frites-maison]
   - role: legume
     choix: [salade-composee, salade-verte, petits-pois-a-la-francaise, carottes-glacees]

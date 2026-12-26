@@ -1,0 +1,52 @@
+titre: Aubergines à la coréenne (gaji-namul)
+cuisine: asiatique
+origine: Corée
+type: accompagnement
+famille: legumes
+resume: "Cuites à la vapeur, déchirées à la main, puis assaisonnées au soja et au sésame. Fondantes sans une goutte de friture."
+portions:
+  base: 4
+
+ingredients:
+  - items:
+      - { nom: Aubergine, qte: 3, note: "longues et fines, environ 600 g" }
+      - { nom: Cébette, qte: 2 }
+      - { nom: Ail, qte: 1, unite: gousse }
+      - { nom: Sauce soja claire, qte: 2, unite: cs }
+      - { nom: Sauce de poisson, qte: 1, unite: cc, mode: chef }
+      - { nom: Huile de sésame, qte: 1, unite: cs }
+      - { nom: Graines de sésame, qte: 1, unite: cs }
+      - { nom: Piment coréen en flocons (gochugaru), qte: 1, unite: cc, optionnel: true, rayon: asiatique }
+
+simple:
+  temps: { preparation: 10, cuisson: 10 }
+  etapes:
+    - "Couper les aubergines en quatre dans la longueur, puis en tronçons de 6 cm."
+    - texte: "Les cuire 8 min à la vapeur, sans les empiler : elles doivent s'écraser sous le doigt. Compter 2 min de plus pour de grosses aubergines."
+      minuteur: 480
+    - "Les laisser tiédir, les déchirer en lanières et les presser à peine pour chasser l'eau."
+    - "Mélanger à la main avec la cébette hachée, l'ail râpé, la sauce soja, l'huile et les graines de sésame, et le piment."
+  astuces:
+    - "Bonnes tièdes ou froides, le jour même : le lendemain, elles rendent de l'eau."
+
+chef:
+  temps: { preparation: 15, cuisson: 12 }
+  etapes:
+    - titre: Choisir et tailler
+      texte: "Prendre des aubergines fines, à la peau brillante. Les fendre en quatre sans aller jusqu'à la queue : elles cuisent ainsi à la même vitesse partout."
+    - titre: Vapeur vive
+      texte: "7 à 8 min sur une eau qui bout fort, puis les étaler aussitôt sur un plateau : empilées, elles continuent de cuire et brunissent."
+      minuteur: 450
+    - titre: Déchirer
+      texte: "Effilocher à la main dans le sens des fibres : la sauce accroche mieux que sur une coupe nette. Presser légèrement."
+    - titre: L'assaisonnement
+      texte: "Torréfier les graines 2 min à sec et en écraser la moitié. Mélanger la sauce soja, la sauce de poisson, l'ail râpé, la cébette et le piment."
+      minuteur: 120
+    - titre: Enrober
+      texte: "Mélanger du bout des doigts, puis ajouter l'huile de sésame en dernier. Finir avec les graines entières."
+
+sources:
+  - titre: "Gaji-namul, vidéo repérée pour aller plus loin (YouTube)"
+    url: https://www.youtube.com/watch?v=763VL30t8vg
+
+voirAussi: [epinards-a-la-coreenne, kimchi-maison]

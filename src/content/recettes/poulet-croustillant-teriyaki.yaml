@@ -70,5 +70,7 @@ assiette:
     choix: [riz-blanc, riz-cantonais, nouilles-sautees-soja]
     defaut: [riz-blanc]
   - role: legume
-    choix: [legumes-sautes-wok, pak-choi-ail-huitre, concombre-ecrase, salade-concombre-wakame, epinards-a-la-coreenne]
+    choix: [legumes-sautes-wok, pak-choi-ail-huitre, concombre-ecrase, salade-concombre-wakame, epinards-a-la-coreenne, aubergines-coreennes]
     defaut: [legumes-sautes-wok]
+  - role: autre
+    choix: [kimchi-maison]

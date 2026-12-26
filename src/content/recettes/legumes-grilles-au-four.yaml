@@ -36,7 +36,7 @@ simple:
     - "Couper les légumes en morceaux de taille similaire : les carottes en rondelles fines (elles cuisent plus lentement), les échalotes en deux, les poivrons et la courgette en gros dés, les champignons en deux. Laisser les tomates cerises entières."
     - "Mélanger les légumes sur une plaque avec l'huile d'olive, les herbes, le sel et le poivre, en une seule couche."
     - texte: "Enfourner 35 à 40 min en remuant à mi-cuisson."
-      minuteur: 2100
+      minuteur: [1140, 1140]
 
 chef:
   temps: { preparation: 25, cuisson: 40 }

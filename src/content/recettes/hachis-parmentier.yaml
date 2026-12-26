@@ -38,7 +38,7 @@ simple:
     - texte: "Cuire les pommes de terre épluchées à l'eau salée, 20 à 25 min."
       minuteur: 1350
     - texte: "Pendant ce temps, faire revenir les oignons hachés dans l'huile 5 min, ajouter l'ail et la viande et la faire dorer 8 min en l'émiettant. Ajouter le concentré de tomate, le thym, sel et poivre, puis le persil hors du feu."
-      minuteur: 780
+      minuteur: [300, 480]
     - "Préchauffer le four à 200 °C. Écraser les pommes de terre avec {beurre} de beurre et {lait} de lait chaud, muscade, sel et poivre."
     - texte: "Étaler la viande dans un plat, couvrir de purée, rayer le dessus à la fourchette, parsemer de fromage et enfourner 20 à 25 min, jusqu'à ce que le dessus soit doré."
       minuteur: 1350
@@ -55,7 +55,7 @@ chef:
       texte: "Cuire les pommes de terre en robe, les peler chaudes, les passer au moulin à légumes et les monter avec {beurre} de beurre froid puis {lait} de lait chaud. Muscade, sel, poivre."
     - titre: Gratiner
       texte: "Préchauffer le four à 200 °C. Viande au fond du plat, purée lissée par-dessus, fromage et chapelure, quelques noisettes de beurre. Enfourner 25 min, puis 2 min sous le gril."
-      minuteur: 1500
+      minuteur: [1500, 120]
   astuces:
     - "C'est le meilleur usage des restes de pot-au-feu ou de bœuf bourguignon."
 

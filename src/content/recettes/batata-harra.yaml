@@ -25,7 +25,7 @@ simple:
   etapes:
     - "Préchauffer le four à 220 °C. Éplucher les pommes de terre et les couper en cubes de 2 cm."
     - texte: "Les mélanger avec {3 cs} d'huile, le paprika et le sel, les étaler sur une plaque et rôtir 30 à 35 min en remuant à mi-cuisson."
-      minuteur: 1950
+      minuteur: [960, 960]
     - "Dans une poêle, faire revenir l'ail haché 30 s dans le reste d'huile, ajouter la coriandre hachée et le piment. Y verser les pommes de terre, arroser du jus de citron et mélanger."
 
 chef:
@@ -33,7 +33,7 @@ chef:
   etapes:
     - titre: Précuire
       texte: "Couper les pommes de terre en cubes de 2 cm, les rincer, puis les plonger 5 min dans l'eau bouillante salée. Égoutter et laisser sécher 10 min sur une grille."
-      minuteur: 300
+      minuteur: [300, 600]
     - titre: Frire
       texte: "Frire les cubes à 180 °C, 5 à 6 min, jusqu'à ce qu'ils soient très dorés et croustillants. Égoutter et saler."
       minuteur: 330

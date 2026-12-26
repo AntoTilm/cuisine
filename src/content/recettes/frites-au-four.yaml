@@ -24,7 +24,7 @@ simple:
     - "Préchauffer le four à 220 °C, chaleur tournante."
     - "Mélanger les frites avec l'huile et le paprika dans un saladier, puis les étaler en une seule couche sur une plaque couverte de papier cuisson, sans qu'elles se touchent."
     - texte: "Cuire 30 à 35 min en les retournant à mi-cuisson, jusqu'à ce qu'elles soient dorées. Saler à la sortie du four."
-      minuteur: 2000
+      minuteur: [960, 960]
 
 chef:
   temps: { preparation: 20, cuisson: 45 }

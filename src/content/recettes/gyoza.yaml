@@ -56,7 +56,7 @@ simple:
     - texte: "À feu moyen, 1 c. à soupe d'huile dans une poêle avec couvercle. Y ranger 12 gyozas et les laisser dorer dessous sans les bouger, 2 à 3 min."
       minuteur: 150
     - texte: "Verser 150 ml d'eau et couvrir aussitôt : 5 à 6 min, jusqu'à ce que l'eau soit évaporée. Ajouter 1 c. à café d'huile de sésame et laisser rissoler 1 min à découvert. Recommencer avec les 12 suivants."
-      minuteur: 330
+      minuteur: [330, 60]
     - "Mélanger les ingrédients de la sauce et servir à côté."
 
 chef:
@@ -73,7 +73,7 @@ chef:
       texte: "Une c. à café de farce au centre. Mouiller le bord de la moitié inférieure, rabattre l'autre moitié et pincer au milieu. Plisser la partie supérieure droite vers le centre en appuyant chaque pli du pouce, puis la partie gauche. Poser le gyoza sur la planche pour lui donner sa forme de lingot."
     - titre: La cuisson, en deux fois
       texte: "Tout à feu moyen. Une c. à soupe d'huile, 12 gyozas : les laisser dorer dessous sans les retourner. Verser 150 ml d'eau et couvrir aussitôt, 5 à 6 min. Quand l'eau est évaporée, 1 c. à café d'huile de sésame et 1 min de rissolage à découvert, sans remuer."
-      minuteur: 480
+      minuteur: [330, 60]
     - titre: La sauce
       texte: "Mélanger {sojasauce} de sauce soja, le vinaigre de riz et l'huile de sésame."
   astuces:

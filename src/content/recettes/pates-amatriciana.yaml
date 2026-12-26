@@ -66,3 +66,6 @@ voirAussi: [pates-carbonara, pates-cacio-e-pepe]
 assiette:
   - role: legume
     choix: [salade-roquette-parmesan, salade-composee, salade-verte]
+  - role: autre
+    titre: Pour saucer
+    choix: [focaccia-genovese, pain-a-l-ail]

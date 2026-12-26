@@ -46,7 +46,7 @@ chef:
       texte: "Préchauffer le four à 170 °C. Tailler {pdt} de pommes de terre à la mandoline, 2 à 3 mm, sans les rincer. Alterner avec les oignons et les lardons, poivrer, et ranger la dernière couche en écailles. Verser le fond chaud à hauteur."
     - titre: La cuisson
       texte: "Papier cuisson au contact, 40 min au four. Retirer le papier, badigeonner du reste de beurre fondu et poursuivre 40 min, en tassant à la spatule à mi-chemin."
-      minuteur: 4800
+      minuteur: [2400, 2400]
   astuces:
     - "Pour un gigot, le poser sur une grille au-dessus du plat : son jus tombe dans les pommes de terre."
 

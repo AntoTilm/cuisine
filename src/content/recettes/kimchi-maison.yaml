@@ -1,0 +1,77 @@
+titre: Kimchi maison
+cuisine: asiatique
+origine: Corée
+type: accompagnement
+famille: a-cote
+resume: "Du chou chinois salé, pimenté et fermenté deux jours. Une cuillère à côté d'un riz, d'un ramen ou d'un saumon."
+portions:
+  base: 12
+
+ingredients:
+  - groupe: Le chou
+    items:
+      - { nom: Chou chinois, qte: 1.2, unite: kg, note: "un gros ou deux petits", cle: chou }
+      - { nom: Gros sel, qte: 60, unite: g, cle: sel }
+  - groupe: La pâte de piment
+    items:
+      - { nom: Piment coréen en flocons (gochugaru), qte: 40, unite: g, note: "moitié moins pour un kimchi doux", rayon: asiatique }
+      - { nom: Ail, qte: 6, unite: gousse }
+      - { nom: Gingembre frais, qte: 2, unite: cm }
+      - { nom: Sauce de poisson, qte: 3, unite: cs }
+      - { nom: Sucre, qte: 1, unite: cs }
+      - { nom: Farine de riz gluant, qte: 1, unite: cs, mode: chef, rayon: asiatique }
+      - { nom: Poire, qte: 0.5, mode: chef, note: "nashi si possible" }
+  - groupe: Les légumes
+    items:
+      - { nom: Radis blanc (daikon), qte: 200, unite: g }
+      - { nom: Carotte, qte: 1 }
+      - { nom: Cébette, qte: 5 }
+
+simple:
+  temps: { preparation: 40, attente: 3030 }
+  etapes:
+    - texte: "Couper {chou} de chou en morceaux de 4 cm et les laver. Les masser avec {sel} de gros sel et laisser dégorger 2 h, en les retournant toutes les 30 min : les côtes doivent plier sans casser."
+      minuteur: 7200
+    - texte: "Rincer trois fois à l'eau froide, goûter (salé, sans excès) et laisser égoutter 30 min en pressant."
+      minuteur: 1800
+    - "Mixer l'ail, le gingembre, la sauce de poisson et le sucre avec {3 cs} d'eau, puis ajouter le piment."
+    - "Avec des gants, mélanger le chou, le radis et la carotte en bâtonnets, les cébettes en tronçons et la pâte de piment."
+    - "Tasser dans un bocal très propre, sans poche d'air, en laissant 5 cm libres : ça gonfle. Fermer sans serrer et poser sur une assiette."
+    - "Laisser 1 à 2 jours à 20 °C environ. Chaque jour, appuyer avec une cuillère propre : le gaz sort et les légumes restent sous leur jus. Quand l'odeur devient aigre et que des bulles montent, mettre au frigo."
+  astuces:
+    - "Si le jus ne couvre pas les légumes le lendemain, compléter avec de l'eau salée : une demi-cuillère à café de sel pour 12 cl."
+    - "Au frigo, à 5 °C au plus. L'université d'État de l'Oregon le conseille dans la semaine ; plus vieux et plus acide, il passe bien dans un riz sauté."
+    - "Moisissure, odeur de pourri ou texture visqueuse : tout jeter."
+
+chef:
+  temps: { preparation: 70, cuisson: 5, attente: 3090 }
+  etapes:
+    - titre: Saler les quartiers
+      texte: "Fendre {chou} de chou en quartiers par la base, sans détacher les feuilles. Mouiller et glisser {sel} de gros sel entre les feuilles, surtout sur les côtes. 2 h, en retournant toutes les 30 min."
+      minuteur: 7200
+    - titre: Rincer
+      texte: "Trois rinçages à l'eau froide, puis 1 h dans une passoire, côté coupé vers le bas."
+      minuteur: 3600
+    - titre: La bouillie de riz
+      texte: "Cuire la farine de riz gluant 3 min dans {12 cl} d'eau en remuant, jusqu'à ce qu'elle épaississe. Refroidie, elle fait tenir le piment aux feuilles et nourrit la fermentation."
+      minuteur: 180
+    - titre: La pâte
+      texte: "Mixer la poire, l'ail, le gingembre, la sauce de poisson et le sucre. Ajouter la bouillie et le piment, attendre 15 min, puis mélanger avec le radis et la carotte en julienne et les cébettes."
+      minuteur: 900
+    - titre: Farcir
+      texte: "Avec des gants, étaler la pâte sur chaque feuille, replier le quartier sur lui-même et le tasser dans le bocal, 5 cm sous le bord. Couvrir d'une feuille extérieure."
+    - titre: Fermenter
+      texte: "1 à 2 jours à 20 °C environ, couvercle peu serré, en appuyant une fois par jour pour garder les légumes sous le jus. Puis au frigo : après trois ou quatre jours, les goûts sont fondus."
+  astuces:
+    - "Au frigo, à 5 °C au plus, toujours avec une cuillère propre."
+    - "Moisissure, odeur de pourri ou texture visqueuse : tout jeter."
+
+sources:
+  - titre: "Kimchi basics (Oregon State University, en anglais)"
+    url: https://extension.oregonstate.edu/food/preservation/kimchi-basics
+  - titre: "Homemade kimchi, a guide to safe fermentation (University of Georgia, en anglais)"
+    url: https://fieldreport.caes.uga.edu/publications/C1362/homemade-kimchi-a-science-based-guide-to-safe-fermentation/
+  - titre: "Kimchi, vidéo repérée pour aller plus loin (YouTube)"
+    url: https://www.youtube.com/watch?v=aXhJcdXPyYI
+
+voirAussi: [riz-saute-poulet-ananas, epinards-a-la-coreenne]

@@ -39,15 +39,15 @@ chef:
   etapes:
     - titre: Braiser les chicons
       texte: "Retirer le cône amer. Dorer les chicons dans {beurrechicons} de beurre avec le sucre, puis les braiser 35 min à couvert, à feu très doux, sous un papier cuisson. Les laisser égoutter debout dans une passoire au moins 15 min, puis les presser délicatement dans un essuie."
-      minuteur: 2100
+      minuteur: [2100, 900]
     - titre: La béchamel
       texte: "Cuire {beurresauce} de beurre et {farine} de farine 2 min sans coloration. Verser {lait} de lait froid d'un coup en fouettant, porter à ébullition et cuire 5 min à feu doux : la farine perd son goût de cru. Hors du feu, ajouter le jaune d'œuf, les deux tiers du fromage, la muscade, le sel et le poivre."
-      minuteur: 300
+      minuteur: [120, 300]
     - titre: Monter
       texte: "Préchauffer le four à 200 °C. Rouler les chicons bien secs dans le jambon, les ranger serrés dans un plat beurré, napper de sauce et parsemer du reste de fromage."
     - titre: Gratiner
       texte: "Enfourner 25 min, puis 2 à 3 min sous le gril pour une croûte bien dorée. Laisser reposer 5 min avant de servir."
-      minuteur: 1500
+      minuteur: [1500, 150, 300]
   astuces:
     - "Le jaune d'œuf dans la béchamel donne une sauce plus riche qui gratine mieux."
 

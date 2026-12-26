@@ -30,7 +30,7 @@ simple:
   temps: { preparation: 40, cuisson: 35, attente: 120 }
   etapes:
     - texte: "Cuire les pommes de terre épluchées à l'eau salée, 20 min. Égoutter, puis les sécher 2 min sur feu doux en remuant."
-      minuteur: 1200
+      minuteur: [1200, 120]
     - texte: "Les passer au presse-purée. Hors du feu, incorporer {beurre} de beurre, les jaunes, la muscade, du sel et du poivre. Étaler dans un plat et laisser refroidir complètement au frigo, 2 h."
       minuteur: 7200
     - "Former des boudins de 2 cm de diamètre et les couper en tronçons de 5 cm. Les passer dans la farine, l'œuf battu, puis la chapelure."

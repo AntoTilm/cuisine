@@ -24,7 +24,7 @@ simple:
   etapes:
     - "Émincer l'oignon, tailler les carottes en fins bâtonnets, les poivrons en lanières et les champignons en lamelles."
     - texte: "Dans un wok ou une grande poêle très chaude avec l'huile, sauter l'oignon et les carottes 4 min, puis les poivrons et les champignons 4 min."
-      minuteur: 480
+      minuteur: [240, 240]
     - "Saler, poivrer, ajouter un filet de sauce soja et servir aussitôt."
 
 chef:

@@ -23,7 +23,7 @@ simple:
       minuteur: 420
     - "Égoutter et passer sous l'eau froide pour garder la couleur."
     - texte: "Faire mousser le beurre dans une poêle, ajouter les haricots et les rouler 2 min. Finir avec l'ail et le persil hachés, 1 min, puis poivrer."
-      minuteur: 180
+      minuteur: [120, 60]
   astuces:
     - "Avec des haricots surgelés, sauter l'étape de l'eau froide : 5 min de cuisson, puis la poêle."
 

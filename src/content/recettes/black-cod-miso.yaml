@@ -31,7 +31,7 @@ simple:
       minuteur: 86400
     - "Lancer la cuisson du riz. Préchauffer le four à 200 °C. Essuyer l'excédent de marinade avec les doigts (sans rincer)."
     - texte: "Saisir les pavés côté peau 2 min dans une poêle légèrement huilée, puis glisser au four 10 min, jusqu'à ce que le dessus caramélise."
-      minuteur: 600
+      minuteur: [120, 600]
     - "Servir avec le riz, la cébette ciselée et le gingembre mariné."
 
 chef:
@@ -46,7 +46,7 @@ chef:
       texte: "Lancer la cuisson du riz. Préchauffer le four à 200 °C, grill en haut. Essuyer la marinade à la main (une fine pellicule doit rester). Saisir côté peau 2 min dans une poêle allant au four, juste huilée."
       minuteur: 120
     - texte: "Enfourner 10 à 12 min. Finir 1 à 2 min sous le gril pour des bords presque noirs. Surveiller : le sucre brûle vite."
-      minuteur: 660
+      minuteur: [660, 90]
     - titre: Le dressage
       texte: "Dresser avec une boule de riz, quelques lamelles de gingembre mariné, la cébette et un peu de sésame. Un trait de marinade réchauffée en sauce, si on veut."
   astuces:
@@ -65,5 +65,5 @@ comprend:
 
 assiette:
   - role: legume
-    choix: [salade-concombre-wakame, pak-choi-ail-huitre, concombre-ecrase, epinards-a-la-coreenne]
+    choix: [salade-concombre-wakame, pak-choi-ail-huitre, concombre-ecrase, epinards-a-la-coreenne, aubergines-coreennes]
     defaut: [salade-concombre-wakame]

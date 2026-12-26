@@ -43,7 +43,7 @@ chef:
       minuteur: 600
     - titre: Rôtir
       texte: "Enrober les pommes de terre une à une, bien espacées. 60 min, en les retournant toutes les 20 min. Ajouter l'ail et le romarin pour les 20 dernières minutes."
-      minuteur: 3600
+      minuteur: [1200, 1200, 1200]
     - titre: Servir
       texte: "Égoutter sur du papier, fleur de sel, et à table sans attendre."
   astuces:

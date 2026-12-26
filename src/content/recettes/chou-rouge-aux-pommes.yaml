@@ -30,9 +30,9 @@ simple:
   etapes:
     - "Retirer les premières feuilles et le trognon du chou, puis l'émincer finement. Émincer l'oignon."
     - texte: "Faire suer l'oignon au beurre 5 min dans une cocotte. Ajouter le chou et le laisser tomber 5 min."
-      minuteur: 600
+      minuteur: [300, 300]
     - texte: "Ajouter les pommes en morceaux, le vinaigre, la cassonade, les épices, l'eau, du sel et du poivre. Couvrir et cuire 1 h 30 à feu doux, en remuant à mi-cuisson."
-      minuteur: 5400
+      minuteur: [2700, 2700]
   astuces:
     - "Le vinaigre dès le début fixe la couleur : sans acide, le chou vire au bleu."
 

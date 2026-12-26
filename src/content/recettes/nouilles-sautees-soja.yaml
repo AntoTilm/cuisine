@@ -33,14 +33,14 @@ simple:
     - texte: "Dans une grande poêle très chaude, étaler les nouilles dans un peu d'huile et les laisser croustiller 5 min. Retourner et dorer l'autre côté."
       minuteur: 300
     - texte: "Ajouter le blanc des cébettes et la sauce, démêler et sauter 2 min. Finir avec les germes et le vert, 1 min de plus."
-      minuteur: 120
+      minuteur: [120, 60]
 
 chef:
   temps: { preparation: 15, cuisson: 20 }
   etapes:
     - titre: Sécher les nouilles
       texte: "Les blanchir 1 min, les rincer à l'eau glacée, puis les étaler 10 min sur un torchon : humides, elles collent au wok."
-      minuteur: 600
+      minuteur: [60, 600]
     - titre: Croustiller
       texte: "Wok fumant, 1 c. à soupe d'huile, les nouilles en couche fine. Ne pas bouger 5 min, retourner la galette, un peu d'huile sur le bord, et dorer l'autre face. Réserver."
       minuteur: 300

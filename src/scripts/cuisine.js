@@ -6,7 +6,7 @@ if (article && boite) {
   const $ = (s) => boite.querySelector(s);
   const texte = $('[data-c-texte]');
   const compteur = $('[data-c-compteur]');
-  const minuteur = $('[data-c-minuteur]');
+  const minuteurs = $('[data-c-minuteurs]');
   const alerte = $('[data-c-alerte]');
   const encours = $('[data-c-encours]');
   const precedent = $('[data-c-precedent]');
@@ -17,7 +17,7 @@ if (article && boite) {
   let suivi = null;
   let verrou = null;
 
-  const bouton = (e) => e?.querySelector('button.minuteur');
+  const boutons = (e) => [...(e?.querySelectorAll('button.minuteur') ?? [])];
 
   function montrer(n) {
     i = Math.max(0, Math.min(n, etapes.length - 1));
@@ -31,18 +31,40 @@ if (article && boite) {
     precedent.disabled = i === 0;
     suivant.textContent = i === etapes.length - 1 ? 'Terminé' : 'Suivant';
     $('.cuisine-corps').scrollTop = 0;
+    copierMinuteurs();
     suivre();
   }
 
   // Les boutons d'ici pilotent les vrais minuteurs de la page : ils continuent quand on change d'étape.
+  function copierMinuteurs() {
+    minuteurs.replaceChildren(
+      ...boutons(etapes[i]).flatMap((b, k) => {
+        const copie = document.createElement('button');
+        copie.type = 'button';
+        copie.className = 'minuteur';
+        copie.addEventListener('click', () => {
+          b.click();
+          suivre();
+        });
+        if (!k) return [copie];
+        const puis = document.createElement('span');
+        puis.className = 'puis';
+        puis.textContent = 'puis';
+        return [puis, copie];
+      }),
+    );
+    minuteurs.hidden = !minuteurs.children.length;
+  }
+
   function suivre() {
-    const b = bouton(etapes[i]);
-    minuteur.hidden = !b;
-    if (b) {
-      minuteur.textContent = b.textContent.trim();
-      minuteur.dataset.etat = b.dataset.etat;
-    }
-    const actifs = etapes.map((e, n) => ({ b: bouton(e), n })).filter((x) => x.n !== i && ['marche', 'fini'].includes(x.b?.dataset.etat));
+    const copies = minuteurs.querySelectorAll('button');
+    boutons(etapes[i]).forEach((b, k) => {
+      const t = b.textContent.trim();
+      if (copies[k].textContent !== t) copies[k].textContent = t;
+      copies[k].dataset.etat = b.dataset.etat;
+      copies[k].setAttribute('aria-label', b.getAttribute('aria-label'));
+    });
+    const actifs = etapes.flatMap((e, n) => boutons(e).map((b) => ({ b, n }))).filter((x) => x.n !== i && ['marche', 'fini'].includes(x.b.dataset.etat));
     while (encours.children.length > actifs.length) encours.lastElementChild.remove();
     actifs.forEach((x, k) => {
       const li = encours.children[k] || encours.appendChild(document.createElement('button'));
@@ -106,10 +128,6 @@ if (article && boite) {
   $('[data-c-fermer]').addEventListener('click', () => boite.close());
   suivant.addEventListener('click', avancer);
   precedent.addEventListener('click', reculer);
-  minuteur.addEventListener('click', () => {
-    bouton(etapes[i])?.click();
-    suivre();
-  });
   encours.addEventListener('click', (ev) => {
     const b = ev.target.closest('button');
     if (b) montrer(Number(b.dataset.n));

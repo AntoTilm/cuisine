@@ -62,7 +62,7 @@ chef:
       minuteur: 240
     - titre: Première fournée
       texte: "{1 cs} d'huile, un peu d'ail, la carotte et une pincée de sel : 30 s. Ajouter les deux champignons, 2 min. Verser {0.5 cc} d'alcool de riz sur les bords du wok, remuer et réserver."
-      minuteur: 150
+      minuteur: [30, 120]
     - titre: Deuxième fournée
       texte: "{1 cs} d'huile, un peu d'ail, l'oignon, le blanc d'oignon nouveau, le poivron, le céleri, le chou et une pincée de sel : 2 min. {0.5 cc} d'alcool de riz sur les bords, remuer et réserver. Sauter en plusieurs fois garde le wok très chaud."
       minuteur: 120

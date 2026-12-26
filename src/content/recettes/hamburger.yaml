@@ -69,7 +69,7 @@ assiette:
     choix: [frites-maison, frites-au-four, friterie, potatoes-au-four, pommes-de-terre-hasselback, mac-and-cheese]
     defaut: [frites-maison]
   - role: legume
-    choix: [coleslaw, mais-grille, salade-composee]
+    choix: [coleslaw, mais-grille, onion-rings, salade-composee]
   - role: sauce
     choix: [mayonnaise]
   - role: autre

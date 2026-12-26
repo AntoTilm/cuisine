@@ -30,7 +30,7 @@ simple:
     - "Couper l'aubergine, les courgettes et les tomates en rondelles de 5 mm."
     - "Les ranger debout, en alternant et en serrant bien. Sel, poivre, herbes et le reste de l'huile."
     - texte: "Enfourner 1 h, en couvrant de papier cuisson la première demi-heure."
-      minuteur: 3600
+      minuteur: [1800, 1800]
 
 chef:
   temps: { preparation: 40, cuisson: 125, attente: 30 }
@@ -45,7 +45,7 @@ chef:
       texte: "Ranger les rondelles debout, très serrées : elles réduisent beaucoup. Badigeonner d'huile au pinceau, thym, poivre."
     - titre: Confire
       texte: "40 min à 150 °C sous un papier cuisson, puis 60 min à découvert, jusqu'à ce que les bords soient caramélisés."
-      minuteur: 6000
+      minuteur: [2400, 3600]
     - titre: Finir
       texte: "Servir tiède, avec du basilic déchiré et un filet d'huile crue."
   astuces:

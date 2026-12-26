@@ -42,7 +42,7 @@ simple:
   etapes:
     - "Saler la viande et la fariner légèrement. La dorer dans l'huile dans une grande cocotte, en plusieurs fois pour qu'elle colore au lieu de bouillir. Réserver."
     - texte: "Dans la même cocotte, faire revenir les lardons 5 min, puis l'oignon, les carottes et l'ail 5 min. Ajouter le concentré de tomate et remuer 1 min."
-      minuteur: 600
+      minuteur: [300, 300]
     - texte: "Verser {vin} de vin en grattant les sucs, porter à ébullition et réduire 10 min. Remettre la viande, ajouter {fond} de fond, le thym, le laurier, poivrer."
       minuteur: 600
     - texte: "Couvrir et laisser mijoter 3 h à feu très doux (ou au four à 160 °C), jusqu'à ce que la viande se défasse à la fourchette."
@@ -85,7 +85,7 @@ sources:
 
 assiette:
   - role: feculent
-    choix: [puree-maison, tagliatelles-au-beurre, pommes-grenaille, gratin-dauphinois, polenta-cremeuse, frites-maison, pommes-de-terre-hasselback]
+    choix: [puree-maison, tagliatelles-au-beurre, pommes-grenaille, gratin-dauphinois, polenta-cremeuse, frites-maison, pommes-de-terre-hasselback, pommes-dauphine]
     defaut: [puree-maison]
   - role: legume
     choix: [carottes-glacees, haricots-verts-persillade, salade-verte, salade-composee, puree-de-celeri]

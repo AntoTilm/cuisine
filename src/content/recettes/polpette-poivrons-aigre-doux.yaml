@@ -49,7 +49,7 @@ simple:
     - texte: "Chauffer un filet d'huile dans la poêle et dorer les boulettes à feu doux sur toutes les faces, en les faisant rouler, 10 à 12 min. Les réserver sur une assiette."
       minuteur: 660
     - texte: "Dans la même poêle, faire revenir l'oignon 5 min (un peu d'huile seulement si nécessaire). Ajouter les poivrons, mélanger et laisser revenir 2 ou 3 min."
-      minuteur: 300
+      minuteur: [300, 150]
     - texte: "Baisser le feu, couvrir et cuire 25 min à feu doux, jusqu'à ce que les poivrons soient tendres."
       minuteur: 1500
     - texte: "Retirer le couvercle, ajouter les tomates cerises et une pincée de sel. Cuire encore 10 min."
@@ -76,7 +76,7 @@ chef:
       minuteur: 1800
     - titre: Les poivrons pelés
       texte: "Pendant le repos, mettre les poivrons entiers sous le gril du four, sur la plaque haute, 20 à 25 min en les retournant, jusqu'à ce que la peau soit cloquée et noircie par endroits. Les enfermer 10 min dans un saladier couvert, puis les peler, les épépiner et les couper en lanières."
-      minuteur: 1200
+      minuteur: [1200, 600]
     - titre: Les pignons
       texte: "Torréfier les pignons à sec dans la grande poêle, en remuant sans cesse, jusqu'à ce qu'ils soient blonds. Les réserver."
     - titre: Les polpette
@@ -84,10 +84,10 @@ chef:
       minuteur: 660
     - titre: La base
       texte: "Dans la même poêle, faire fondre l'oignon émincé avec le thym 5 min, en grattant les sucs des boulettes. Ajouter les lanières de poivron et les tomates cerises coupées en deux, saler, et cuire 8 à 10 min, jusqu'à ce que les tomates s'affaissent."
-      minuteur: 540
+      minuteur: [300, 540]
     - titre: L'aigre-doux
       texte: "Écarter les légumes pour dégager le centre de la poêle, y verser {miel} de miel et le laisser mousser et blondir 1 min. Déglacer avec {vinaigre} de vinaigre, puis mélanger le tout en laissant réduire 1 min à feu vif."
-      minuteur: 120
+      minuteur: [60, 60]
     - titre: Mijoter
       texte: "Remettre les boulettes et les olives, couvrir et mijoter 10 min à feu doux. La sauce doit napper les boulettes d'un voile brillant : si elle attache, ajouter quelques cuillères d'eau. Goûter et rééquilibrer avec une goutte de vinaigre ou une pointe de miel."
       minuteur: 600
@@ -114,7 +114,7 @@ voirAussi: [salsiccia-e-patate]
 
 assiette:
   - role: feculent
-    choix: [pain, patate-al-forno, polenta-cremeuse, spaghetti-aglio-olio]
+    choix: [pain, focaccia-genovese, patate-al-forno, polenta-cremeuse, spaghetti-aglio-olio]
     defaut: [pain]
   - role: legume
     choix: [salade-roquette-parmesan, broccoli-ripassati, salade-verte]

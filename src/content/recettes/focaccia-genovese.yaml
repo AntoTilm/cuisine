@@ -1,0 +1,72 @@
+titre: Focaccia genovese
+cuisine: italienne
+origine: Gênes
+type: accompagnement
+famille: pains
+resume: "Un pain plat à l'huile d'olive, creusé du bout des doigts et arrosé d'une saumure. Pour saucer les plats italiens."
+portions:
+  base: 8
+
+ingredients:
+  - groupe: La pâte
+    items:
+      - { nom: Farine T55 ou tipo 0, qte: 500, unite: g, cle: farine }
+      - { nom: Eau tiède, qte: 320, unite: ml, cle: eau }
+      - { nom: Levure de boulanger sèche, qte: 7, unite: g, mode: simple }
+      - { nom: Levure de boulanger sèche, qte: 2, unite: g, mode: chef }
+      - { nom: Huile d'olive, qte: 3, unite: cs, note: "vierge extra", cle: huile }
+      - { nom: Miel, qte: 1, unite: cc }
+      - { nom: Sel fin, qte: 10, unite: g }
+  - groupe: La saumure
+    items:
+      - { nom: Eau tiède, qte: 100, unite: ml, cle: eausaumure }
+      - { nom: Huile d'olive, qte: 4, unite: cs, cle: huilesaumure }
+      - { nom: Sel fin, qte: 1, unite: cc, cle: selsaumure }
+      - { nom: Gros sel }
+
+simple:
+  temps: { preparation: 25, cuisson: 20, attente: 150 }
+  etapes:
+    - texte: "Délayer la levure et le miel dans {eau} d'eau tiède. Ajouter {farine} de farine, puis le sel et {huile} d'huile, et pétrir 8 min : la pâte reste souple et un peu collante."
+      minuteur: 480
+    - texte: "Couvrir et laisser doubler de volume, 1 h 30 dans un endroit tiède."
+      minuteur: 5400
+    - texte: "Poser la pâte sur une plaque à rebord bien huilée et l'étaler du bout des doigts. Attendre 15 min qu'elle se détende, puis l'étaler jusqu'aux bords."
+      minuteur: 900
+    - texte: "Battre {eausaumure} d'eau, {huilesaumure} d'huile et {selsaumure} de sel. Enfoncer les doigts dans la pâte, presque jusqu'à la plaque, et verser la saumure dans les creux. Laisser lever 45 min."
+      minuteur: 2700
+    - texte: "Parsemer d'un peu de gros sel et cuire 18 à 22 min au four préchauffé à 220 °C, jusqu'à ce qu'elle soit dorée. Un filet d'huile dès la sortie, puis tiédir sur une grille."
+      minuteur: 1200
+  astuces:
+    - "La saumure paraît trop abondante : elle s'évapore en cuisant et garde les creux moelleux."
+    - "Ces quantités remplissent une plaque de 30 × 40 cm. Pour 4, prendre un plat de 20 × 30 cm."
+
+chef:
+  temps: { preparation: 40, cuisson: 17, attente: 1500 }
+  etapes:
+    - titre: La pâte, la veille
+      texte: "Dissoudre la levure et le miel dans {eau} d'eau à température ambiante. Mélanger avec {farine} de farine, attendre 30 min, puis ajouter le sel et {huile} d'huile."
+      minuteur: 1800
+    - titre: Les rabats
+      texte: "Replier la pâte sur elle-même, quatre fois, puis recommencer deux fois à 20 min d'intervalle. Couvrir et mettre 18 à 20 h au frigo."
+    - titre: Étaler en deux temps
+      texte: "Sortir la pâte 2 h à l'avance. La retourner sur la plaque huilée sans la dégazer, l'étirer aux trois quarts, attendre 30 min et finir jusqu'aux bords."
+      minuteur: [7200, 1800]
+    - titre: Les creux
+      texte: "Fariner à peine le dessus et enfoncer les doigts à plat, d'un bout à l'autre. Émulsionner {eausaumure} d'eau, {huilesaumure} d'huile et {selsaumure} de sel, verser et laisser lever 1 h 10."
+      minuteur: 4200
+    - titre: Cuire
+      texte: "Parsemer de gros sel. Cuire 16 à 18 min à 230 °C, chaleur statique, avec un petit récipient d'eau bouillante en bas du four : le dessus et le dessous doivent être dorés."
+      minuteur: 1020
+    - titre: À la sortie
+      texte: "Badigeonner d'huile crue, attendre 5 min, puis poser la focaccia sur une grille : le dessous reste croustillant."
+  astuces:
+    - "À Gênes, elle se mange aussi au petit déjeuner, trempée dans le café au lait."
+
+sources:
+  - titre: "Focaccia genovese, la ricetta e il metodo (Dissapore, en italien)"
+    url: https://www.dissapore.com/ricette/focaccia-genovese-la-ricetta-perfetta/
+  - titre: "Focaccia genovese, vidéo repérée pour aller plus loin (YouTube)"
+    url: https://www.youtube.com/watch?v=UX6K-Z67vI4
+
+voirAussi: [pizza-maison, pain-a-l-ail]

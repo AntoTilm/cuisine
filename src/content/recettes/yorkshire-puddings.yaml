@@ -37,7 +37,7 @@ chef:
       texte: "Poser le moule sur le feu ou une plaque chaude pour garder la graisse brûlante, et remplir à moitié avec la pâte sortie du frigo. Elle doit grésiller."
     - titre: Cuire en deux temps
       texte: "15 min à 230 °C, puis 10 min à 190 °C pour sécher l'intérieur, sans ouvrir la porte."
-      minuteur: 1500
+      minuteur: [900, 600]
   astuces:
     - "La réussite tient à l'écart de température : pâte froide, graisse brûlante."
 

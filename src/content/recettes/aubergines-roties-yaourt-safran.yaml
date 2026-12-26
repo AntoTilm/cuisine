@@ -48,7 +48,7 @@ chef:
     - titre: Les aubergines
       texte: "Four à 230 °C chaleur tournante. Couper les aubergines en rondelles de 2 cm ou en longs quartiers. Les quadriller légèrement au couteau, les badigeonner généreusement d'huile, saler et poivrer."
     - texte: "Rôtir sur deux plaques sans les superposer, 35 à 40 min, en les retournant à mi-cuisson. Elles doivent être brun profond dessus et totalement crémeuses dedans."
-      minuteur: 2250
+      minuteur: [1140, 1140]
     - titre: Le yaourt
       texte: "Mélanger l'infusion de safran au yaourt avec l'ail râpé et le jus de citron. Saler. La sauce doit être d'un jaune vif et assez épaisse pour tenir sur les aubergines."
     - titre: Le dressage

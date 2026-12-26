@@ -113,14 +113,21 @@ export function quantiteAchat(q, u) {
 /** Minutes → « 1 h 30 », « 45 min », « 2 jours ». */
 export function formaterDuree(min) {
   if (!min) return '';
-  if (min >= 1440 && min % 1440 === 0) {
-    const j = min / 1440;
+  // Au-delà de deux jours, l'heure près n'aide personne : 50 h 30 s'écrit « 2 jours ».
+  if (min >= 2880 || min === 1440) {
+    const j = Math.round(min / 1440);
     return j > 1 ? `${j} jours` : '1 jour';
   }
   if (min < 60) return `${min} min`;
   const h = Math.floor(min / 60);
   const m = min % 60;
   return m ? `${h} h ${String(m).padStart(2, '0')}` : `${h} h`;
+}
+
+/** « 25 min + 1 jour d'attente ». Sous une demi-heure, l'attente ne change pas la soirée : on n'en parle pas. */
+export function libelleTemps(temps) {
+  const attente = temps.attente ?? 0;
+  return formaterDuree((temps.preparation ?? 0) + (temps.cuisson ?? 0)) + (attente >= 30 ? ` + ${formaterDuree(attente)} d'attente` : '');
 }
 
 export function libellePortions(n, portions) {

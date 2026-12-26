@@ -57,7 +57,7 @@ chef:
       minuteur: 900
     - titre: La cuisson
       texte: "Dorer deux fois au jaune d'œuf battu avec le lait (10 min de frigo entre les couches), rayer le dessus et cuire 40 min à 200 °C. Reposer 10 min avant de couper."
-      minuteur: 2400
+      minuteur: [600, 2400, 600]
   astuces:
     - "Servir avec de la purée et des petits pois, et le reste du jus en sauce."
 

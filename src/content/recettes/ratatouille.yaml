@@ -30,7 +30,7 @@ simple:
   etapes:
     - "Couper les aubergines, les courgettes et les poivrons en morceaux de 2 cm. Hacher les oignons."
     - texte: "Faire fondre les oignons dans l'huile 8 min à feu doux. Ajouter les aubergines et les courgettes, 3 min à feu plus vif."
-      minuteur: 660
+      minuteur: [480, 180]
     - texte: "Ajouter les poivrons, l'ail, le sucre, du sel, du poivre et la moitié du basilic. Couvrir et cuire 20 min à feu très doux."
       minuteur: 1200
     - texte: "Ajouter les tomates pelées et concassées, et cuire encore 10 min à découvert. Reste du basilic au moment de servir."

@@ -48,7 +48,7 @@ simple:
   etapes:
     - "Hacher l'oignon et l'ail. Délayer la Maïzena dans l'eau froide. Préparer la salsa : tomates en petits dés, oignon rouge haché très fin, un peu de coriandre ciselée, le jus d'½ citron vert et une pincée de sel. Couper la laitue en lanières et râper le cheddar."
     - texte: "Chauffer l'huile à feu vif dans une grande poêle. Ajouter le bœuf haché en une couche, l'aplatir et le laisser colorer 3 min sans y toucher, puis l'émietter et le cuire encore 2 min. Saler légèrement."
-      minuteur: 180
+      minuteur: [180, 120]
     - "Ajouter l'oignon et l'ail, baisser à feu moyen et cuire 3 min. Ajouter le cumin, le paprika, l'origan, le piment et l'ail en poudre, remuer 30 secondes."
     - texte: "Ajouter {concentre} de concentré de tomate et le sucre, et faire revenir 1 à 2 min en remuant, jusqu'à ce que le concentré fonce et accroche légèrement : c'est là qu'il perd son acidité."
       minuteur: 90

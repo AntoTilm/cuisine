@@ -48,7 +48,7 @@ simple:
     - "Bouillon : dissoudre le sucre dans l'eau tiède, ajouter {nuocmam} de nuoc-mâm, le vinaigre, le jus des citrons verts, la carotte et la papaye en fines lamelles, le piment."
     - "Façonner de petites galettes avec le haché."
     - texte: "Griller galettes et poitrine au barbecue ou sous le gril du four, 4 à 5 min de chaque côté, jusqu'à ce qu'elles soient bien caramélisées."
-      minuteur: 600
+      minuteur: [270, 270]
     - "Cuire les vermicelles, les rincer à l'eau froide. Mettre les viandes grillées dans des bols de bouillon. Servir avec vermicelles, salade et herbes à part : on trempe et on se sert."
 
 chef:
@@ -63,7 +63,7 @@ chef:
       texte: "Dissoudre le sucre dans l'eau tiède, ajouter {nuocmam} de nuoc-mâm, le vinaigre et le jus de citron vert. Goûter : équilibré entre sucré, salé et acide. Y ajouter la carotte et la papaye verte tranchées fin, qui vont mariner. Piment et ail haché au moment de servir."
     - titre: Le grill
       texte: "Façonner des galettes de 5 cm, légèrement aplaties. Les griller avec la poitrine sur des braises vives (ou une grille à double face), 4 à 5 min de chaque côté : les bords doivent noircir légèrement."
-      minuteur: 540
+      minuteur: [270, 270]
     - titre: Les garnitures
       texte: "Cuire les vermicelles selon le paquet, rincer à l'eau froide, égoutter et former de petits nids. Laver et essorer la salade et les herbes."
     - titre: Le service

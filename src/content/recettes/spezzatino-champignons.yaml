@@ -87,7 +87,7 @@ comprend:
 assiette:
   - role: autre
     titre: Pour saucer
-    choix: [pain]
+    choix: [pain, focaccia-genovese]
     defaut: [pain]
   - role: legume
     choix: [salade-verte, haricots-verts-persillade, salade-composee]

@@ -1,0 +1,57 @@
+titre: Onion rings
+cuisine: americaine
+type: accompagnement
+famille: legumes
+resume: "Des anneaux d'oignon doux en pâte à la bière, frits deux minutes. Croquants dehors, fondants dedans, à côté du hamburger."
+portions:
+  base: 4
+
+ingredients:
+  - items:
+      - { nom: Gros oignon doux, qte: 2, note: "environ 600 g" }
+      - { nom: Farine, qte: 150, unite: g, cle: farine }
+      - { nom: Fécule de maïs, qte: 50, unite: g, cle: fecule }
+      - { nom: Levure chimique, qte: 1, unite: cc }
+      - { nom: Paprika fumé, qte: 1, unite: cc }
+      - { nom: Bière blonde, qte: 25, unite: cl, note: "très froide ; ou de l'eau pétillante", cle: biere }
+      - { nom: Babeurre (lait battu), qte: 30, unite: cl, mode: chef, cle: babeurre, rayon: cremerie }
+      - { nom: Panko, qte: 120, unite: g, mode: chef, rayon: epicerie }
+      - { nom: Huile de friture, qte: 1, unite: l, rayon: placard }
+      - { nom: Sel }
+
+simple:
+  temps: { preparation: 20, cuisson: 20 }
+  etapes:
+    - "Couper les oignons en tranches de 1 cm et séparer les anneaux. Retirer la fine membrane à l'intérieur de chacun : c'est elle qui fait glisser la pâte."
+    - "Mélanger {farine} de farine, {fecule} de fécule, la levure, le paprika et une bonne pincée de sel. En prélever {3 cs} dans une assiette et y passer les anneaux."
+    - "Verser {biere} de bière très froide dans le reste et mélanger à peine, grumeaux compris : la pâte doit napper le doigt."
+    - texte: "Chauffer l'huile à 180 °C dans une casserole remplie à la moitié au plus. Tremper les anneaux, laisser couler l'excédent et frire 2 à 3 min, quatre ou cinq à la fois, en les retournant une fois."
+      minuteur: 150
+    - "Égoutter sur une grille, saler aussitôt et servir."
+  astuces:
+    - "Des anneaux gras viennent d'une huile trop froide : attendre qu'elle remonte à 180 °C entre deux fournées."
+
+chef:
+  temps: { preparation: 40, cuisson: 25, attente: 80 }
+  etapes:
+    - titre: Les anneaux
+      texte: "Trancher à 12 mm, garder les grands anneaux et retirer leur membrane. Les laisser 1 h au frais dans {babeurre} de babeurre salé : il adoucit l'oignon et retient la farine."
+      minuteur: 3600
+    - titre: La pâte
+      texte: "Mélanger {farine} de farine, {fecule} de fécule, la levure, le paprika et du sel. En réserver un tiers dans une assiette. Délayer le reste avec {biere} de bière glacée, sans insister."
+    - titre: Enrober
+      texte: "Égoutter les anneaux, les passer dans la farine réservée, dans la pâte, puis dans le panko. Les poser sur une grille, 20 min au congélateur : la croûte se fixe."
+      minuteur: 1200
+    - titre: Frire
+      texte: "180 °C, quatre à la fois, 2 à 3 min. Garder les premiers sur une grille dans le four à 100 °C."
+      minuteur: 150
+    - titre: Servir
+      texte: "Sel fin dès la sortie, et une mayonnaise relevée d'une pointe de paprika fumé."
+  astuces:
+    - "Les petits anneaux du centre finissent dans des pickles."
+
+sources:
+  - titre: "Onion rings, vidéo repérée pour aller plus loin (YouTube)"
+    url: https://www.youtube.com/watch?v=dcB5VU93AII
+
+voirAussi: [hamburger, mayonnaise, oignons-rouges-pickles]

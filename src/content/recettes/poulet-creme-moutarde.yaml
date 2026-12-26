@@ -42,7 +42,7 @@ chef:
   etapes:
     - titre: La peau croustillante
       texte: "Saler les hauts de cuisse sur les deux faces. Les poser côté peau dans une sauteuse avec l'huile, à feu moyen, et les laisser dorer 10 à 12 min sans y toucher. Retourner 3 min côté chair, puis réserver sur une grille, peau vers le haut."
-      minuteur: 660
+      minuteur: [660, 180]
     - titre: La sauce
       texte: "Retirer l'excédent de graisse en gardant les sucs. Ajouter le beurre et les échalotes, 2 min. Déglacer avec {vin} de vin blanc et réduire à sec, puis ajouter {fond} de fond de volaille et réduire de moitié."
       minuteur: 240
@@ -71,7 +71,7 @@ notes:
 
 assiette:
   - role: feculent
-    choix: [riz-blanc, riz-pilaf, tagliatelles-au-beurre, puree-maison, pommes-grenaille, frites-maison, frites-au-four, pommes-boulangere]
+    choix: [riz-blanc, riz-pilaf, tagliatelles-au-beurre, puree-maison, pommes-grenaille, frites-maison, frites-au-four, pommes-boulangere, pommes-dauphine]
     defaut: [riz-blanc]
   - role: legume
     choix: [chicons-braises, haricots-verts-persillade, carottes-glacees, champignons-persillade, salade-verte, salade-composee, legumes-grilles-au-four, tian-provencal]

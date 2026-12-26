@@ -63,7 +63,7 @@ simple:
     - "Retirer la peau des hauts de cuisse et les couper en morceaux. Les mélanger avec le gingembre, le sel, le poivre, les deux sauces soja, la fécule et l'huile. Laisser de côté."
     - "Moudre finement le poivre de Sichuan. Couper l'oignon en morceaux, hacher l'ail, couper la coriandre en tronçons et les piments en morceaux. Couper un demi-citron en tranches et presser l'autre moitié."
     - texte: "Chauffer une poêle 2 min à feu fort, puis l'huile. Saisir le poulet bien étalé 2 min, le retourner, 2 min encore, remuer brièvement et réserver en laissant l'huile."
-      minuteur: 240
+      minuteur: [120, 120]
     - "Dans cette huile : l'ail 5 s, puis à feu doux le poivre de Sichuan 10 s et les piments 10 s. Feu fort, l'oignon 30 s."
     - texte: "Remettre le poulet avec le jus et les tranches de citron, le sucre et la sauce d'huître. Remuer 1 min, ajouter la coriandre et couper le feu."
       minuteur: 60
