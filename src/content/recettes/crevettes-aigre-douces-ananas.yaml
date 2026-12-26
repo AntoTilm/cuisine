@@ -37,7 +37,7 @@ simple:
   etapes:
     - "Mélanger tous les ingrédients de la sauce dans un bol."
     - "Couper l'ananas, les poivrons et l'oignon en morceaux, hacher l'ail."
-    - texte: "Saler les crevettes, les enrober de {fecule} de fécule et les poêler 2 min par face dans 3 c. à soupe d'huile. Réserver."
+    - texte: "Mélanger les crevettes avec le sel et le blanc d'œuf, les enrober de {fecule} de fécule et les poêler 2 min par face dans l'huile. Réserver."
       minuteur: 240
     - texte: "Dans la même poêle, l'ail, l'oignon et les poivrons 2 min, puis l'ananas 1 min."
       minuteur: 180
@@ -52,7 +52,7 @@ chef:
       texte: "Chauffer {friture} d'huile à 180 °C. Frire les crevettes 1 min 30 en deux fois, égoutter. Remonter l'huile et refrire 30 s pour un croustillant qui tient sous la sauce."
       minuteur: 90
     - titre: La sauce
-      texte: "Wok avec 1 c. à soupe d'huile : ail, oignon, poivrons 1 min à feu vif (ils restent croquants), ananas 1 min. Verser la sauce mélangée et cuire jusqu'à ce qu'elle soit translucide et brillante."
+      texte: "Wok avec {1 cs} de l'huile de friture : ail, oignon, poivrons 1 min à feu vif (ils restent croquants), ananas 1 min. Verser la sauce mélangée et cuire jusqu'à ce qu'elle soit translucide et brillante."
       minuteur: 120
     - titre: L'enrobage
       texte: "Hors du feu, ajouter les crevettes, sauter deux fois pour enrober et parsemer de cébette et servir tout de suite, avant que la croûte ne ramollisse."

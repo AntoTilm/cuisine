@@ -20,7 +20,7 @@ simple:
     - "Éplucher l'ail et retirer le germe de chaque gousse."
     - "Mixer l'ail avec le sel jusqu'à une purée fine, en raclant les parois."
     - "Moteur en marche, verser l'huile en filet très fin, en alternant avec le jus de citron et l'eau glacée, cuillère par cuillère, jusqu'à obtenir une crème blanche et ferme."
-    - "Garder au frigo dans un bocal : elle se conserve deux semaines et s'adoucit avec le temps."
+    - "Garder au frigo dans un bocal : elle se conserve une semaine et s'adoucit avec le temps."
 
 chef:
   temps: { preparation: 20, cuisson: 0 }
@@ -33,3 +33,4 @@ chef:
       texte: "Mixer une gousse d'ail neuve avec une pincée de sel et un peu de jus de citron, puis y reverser la sauce ratée en filet."
   astuces:
     - "Pas d'huile d'olive : elle devient amère au mixeur et colore la sauce."
+    - "Toujours au frigo, et une semaine au plus : c'est la limite que donne Santé Canada pour l'ail cru dans l'huile, à cause du risque de botulisme."

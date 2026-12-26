@@ -22,7 +22,7 @@ ingredients:
   - groupe: Le caquelon
     items:
       - { nom: Vin blanc de Savoie, qte: 340, unite: ml, note: cépage jacquère, cle: vin }
-      - { nom: Beurre doux, qte: 20, unite: g, cle: beurre }
+      - { nom: Beurre doux, qte: 20, unite: g, cle: beurre, mode: chef }
       - { nom: Ail, qte: 2, unite: gousse }
       - { nom: Kirsch ou marc de gewurztraminer, qte: 20, unite: ml, cle: kirsch }
       - { nom: Fécule de maïs, qte: 1, unite: cc, cle: fecule }

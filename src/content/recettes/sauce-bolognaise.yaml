@@ -63,7 +63,7 @@ chef:
     - titre: La mise en place
       texte: "Hacher finement l'ail. Tailler les oignons, les carottes et le céleri en tout petits dés (brunoise). Émincer les champignons. Écraser grossièrement les tomates pelées dans leur jus."
     - titre: Le soffritto
-      texte: "Chauffer 2 cs d'huile d'olive à feu moyen-doux dans une grande marmite. Ajouter l'ail, les oignons, les carottes, le céleri et une pincée de sel. Faire suer 10 min en remuant toutes les 2 à 3 min : les légumes doivent devenir tendres et translucides, sans colorer. L'ail qui colore devient amer."
+      texte: "Chauffer {2 cs} d'huile d'olive à feu moyen-doux dans une grande marmite. Ajouter l'ail, les oignons, les carottes, le céleri et une pincée de sel. Faire suer 10 min en remuant toutes les 2 à 3 min : les légumes doivent devenir tendres et translucides, sans colorer. L'ail qui colore devient amer."
       minuteur: 600
     - texte: "Verser le soffritto dans un bol et le réserver. Ne pas laver la marmite."
     - titre: La viande
@@ -78,7 +78,7 @@ chef:
       minuteur: 300
     - texte: "Verser le lait, baisser à feu moyen et laisser frémir environ 10 min en remuant de temps en temps, jusqu'à ce qu'il ait réduit de moitié. Il attendrit la viande et adoucit l'acidité de la tomate."
       minuteur: 600
-    - texte: "Pendant que le lait réduit, chauffer la dernière cs d'huile à feu vif dans une poêle. Étaler les champignons, les laisser 2 min sans y toucher, puis les sauter 3 min jusqu'à ce qu'ils soient dorés."
+    - texte: "Pendant que le lait réduit, chauffer le reste de l'huile à feu vif dans une poêle. Étaler les champignons, les laisser 2 min sans y toucher, puis les sauter 3 min jusqu'à ce qu'ils soient dorés."
       minuteur: 300
     - texte: "Ajouter dans la marmite les champignons, les tomates écrasées, le concentré, le coulis, l'eau, le bouillon cube émietté, le laurier, le thym, le piment et la croûte de parmesan. Ne pas saler à ce stade : le bouillon et le parmesan salent déjà. Mélanger et porter à petits frémissements (de petites bulles en surface)."
     - titre: Le mijotage

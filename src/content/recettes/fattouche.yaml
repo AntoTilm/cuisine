@@ -31,7 +31,7 @@ ingredients:
 simple:
   temps: { preparation: 20, cuisson: 5 }
   etapes:
-    - texte: "Couper le pain en morceaux, le mélanger avec 2 c. à soupe d'huile et la moitié du sumac. Griller au four à 200 °C, 3 à 5 min, en surveillant."
+    - texte: "Couper le pain en morceaux, le mélanger avec {2 cs} d'huile et la moitié du sumac. Griller au four à 200 °C, 3 à 5 min, en surveillant."
       minuteur: 240
     - "Mélanger l'ail pressé, le sel, le jus de citron, la mélasse, le reste du sumac et de l'huile."
     - "Couper les légumes en gros morceaux, hacher les herbes, et mélanger avec la sauce. Ajouter le pain au dernier moment."

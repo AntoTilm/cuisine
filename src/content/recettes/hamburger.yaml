@@ -60,6 +60,10 @@ chef:
     - titre: Le montage
       texte: "Toaster les pains au beurre, face coupée contre la poêle. Monter : pain, sauce, salade, steak, oignons compotés, tomate, cornichons, sauce, pain."
 
+notes:
+  - titre: Rosé ou à cœur ?
+    texte: "La viande hachée n'est pas protégée comme une pièce entière : les bactéries de la surface sont mélangées jusqu'au centre. Pour les jeunes enfants, les femmes enceintes et les personnes fragiles, cuire les steaks à cœur, à 70 °C."
+
 assiette:
   - role: feculent
     choix: [frites-maison, frites-au-four, friterie, potatoes-au-four, pommes-de-terre-hasselback, mac-and-cheese]

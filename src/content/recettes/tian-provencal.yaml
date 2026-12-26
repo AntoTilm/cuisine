@@ -25,7 +25,7 @@ ingredients:
 simple:
   temps: { preparation: 25, cuisson: 70 }
   etapes:
-    - texte: "Préchauffer le four à 180 °C. Faire fondre les oignons émincés et l'ail 10 min dans 2 c. à soupe d'huile, puis les étaler au fond d'un plat."
+    - texte: "Préchauffer le four à 180 °C. Faire fondre les oignons émincés et l'ail 10 min dans un bon tiers de l'huile, puis les étaler au fond d'un plat."
       minuteur: 600
     - "Couper l'aubergine, les courgettes et les tomates en rondelles de 5 mm."
     - "Les ranger debout, en alternant et en serrant bien. Sel, poivre, herbes et le reste de l'huile."

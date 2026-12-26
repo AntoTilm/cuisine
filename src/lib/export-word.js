@@ -4,7 +4,7 @@ import {
   TableOfContents, ExternalHyperlink, LevelFormat, Footer, PageNumber,
 } from 'docx';
 import { CUISINES, TYPES, SAISONS } from '../data/cuisines.js';
-import { formater, formaterDuree } from './quantites.js';
+import { formater, formaterDuree, QUANTITE_DIRECTE } from './quantites.js';
 import { textesCalcul } from './entrecote.js';
 import { ROLES, HORS_RECETTE } from './assiette.js';
 
@@ -22,7 +22,7 @@ function trouver(recette, cle) {
 /** {cle} → quantité pour le nombre de portions de base ; {@calc} → valeur du calculateur. */
 function texteEtape(texte, r) {
   const calc = textesCalcul(3, 'saignant');
-  return texte.replace(/\{(@?)([a-z]+)\}/g, (m, a, cle) => {
+  return texte.replace(QUANTITE_DIRECTE, (_, q, u) => formater(Number(q), u)).replace(/\{(@?)([a-z]+)\}/g, (m, a, cle) => {
     if (a) return calc[cle] ?? m;
     const it = trouver(r, cle);
     return it?.qte != null ? formater(it.qte, it.unite || 'piece') : m;

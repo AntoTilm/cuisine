@@ -37,7 +37,7 @@ simple:
     - "Couper le poulet en morceaux et le mélanger avec {selmarinade} de sel, du poivre, l'alcool de riz, {sojamarinade} de sauce soja claire, {fecmarinade} de fécule et {huilemarinade} d'huile."
     - "Éplucher l'ananas, retirer le cœur et le couper en morceaux. Couper l'oignon en quartiers, hacher l'ail, couper la cébette en tronçons."
     - "Mélanger dans un bol le sucre, {sojacuisson} de sauce soja claire, la sauce soja foncée, la sauce d'huître, la fécule délayée dans l'eau et {selcuisson} de sel."
-    - texte: "Wok à feu fort, 2 c. à soupe d'huile : saisir le poulet bien étalé 2 min, le retourner, encore 2 min, et le réserver."
+    - texte: "Wok à feu fort, {2 cs} d'huile : saisir le poulet bien étalé 2 min, le retourner, encore 2 min, et le réserver."
       minuteur: 240
     - texte: "Le reste d'huile, l'ail et le gingembre 15 s, puis l'oignon 1 min et l'ananas 2 min."
       minuteur: 180
@@ -54,7 +54,7 @@ chef:
     - titre: La sauce
       texte: "Mélanger le sucre, {sojacuisson} de sauce soja claire, la sauce soja foncée, la sauce d'huître, {selcuisson} de sel, et la fécule délayée dans l'eau."
     - titre: Saisir le poulet
-      texte: "Chauffer le wok à feu fort jusqu'à ce qu'il fume. 2 c. à soupe d'huile, le poulet étalé : le laisser saisir 2 min sans y toucher, retourner, 2 min encore. Réserver."
+      texte: "Chauffer le wok à feu fort jusqu'à ce qu'il fume. {2 cs} d'huile, le poulet étalé : le laisser saisir 2 min sans y toucher, retourner, 2 min encore. Réserver."
       minuteur: 240
     - titre: Les aromates et l'ananas
       texte: "Le reste d'huile, l'ail et le gingembre 15 s, l'oignon et le blanc de cébette 1 min, puis l'ananas 2 min : il doit chauffer et caraméliser légèrement sans compoter."

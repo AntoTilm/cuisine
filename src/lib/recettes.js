@@ -1,7 +1,7 @@
 // Outils côté serveur (rendu des pages).
 import { getCollection } from 'astro:content';
 import { CUISINES } from '../data/cuisines.js';
-import { formater } from './quantites.js';
+import { formater, QUANTITE_DIRECTE, uniteConnue } from './quantites.js';
 import { textesCalcul } from './entrecote.js';
 
 export async function toutesLesRecettes() {
@@ -65,20 +65,25 @@ function trouverIngredient(recette, cle) {
 
 /**
  * Texte d'étape → HTML. {cle} devient la quantité de l'ingrédient (mise à jour avec les portions),
+ * {3 cs} une quantité écrite sur place (mise à jour elle aussi),
  * {@face} etc. devient un résultat du calculateur de cuisson.
  */
 export function etapeEnHtml(texte, recette, slug) {
   const facteur = portionsDefaut(recette) / recette.portions.base;
   const calc = textesCalcul(3, 'saignant');
-  return echapper(texte).replace(/\{(@?)([a-z]+)\}/g, (_, arobase, cle) => {
+  const quantite = (q, u) => `<span class="qte" data-q="${q}" data-u="${u}">${formater(q * facteur, u)}</span>`;
+  const direct = echapper(texte).replace(QUANTITE_DIRECTE, (_, q, u) => {
+    if (!uniteConnue(u)) throw new Error(`${slug} : unité inconnue dans {${q} ${u}}`);
+    return quantite(Number(q), u);
+  });
+  return direct.replace(/\{(@?)([a-z]+)\}/g, (_, arobase, cle) => {
     if (arobase) {
       if (!(cle in calc)) throw new Error(`${slug} : résultat de calcul inconnu {@${cle}}`);
       return `<span class="calc" data-calc="${cle}">${calc[cle]}</span>`;
     }
     const it = trouverIngredient(recette, cle);
     if (!it || it.qte == null) throw new Error(`${slug} : ingrédient {${cle}} introuvable ou sans quantité`);
-    const u = it.unite || 'piece';
-    return `<span class="qte" data-q="${it.qte}" data-u="${u}">${formater(it.qte * facteur, u)}</span>`;
+    return quantite(it.qte, it.unite || 'piece');
   });
 }
 

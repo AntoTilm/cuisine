@@ -85,6 +85,9 @@ chef:
 Unités possibles : `g`, `kg`, `ml`, `cl`, `dl`, `l`, `cs` (c. à soupe), `cc` (c. à café), `pincee`, `gousse`,
 `tranche`, `bouquet`, `botte`, `brin`, `branche`, `feuille`, `cm`, `boite`, `sachet`, `pot`, `cube`.
 
+Une étape peut aussi citer une partie d'un ingrédient : `{2 cs}` (nombre avec un point, puis une unité) affiche
+« 2 c. à soupe » et suit les portions. À écrire ainsi dès qu'une quantité doit changer avec le nombre de personnes.
+
 Autres options d'un ingrédient :
 
 - `mode: simple` ou `mode: chef` : n'apparaît que dans cette version.

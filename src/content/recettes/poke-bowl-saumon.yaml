@@ -66,14 +66,16 @@ chef:
     - titre: Le montage
       texte: "Riz tiède au fond, saumon au centre, garnitures en secteurs de couleurs alternées autour. Fils de sauce, vert de cébette, sésame torréfié."
   astuces:
-    - "Poisson cru : demander au poissonnier s'il convient à une consommation crue. Un saumon sauvage doit avoir été congelé (au moins 24 h à −20 °C à cœur) pour tuer les parasites."
-    - "Le saumon cru doit être de qualité sashimi, ou avoir été congelé au moins 24 h à −20 °C avant usage."
+    - "Poisson cru : demander au poissonnier s'il convient à une consommation crue. Sinon, l'Anses conseille de le congeler 7 jours à la maison, dans un congélateur 3 étoiles (−18 °C). Les 24 h à −20 °C sont la règle des professionnels, qui refroidissent bien plus vite. Le saumon sauvage est bien plus exposé aux parasites que celui d'élevage."
+    - "Déconseillé cru aux femmes enceintes, aux jeunes enfants et aux personnes fragiles."
     - "Le riz doit être tiède, jamais froid de frigo : c'est le contraste avec le poisson qui fait le plat."
 
 notes:
   - titre: Pourquoi c'est healthy
     texte: "Poisson cru riche en oméga-3, beaucoup de légumes, une sauce allégée au yaourt."
 sources:
+  - titre: "Poisson cru : recommandations de l'Anses (PDF)"
+    url: https://www.anses.fr/fr/system/files/ANSES-Ft-RecosPoissons.pdf
   - titre: "Poke bowl hawaïen (Joshua Weissman, YouTube)"
     url: https://www.youtube.com/watch?v=guXtz64bIlo
   - titre: "Poke Bowl (Cooking With Morgane, YouTube)"

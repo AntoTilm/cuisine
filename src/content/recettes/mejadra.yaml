@@ -58,7 +58,7 @@ chef:
     - titre: Les oignons
       texte: "Émincer les oignons en demi-lunes de 2 mm. Les sécher, les rouler dans la farine juste avant de frire. Chauffer l'huile à 170 °C et frire en trois fournées, 5 à 7 min chacune, jusqu'à un brun profond. Égoutter sur papier et saler aussitôt : ils croustillent en refroidissant."
     - titre: Le riz
-      texte: "Rincer le riz jusqu'à ce que l'eau soit claire. Dans la cocotte essuyée, torréfier le cumin et la coriandre 1 à 2 min. Ajouter l'huile d'olive, le riz, le curcuma, le quatre-épices, la cannelle, le sucre, ½ cuillère à café de sel et du poivre. Nacrer 1 min."
+      texte: "Rincer le riz jusqu'à ce que l'eau soit claire. Dans la cocotte essuyée, torréfier le cumin et la coriandre 1 à 2 min. Ajouter l'huile d'olive, le riz, le curcuma, le quatre-épices, la cannelle, le sucre, {0.5 cc} de sel et du poivre. Nacrer 1 min."
     - titre: La cuisson
       texte: "Ajouter les lentilles et {eau} d'eau. Porter à ébullition, couvrir hermétiquement et cuire 15 min à feu minimum, sans ouvrir."
       minuteur: 900

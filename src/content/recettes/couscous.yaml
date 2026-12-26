@@ -62,7 +62,7 @@ chef:
     - titre: Les viandes
       texte: "Dans la marmite du couscoussier, dorer l'agneau puis le poulet dans l'huile, en plusieurs fois. Remettre le tout avec les oignons émincés, les épices, la cannelle, le concentré et les tomates râpées : 5 min à feu doux pour torréfier les épices."
     - titre: Le bouillon
-      texte: "Couvrir de 2,5 l d'eau, saler, ajouter le bouquet de coriandre ficelé et laisser frémir 45 min."
+      texte: "Couvrir de {2.5 l} d'eau, saler, ajouter le bouquet de coriandre ficelé et laisser frémir 45 min."
       minuteur: 2700
     - titre: La semoule, première vapeur
       texte: "Mouiller la semoule d'un verre d'eau salée, la rouler entre les mains avec l'huile pour enrober chaque grain, et laisser gonfler 15 min. La mettre dans le haut du couscoussier, sans tasser, et compter 15 min à partir du moment où la vapeur traverse."

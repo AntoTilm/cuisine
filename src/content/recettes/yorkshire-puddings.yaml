@@ -12,29 +12,29 @@ ingredients:
       - { nom: Œuf, qte: 4 }
       - { nom: Lait entier, qte: 200, unite: ml, cle: lait }
       - { nom: Sel, qte: 0.5, unite: cc }
-      - { nom: Huile de tournesol, qte: 4, unite: cs, mode: simple }
+      - { nom: Huile de tournesol, qte: 3, unite: cs, mode: simple }
       - { nom: Graisse de bœuf, qte: 60, unite: g, mode: chef, note: "celle du rôti, sinon de l'huile" }
 
 simple:
-  temps: { preparation: 10, cuisson: 25, attente: 30 }
+  temps: { preparation: 10, cuisson: 35, attente: 30 }
   etapes:
     - texte: "Fouetter {farine} de farine, le sel et les œufs, puis {lait} de lait petit à petit, jusqu'à une pâte lisse. Laisser reposer 30 min."
       minuteur: 1800
-    - "Préchauffer le four à 220 °C. Verser 1 c. à café d'huile dans chaque alvéole d'un moule à muffins (8 alvéoles) et le mettre au four 10 min : l'huile doit fumer légèrement."
+    - "Préchauffer le four à 220 °C. Verser 1 c. à café d'huile dans chaque alvéole d'un moule à muffins, à raison de 2 alvéoles par personne, et le mettre au four 10 min : l'huile doit fumer légèrement."
     - texte: "Sortir le moule avec précaution, remplir vite les alvéoles à moitié et enfourner 20 à 25 min, sans jamais ouvrir la porte."
       minuteur: 1320
     - "Servir tout de suite, avec beaucoup de jus."
 
 chef:
-  temps: { preparation: 15, cuisson: 30, attente: 720 }
+  temps: { preparation: 15, cuisson: 35, attente: 720 }
   etapes:
     - titre: La veille
-      texte: "Préparer la pâte avec {farine} de farine, les œufs, {lait} de lait et le sel. La passer au tamis et la garder une nuit au frigo : elle lève mieux et a plus de goût. La sortir 1 h avant."
+      texte: "Préparer la pâte avec {farine} de farine, les œufs, {lait} de lait et le sel. La passer au tamis et la garder une nuit au frigo : elle lève mieux et a plus de goût."
     - titre: La graisse fumante
-      texte: "Four à 230 °C. Répartir la graisse de bœuf dans les alvéoles et chauffer 10 à 12 min."
+      texte: "Four à 230 °C. Répartir la graisse de bœuf dans les alvéoles, 2 par personne, et chauffer 10 à 12 min."
       minuteur: 660
     - titre: Verser vite
-      texte: "Poser le moule sur le feu ou une plaque chaude pour garder la graisse brûlante, et remplir à moitié. Elle doit grésiller."
+      texte: "Poser le moule sur le feu ou une plaque chaude pour garder la graisse brûlante, et remplir à moitié avec la pâte sortie du frigo. Elle doit grésiller."
     - titre: Cuire en deux temps
       texte: "15 min à 230 °C, puis 10 min à 190 °C pour sécher l'intérieur, sans ouvrir la porte."
       minuteur: 1500

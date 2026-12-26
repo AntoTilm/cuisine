@@ -40,7 +40,7 @@ chef:
   temps: { preparation: 30, cuisson: 105, attente: 720 }
   etapes:
     - titre: Mariner
-      texte: "La veille, émincer le chou très fin et le mélanger avec le vinaigre, la cassonade et une cuillère à café de sel. Au frigo une nuit."
+      texte: "La veille, émincer le chou très fin et le mélanger avec le vinaigre, la cassonade et {1 cc} de sel. Au frigo une nuit."
     - titre: Suer
       texte: "Faire fondre l'oignon au beurre 8 min sans colorer. Ajouter le chou égoutté, garder la marinade."
       minuteur: 480

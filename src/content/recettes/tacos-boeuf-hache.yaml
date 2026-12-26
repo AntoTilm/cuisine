@@ -74,7 +74,7 @@ chef:
     - texte: "Baisser à feu moyen, ajouter l'oignon et l'ail hachés et cuire 3 min. Ajouter les épices dans la graisse et remuer 30 secondes pour les torréfier."
     - texte: "Ajouter {concentre} de concentré de tomate, le sucre et le chipotle. Faire revenir 2 min en remuant, jusqu'à ce que le concentré passe du rouge vif au rouge brique : il perd son acidité."
       minuteur: 120
-    - texte: "Ajouter les glaçons de bouillon ({bouillon}) directement dans la poêle, gratter les sucs et laisser réduire à feu moyen jusqu'à ce que la sauce nappe la viande et brille, 6 à 8 min. Sans glaçons : verser 150 ml d'eau froide avec 1 cc de Maïzena délayée, 4 à 5 min suffisent."
+    - texte: "Ajouter les glaçons de bouillon ({bouillon}) directement dans la poêle, gratter les sucs et laisser réduire à feu moyen jusqu'à ce que la sauce nappe la viande et brille, 6 à 8 min. Sans glaçons : verser {150 ml} d'eau froide avec {1 cc} de Maïzena délayée, 4 à 5 min suffisent."
       minuteur: 420
     - texte: "Goûter et rectifier le sel. Pas de citron ici : la viande reste ronde. Garder au chaud, couvert."
     - titre: Les garnitures

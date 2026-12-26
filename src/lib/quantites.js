@@ -33,6 +33,14 @@ const FRACTIONS = [
 
 const nf = (max) => new Intl.NumberFormat('fr-BE', { maximumFractionDigits: max });
 
+/**
+ * {3 cs} dans une étape : une quantité écrite sur place, souvent une partie d'un ingrédient
+ * (« {2 cs} d'huile » sur les 5 de la liste). Elle suit le nombre de portions, comme {cle}.
+ */
+export const QUANTITE_DIRECTE = /\{(\d+(?:\.\d+)?) ([a-z]+)\}/g;
+
+export const uniteConnue = (u) => u in MASSES || u in VOLUMES || u in LIBELLES;
+
 /** Ramène g/kg en g et ml/cl/dl/l en ml. Les autres unités restent telles quelles. */
 export function normaliser(q, u = 'piece') {
   if (u in MASSES) return { q: q * MASSES[u], u: 'g' };

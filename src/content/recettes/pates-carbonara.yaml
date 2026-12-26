@@ -35,7 +35,7 @@ chef:
     - titre: Les pâtes
       texte: "Cuire les pâtes dans une eau moins salée que d'habitude (le pecorino et le guanciale salent déjà), en les sortant 1 min avant la fin."
     - titre: La crème d'œufs
-      texte: "Fouetter {jaunes} jaunes, l'œuf entier, le pecorino et le poivre fraîchement concassé, avec 2 c. à soupe de graisse du guanciale tiédie : on obtient une pâte épaisse."
+      texte: "Fouetter {jaunes} jaunes, l'œuf entier, le pecorino et le poivre fraîchement concassé, avec {2 cs} de graisse du guanciale tiédie : on obtient une pâte épaisse."
     - titre: La liaison
       texte: "Verser les pâtes égouttées dans la poêle du guanciale, sur feu éteint, et mélanger 30 s pour qu'elles refroidissent un peu. Ajouter la crème d'œufs détendue d'une petite louche d'eau de cuisson, et remuer sans arrêt : la sauce doit rester sous 65 °C pour être crémeuse. Ajuster avec de l'eau de cuisson."
     - titre: Le service

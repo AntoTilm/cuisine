@@ -11,9 +11,9 @@ ingredients:
   - items:
       - { nom: Yaourt grec, qte: 400, unite: g }
       - { nom: Concombre, qte: 160, unite: g }
-      - { nom: Ail, qte: 1.6, unite: gousse }
-      - { nom: Huile d'olive, qte: 1.6, unite: cs }
-      - { nom: Vinaigre de vin blanc ou jus de citron, qte: 0.8, unite: cs }
+      - { nom: Ail, qte: 1.5, unite: gousse }
+      - { nom: Huile d'olive, qte: 1.5, unite: cs }
+      - { nom: Vinaigre de vin blanc ou jus de citron, qte: 0.75, unite: cs }
       - { nom: Menthe fraîche, qte: 2, unite: brin }
       - { nom: Aneth, qte: 2, unite: brin, mode: chef }
       - { nom: Sel }

@@ -28,7 +28,7 @@ simple:
   temps: { preparation: 15, cuisson: 10 }
   etapes:
     - "Couper le poulet en petits dés, l'ananas en morceaux, l'oignon en dés ; hacher l'ail, ciseler la cébette et la coriandre."
-    - texte: "Wok à feu fort avec 1 c. à soupe d'huile : saisir le poulet 3 min et le réserver."
+    - texte: "Wok à feu fort avec {1 cs} d'huile : saisir le poulet 3 min et le réserver."
       minuteur: 180
     - "Brouiller l'œuf dans un peu d'huile et le réserver."
     - texte: "Le reste d'huile, l'oignon et l'ail 1 min, puis le riz émietté et le curcuma, en remuant 3 min."

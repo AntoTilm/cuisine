@@ -41,7 +41,7 @@ chef:
     - titre: Le riz, la veille
       texte: "Rincer le riz jusqu'à ce que l'eau soit claire, le cuire, puis l'étaler sur une plaque et le laisser sécher une nuit au frigo, sans couvrir."
     - titre: Les shiitakés
-      texte: "Réhydrater les champignons 30 min dans l'eau tiède. Garder 2 c. à soupe de leur eau, très parfumée."
+      texte: "Réhydrater les champignons 30 min dans l'eau tiède. Garder {2 cs} de leur eau, très parfumée."
       minuteur: 1800
     - titre: La taille
       texte: "Tailler tous les ingrédients en dés de la taille d'un petit pois : la régularité donne une cuisson homogène et l'aspect du vrai riz cantonais."

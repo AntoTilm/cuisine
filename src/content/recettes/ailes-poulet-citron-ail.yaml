@@ -11,7 +11,7 @@ ingredients:
     items:
       - { nom: Ailes de poulet, qte: 1.2, unite: kg, note: environ 12 ailes entières }
       - { nom: Ail, qte: 8, unite: gousse }
-      - { nom: Citrons, qte: 2, note: "le jus, plus 1 pour servir" }
+      - { nom: Citrons, qte: 3, note: "le jus de 2, le dernier pour servir" }
       - { nom: Huile d'olive, qte: 4, unite: cs }
       - { nom: Paprika doux, qte: 1, unite: cc }
       - { nom: Sumac, qte: 1, unite: cc, optionnel: true }

@@ -60,7 +60,7 @@ chef:
     - titre: La veille
       texte: "Faire tremper les haricots rouges 12 heures dans un grand volume d'eau froide."
     - titre: Les haricots
-      texte: "Égoutter les haricots, les mettre dans une cocotte remplie d'eau froide et les cuire 1 h 30 à petits bouillons. Saler seulement en fin de cuisson : le sel ajouté trop tôt durcit la peau."
+      texte: "Égoutter les haricots et jeter leur eau. Les couvrir d'eau froide dans une cocotte et porter à ébullition : 10 min à gros bouillons, puis 1 h 20 à petits bouillons. Mal cuits, les haricots rouges secs sont toxiques : goûter, ils doivent être fondants jusqu'au centre. Saler en fin de cuisson."
       minuteur: 5400
     - titre: Les tomates
       texte: "Pendant ce temps, monder les tomates : inciser une croix à la base, les plonger 30 secondes dans l'eau bouillante puis dans l'eau glacée. Les peler, les épépiner et les couper en dés."

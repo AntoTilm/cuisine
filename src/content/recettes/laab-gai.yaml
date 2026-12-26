@@ -28,7 +28,7 @@ ingredients:
     items:
       - { nom: Laitue (cœurs de sucrine), qte: 2 }
       - { nom: Concombre, qte: 1 }
-      - { nom: Haricots verts crus ou kilomètre, qte: 100, unite: g }
+      - { nom: Haricots kilomètre, qte: 100, unite: g, rayon: fruits-legumes, note: "ou des haricots verts, mais cuits 10 min : crus, ils sont toxiques" }
       - { nom: Riz gluant cuit, optionnel: true }
 
 simple:
@@ -38,8 +38,8 @@ simple:
     - texte: "Dans une casserole, cuire le poulet avec l'eau à feu moyen, en l'émiettant, 5 min, sans le colorer."
       minuteur: 300
     - "Hors du feu, ajouter {nuocmam} de nuoc-mâm, le jus des citrons verts, le piment, le sucre, puis l'échalote émincée."
-    - "Au moment de servir, ajouter la cébette, la menthe, la coriandre et 2 cuillères de poudre de riz. Goûter : acide, salé, piquant."
-    - "Servir tiède avec les feuilles de laitue, le concombre et les haricots crus."
+    - "Au moment de servir, ajouter la cébette, la menthe, la coriandre et {2 cs} de poudre de riz. Goûter : acide, salé, piquant."
+    - "Servir tiède avec les feuilles de laitue, le concombre et les haricots kilomètre."
 
 chef:
   temps: { preparation: 30, cuisson: 12 }

@@ -35,7 +35,7 @@ chef:
     - titre: Les vermicelles
       texte: "Casser les vermicelles en petits tronçons. Les dorer dans le beurre à feu moyen en remuant sans arrêt : ils doivent être d'un brun profond, sans noircir. C'est tout le goût du plat."
     - titre: L'étouffée
-      texte: "Ajouter le riz égoutté, l'enrober 1 min, verser {eau} d'eau bouillante moins 50 ml (le riz trempé en demande moins) et le sel. Couvrir d'un linge propre puis du couvercle, et cuire 15 min sur le plus petit feu."
+      texte: "Ajouter le riz égoutté, l'enrober 1 min, verser {eau} d'eau bouillante moins {50 ml} (le riz trempé en demande moins) et le sel. Couvrir d'un linge propre puis du couvercle, et cuire 15 min sur le plus petit feu."
       minuteur: 900
     - titre: Le service
       texte: "Repos 10 min, égrainer, puis parsemer d'amandes dorées à sec."

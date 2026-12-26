@@ -50,14 +50,14 @@ simple:
       minuteur: 150
 
 chef:
-  temps: { preparation: 25, cuisson: 8 }
+  temps: { preparation: 25, cuisson: 8, attente: 30 }
   etapes:
     - titre: Trancher
       texte: "Passer le bœuf 30 min au congélateur : il se tranche plus facilement. Le couper en tranches fines, perpendiculairement aux fibres : les fibres restent courtes et la viande tendre."
     - titre: Assaisonner
       texte: "Mélanger le bœuf avec {sojaclaire} de sauce soja claire, {sojamarinade} de sauce soja foncée, {huitremarinade} de sauce d'huître, une pincée de sel et du poivre. Bien malaxer."
     - titre: Attendrir
-      texte: "Délayer {bicarbonate} de bicarbonate dans 1 c. à soupe d'eau (il ne se dissout pas entièrement, c'est normal) et l'incorporer à la viande en malaxant. C'est le secret des restaurants chinois pour une viande très tendre."
+      texte: "Délayer {bicarbonate} de bicarbonate dans {1 cs} d'eau (il ne se dissout pas entièrement, c'est normal) et l'incorporer à la viande en malaxant. C'est le secret des restaurants chinois pour une viande très tendre."
     - titre: Enrober
       texte: "Ajouter {fecule} de fécule de maïs et mélanger : elle forme une couche qui garde le jus dans la viande. Terminer par {huilemarinadechef} d'huile de tournesol et {sesame} d'huile de sésame, mélangées sans presser. Pas besoin d'attendre : la marinade agit pendant qu'on prépare le reste."
     - titre: Les légumes

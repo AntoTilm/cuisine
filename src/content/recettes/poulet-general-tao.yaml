@@ -41,10 +41,10 @@ simple:
   temps: { preparation: 20, cuisson: 20 }
   etapes:
     - "Couper le poulet en morceaux. Le mélanger avec le sel, le poivre, le blanc d'œuf et l'huile, puis ajouter la fécule jusqu'à bien l'enrober."
-    - "Mélanger tous les ingrédients de la sauce dans un bol. Délayer à part la fécule de la liaison dans 2 c. à soupe d'eau."
-    - texte: "Cuire le poulet en deux fois dans une grande poêle avec 1 cm d'huile, 5 à 6 min en le retournant, jusqu'à ce qu'il soit doré. L'égoutter sur du papier absorbant."
+    - "Mélanger tous les ingrédients de la sauce dans un bol. Délayer à part la fécule de la liaison dans {2 cs} d'eau."
+    - texte: "Cuire le poulet en deux fois dans une grande poêle, avec la moitié de l'huile à chaque fois, 5 à 6 min en le retournant, jusqu'à ce qu'il soit doré. L'égoutter sur du papier absorbant."
       minuteur: 330
-    - "Vider la poêle. Faire revenir 20 secondes le gingembre et l'ail dans 2 c. à soupe d'huile, verser la sauce, laisser réduire 1 min, puis ajouter la liaison."
+    - "Vider la poêle. Faire revenir 20 secondes le gingembre et l'ail dans {2 cs} d'huile, verser la sauce, laisser réduire 1 min, puis ajouter la liaison."
     - "Remettre le poulet, mélanger 30 secondes pour bien l'enrober, parsemer de ciboulette et servir aussitôt avec du riz."
   astuces:
     - "Au airfryer : 12 à 15 min à 200 °C avec un filet d'huile, en secouant à mi-cuisson."

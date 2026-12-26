@@ -83,7 +83,7 @@ chef:
       texte: "Chauffer l'huile à 180 °C. Y déposer le poulet morceau par morceau et frire 3 à 4 min en remuant, jusqu'à ce qu'il soit doré. Égoutter."
       minuteur: 210
     - titre: Laquer
-      texte: "Poêle à feu fort, 2 c. à soupe d'huile et le gingembre. Quand il commence à dorer, verser la sauce. À ébullition, passer à feu doux 1 min, puis ajouter la fécule délayée en remuant 10 s. Ajouter le poulet frit et remuer 20 s."
+      texte: "Poêle à feu fort, {2 cs} d'huile et le gingembre. Quand il commence à dorer, verser la sauce. À ébullition, passer à feu doux 1 min, puis ajouter la fécule délayée en remuant 10 s. Ajouter le poulet frit et remuer 20 s."
       minuteur: 90
     - titre: Le service
       texte: "Dresser avec les tranches de citron, parsemer de sésame et de ciboulette. Une pincée de piment en poudre si on aime."

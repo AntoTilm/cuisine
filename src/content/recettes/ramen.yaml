@@ -72,7 +72,7 @@ chef:
       texte: "Faire cuire tous les ingrédients de la sauce dans une casserole et laisser refroidir. Cuire les œufs 6 min et les plonger aussitôt dans un grand volume d'eau fraîche. Les écaler et les mettre au frigo 2 jours dans un sac de congélation avec la sauce."
       minuteur: 360
     - titre: Le bouillon, la veille
-      texte: "Dans une casserole avec un peu d'huile, faire revenir les carcasses 5 à 10 min. Couvrir d'eau (environ 2 l), ajouter l'oignon, l'ail et le poireau, saler et poivrer. Laisser cuire 30 à 45 min, puis retirer l'oignon et le poireau."
+      texte: "Dans une casserole avec un peu d'huile, faire revenir les carcasses 5 à 10 min. Couvrir d'eau (environ {2 l}), ajouter l'oignon, l'ail et le poireau, saler et poivrer. Laisser cuire 30 à 45 min, puis retirer l'oignon et le poireau."
       minuteur: 2700
     - texte: "Laisser cuire 2 h à feu moyen pour faire réduire le bouillon."
       minuteur: 7200

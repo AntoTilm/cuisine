@@ -49,7 +49,7 @@ chef:
     - texte: "Ajouter {creme} de crème et laisser frémir 3 à 4 min, jusqu'à ce qu'elle nappe la cuillère."
       minuteur: 210
     - titre: La moutarde, hors du feu
-      texte: "Hors du feu, incorporer {dijon} de moutarde de Dijon et {ancienne} de moutarde à l'ancienne, puis l'estragon ciselé, un peu de zeste et un filet de jus de citron (environ ½ cs). Goûter et rectifier."
+      texte: "Hors du feu, incorporer {dijon} de moutarde de Dijon et {ancienne} de moutarde à l'ancienne, puis l'estragon ciselé, un peu de zeste et un filet de jus de citron (environ {0.5 cs}). Goûter et rectifier."
     - titre: Le service
       texte: "Remettre le poulet et son jus de repos dans la sauce, le laisser chauffer 3 min à couvert sur feu très doux, puis servir avec la peau hors de la sauce pour qu'elle reste croustillante."
       minuteur: 180

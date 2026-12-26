@@ -54,7 +54,7 @@ chef:
       minuteur: 420
     - texte: "Laisser reposer 2 à 3 min avant de servir."
     - titre: Les légumes, à feu vif
-      texte: "Chauffer 2 c. à soupe d'huile dans un wok. Y mettre les oignons en premier, 2 min, pour qu'ils deviennent translucides et parfumés."
+      texte: "Chauffer {2 cs} d'huile dans un wok. Y mettre les oignons en premier, 2 min, pour qu'ils deviennent translucides et parfumés."
       minuteur: 120
     - texte: "Ajouter les carottes, 3 min : plus fermes, elles doivent s'attendrir avant le reste."
       minuteur: 180
