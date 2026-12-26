@@ -1,0 +1,122 @@
+titre: Tournedos façon Rossini, sauce morilles et foie gras
+cuisine: francaise
+type: plat
+saison: hiver
+resume: "Un cœur de filet saisi au beurre, posé sur un pain grillé et coiffé de foie gras, avec une sauce aux morilles déglacée au cognac et au porto, puis liée à la crème et au foie gras."
+portions:
+  base: 4
+
+ingredients:
+  - groupe: La viande et le pain
+    items:
+      - { nom: Tournedos dans le filet de bœuf, qte: 4, rayon: boucherie, note: "150 à 180 g pièce, 3 à 4 cm d'épaisseur" }
+      - { nom: Pain de mie, qte: 4, unite: tranche, note: "épaisses, ou de la brioche peu sucrée" }
+      - { nom: Beurre, qte: 40, unite: g }
+      - { nom: Huile neutre, qte: 1, unite: cs }
+      - { nom: Thym, qte: 2, unite: brin, mode: chef }
+      - { nom: Ail, qte: 1, unite: gousse, mode: chef, note: écrasée }
+      - { nom: Fleur de sel }
+      - { nom: Poivre }
+  - groupe: Le foie gras
+    items:
+      - { nom: Foie gras mi-cuit, qte: 200, unite: g, mode: simple, rayon: boucherie, note: "60 g pour la sauce, le reste en tranches" }
+      - { nom: Foie gras mi-cuit, qte: 60, unite: g, mode: chef, rayon: boucherie, note: "pour la sauce" }
+      - { nom: Escalopes de foie gras cru, qte: 4, mode: chef, rayon: boucherie, note: "50 à 60 g pièce" }
+  - groupe: La sauce
+    items:
+      - { nom: Morilles séchées, qte: 30, unite: g, rayon: epicerie }
+      - { nom: Échalote, qte: 2 }
+      - { nom: Beurre, qte: 20, unite: g }
+      - { nom: Cognac, qte: 3, unite: cs, cle: cognac }
+      - { nom: Porto rouge, qte: 10, unite: cl, cle: porto }
+      - { nom: Fond de veau, qte: 20, unite: cl, cle: fond, note: "peu salé" }
+      - { nom: Crème entière liquide, qte: 20, unite: cl, cle: creme, note: "30 % ou plus" }
+      - { nom: Sel }
+
+simple:
+  temps: { preparation: 15, cuisson: 50, attente: 30, fin: 20 }
+  etapes:
+    - texte: "Couvrir les morilles d'eau tiède et les laisser gonfler 30 min. Sortir la viande du frigo."
+      minuteur: 1800
+    - texte: "Jeter l'eau de trempage, rincer les morilles pour chasser le sable et couper les grosses en deux. Les cuire 15 min dans une casserole d'eau à gros bouillons, égoutter et jeter aussi cette eau."
+      minuteur: 900
+      alerte:
+        - "Les morilles sont toxiques crues ou mal cuites, même séchées et trempées. Ne pas raccourcir ces 15 min, et ne jamais mettre l'eau de trempage ou de cuisson dans la sauce."
+    - texte: "Dans une petite casserole, faire fondre les échalotes hachées dans {20 g} de beurre, 3 min. Hors du feu, verser {cognac} de cognac, puis {porto} de porto. Remettre sur le feu et réduire de moitié."
+      minuteur: 180
+    - texte: "Ajouter {fond} de fond de veau et réduire encore de moitié. Ajouter {creme} de crème et les morilles, puis laisser frémir 5 min. La sauce peut attendre ici, à couvert et hors du feu."
+      minuteur: 300
+    - "Couper {60 g} de foie gras en petits dés pour la sauce et le reste en une belle tranche par personne. Remettre le tout au frigo. Griller le pain."
+    - texte: "Éponger et saler les tournedos. Les saisir à feu vif dans l'huile et {40 g} de beurre, 3 min par face pour une viande saignante de 3 à 4 cm d'épaisseur (2 min si elle est plus fine)."
+      minuteur: [180, 180]
+    - texte: "Poser la viande sur une assiette chaude, couvrir d'une feuille d'alu sans serrer et laisser reposer 5 min."
+      minuteur: 300
+    - "Pendant ce temps, jeter le gras de la poêle, y verser la sauce et gratter les sucs. Quand elle est bien chaude, couper le feu et y fondre les dés de foie gras en fouettant. Goûter avant de saler."
+    - "Sur chaque assiette : le pain, le tournedos, la tranche de foie gras qui fond doucement sur la viande chaude, puis la sauce et les morilles autour. Fleur de sel, poivre, et servir tout de suite."
+  astuces:
+    - "La sauce ne doit plus bouillir une fois le foie gras ajouté : il rendrait son gras et elle trancherait."
+    - "Sauce trop épaisse ? Une cuillère de fond de veau. Trop liquide ? La réduire avant d'ajouter le foie gras, jamais après."
+    - "Il ne reste que 20 min de travail au dernier moment : les accompagnements doivent être presque prêts quand la viande entre dans la poêle."
+
+chef:
+  temps: { preparation: 25, cuisson: 55, attente: 30, fin: 20 }
+  etapes:
+    - titre: Les morilles
+      texte: "Les faire gonfler 30 min dans de l'eau tiède. Sortir la viande du frigo au même moment et garder les escalopes de foie gras au froid."
+      minuteur: 1800
+    - titre: Les cuire à part
+      texte: "Jeter l'eau de trempage, fendre les morilles en deux et les rincer soigneusement. Les cuire 15 min dans une eau à gros bouillons, égoutter, jeter l'eau et les sécher dans un linge."
+      minuteur: 900
+      alerte:
+        - "Les morilles sont toxiques crues ou mal cuites, même séchées et trempées. Ne pas raccourcir ces 15 min, et ne jamais mettre l'eau de trempage ou de cuisson dans la sauce."
+    - titre: La réduction
+      texte: "Suer les échalotes ciselées dans {20 g} de beurre sans coloration. Ajouter les morilles et les faire revenir 3 min. Verser {cognac} de cognac hors du feu, puis {porto} de porto, et réduire presque à sec, jusqu'à un sirop."
+      minuteur: 180
+    - titre: Mouiller et crémer
+      texte: "Ajouter {fond} de fond de veau et réduire de moitié, puis {creme} de crème. Laisser frémir 5 min, jusqu'à ce que la sauce nappe la cuillère. Réserver à couvert, hors du feu."
+      minuteur: 300
+    - titre: Le foie gras de la sauce
+      texte: "Écraser le foie gras mi-cuit à travers une passoire fine et le remettre au frigo : il fondra sans laisser de grains."
+    - titre: Les croûtons
+      texte: "Tailler le pain à l'emporte-pièce, au diamètre des tournedos. Le dorer à la poêle dans {15 g} de beurre, sur les deux faces, et le garder sur une grille."
+    - titre: Saisir et arroser
+      texte: "Éponger et saler les tournedos. Les saisir dans l'huile à feu vif, 2 min par face, puis les rouler 1 min sur la tranche. Baisser le feu, ajouter {25 g} de beurre, l'ail et le thym, et arroser 1 à 2 min. Sortir la viande à 48 °C à cœur : elle montera vers 52 °C au repos, saignante."
+      minuteur: [120, 120, 60]
+    - titre: Le repos
+      texte: "Poser la viande sur une grille, sous une feuille d'alu, 5 à 6 min."
+      minuteur: 330
+    - titre: Finir la sauce
+      texte: "Jeter le gras de la poêle, y verser la sauce et gratter les sucs. Ajouter le jus rendu par la viande, couper le feu et incorporer le foie gras en fouettant. Goûter, rectifier, et ne plus laisser bouillir."
+    - titre: Les escalopes, à la dernière minute
+      texte: "Chauffer une poêle à sec, bien chaude. Saler et poivrer les escalopes froides et les saisir 30 à 45 s par face, jusqu'à une croûte brune. Les poser quelques secondes sur du papier absorbant."
+      minuteur: [40, 40]
+    - titre: Dresser
+      texte: "Sur assiette chaude : le croûton, le tournedos, l'escalope de foie gras. Napper d'un peu de sauce, disposer les morilles autour et finir à la fleur de sel et au poivre du moulin."
+  astuces:
+    - "Le cognac apporte la force, le porto la rondeur et le sucre. Le Rossini classique se fait au madère : il remplace le porto à quantité égale."
+    - "Le foie gras cru se poêle sortant du frigo : tiède, il fond avant de colorer."
+    - "Le croûton n'est pas un décor : il boit le jus de la viande et la sauce. Le dorer franchement pour qu'il reste croquant."
+
+notes:
+  - titre: Rossini, à la façon du carnet
+    texte: "Le tournedos Rossini classique est posé sur du pain, coiffé de foie gras et de lamelles de truffe, avec une sauce au madère. Ici, les morilles remplacent la truffe, et la sauce est crémée et liée au foie gras."
+  - titre: Morilles fraîches, surgelées ou en bocal
+    texte: "Compter environ 250 g de morilles fraîches ou surgelées pour 30 g de séchées. Sauter le trempage, mais garder les 15 min à l'eau bouillante."
+
+sources:
+  - titre: "La recette du tournedos Rossini (JDS)"
+    url: https://www.jds.fr/gastronomie/recettes/la-recette-du-tournedos-rossini-53052_A
+  - titre: "Tournedos Rossini au porto (Jardiner Malin)"
+    url: https://www.jardiner-malin.fr/recettes/tournedos-rossini.html
+  - titre: "Morilles : l'alerte de l'Anses sur la cuisson (e-santé)"
+    url: https://www.e-sante.fr/noel-vous-preparez-une-sauce-aux-morilles-lanses-alerte-sur-ce-geste-qui-peut-intoxiquer-vos-invites/actualite/615275
+
+voirAussi: [entrecote, confit-de-canard]
+
+assiette:
+  - role: feculent
+    choix: [pommes-de-terre-roties-graisse-canard, pommes-sarladaises, pommes-anna, pommes-dauphine, gratin-dauphinois, puree-maison, tagliatelles-au-beurre]
+    defaut: [pommes-de-terre-roties-graisse-canard]
+  - role: legume
+    choix: [chicons-braises, haricots-verts-persillade, puree-de-celeri, carottes-glacees, epinards-a-la-creme, salade-verte]
+    defaut: [chicons-braises]
