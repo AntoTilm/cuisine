@@ -24,12 +24,12 @@ ingredients:
       - { nom: Escalopes de foie gras cru, qte: 4, mode: chef, rayon: boucherie, note: "50 à 60 g pièce" }
   - groupe: La sauce
     items:
-      - { nom: Morilles séchées, qte: 30, unite: g, rayon: epicerie }
+      - { nom: Morilles séchées, qte: 30, unite: g, rayon: epicerie, note: "ou des cèpes, voir les notes" }
       - { nom: Échalote, qte: 2 }
       - { nom: Beurre, qte: 20, unite: g }
       - { nom: Cognac, qte: 3, unite: cs, cle: cognac }
       - { nom: Porto rouge, qte: 10, unite: cl, cle: porto }
-      - { nom: Fond de veau, qte: 20, unite: cl, cle: fond, note: "peu salé" }
+      - { nom: Fond de veau, qte: 20, unite: cl, cle: fond, note: "peu salé, ou fond de volaille" }
       - { nom: Crème entière liquide, qte: 20, unite: cl, cle: creme, note: "30 % ou plus" }
       - { nom: Sel }
 
@@ -102,6 +102,16 @@ notes:
     texte: "Le tournedos Rossini classique est posé sur du pain, coiffé de foie gras et de lamelles de truffe, avec une sauce au madère. Ici, les morilles remplacent la truffe, et la sauce est crémée et liée au foie gras."
   - titre: Morilles fraîches, surgelées ou en bocal
     texte: "Compter environ 250 g de morilles fraîches ou surgelées pour 30 g de séchées. Sauter le trempage, mais garder les 15 min à l'eau bouillante."
+
+  - titre: Avec des cèpes, sans morilles
+    texte: |
+      - Compter environ 300 g de cèpes frais ou surgelés, ou 30 g de séchés gonflés 30 min dans de l'eau tiède puis égouttés.
+      - Les émincer et les cuire 20 min à la poêle dans un peu de beurre : d'abord à feu vif pour chasser leur eau, puis à feu moyen jusqu'à ce qu'ils soient bien dorés.
+      - Les ajouter à la sauce en même temps que la crème, à la place des morilles. Le passage à l'eau bouillante n'est pas nécessaire.
+  - titre: Sans fond de veau
+    texte: "Le fond de volaille convient, à quantité égale, tout comme un bouillon cube de volaille maison dissous dans la même quantité d'eau chaude. La sauce sera un peu plus claire et plus légère. Comme le bouillon réduit, son sel se concentre : le faire peu corsé et ne saler qu'à la toute fin, après le foie gras."
+  - titre: Dans l'assiette
+    texte: "Des pommes de terre rôties à la graisse de canard et des chicons braisés : leur pointe d'amertume coupe le gras du foie gras et de la crème. Les deux se choisissent dans « Composer l'assiette », en haut de la page."
 
 sources:
   - titre: "La recette du tournedos Rossini (JDS)"
