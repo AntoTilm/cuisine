@@ -85,7 +85,7 @@ sources:
 
 assiette:
   - role: feculent
-    choix: [puree-maison, tagliatelles-au-beurre, pommes-grenaille, gratin-dauphinois, polenta-cremeuse, frites-maison, pommes-de-terre-hasselback, pommes-dauphine]
+    choix: [puree-maison, puree-moitie-beurre, tagliatelles-au-beurre, pommes-grenaille, gratin-dauphinois, polenta-cremeuse, frites-maison, pommes-de-terre-hasselback, pommes-dauphine]
     defaut: [puree-maison]
   - role: legume
     choix: [carottes-glacees, haricots-verts-persillade, salade-verte, salade-composee, puree-de-celeri]

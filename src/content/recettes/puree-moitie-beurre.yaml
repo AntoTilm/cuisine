@@ -1,0 +1,68 @@
+titre: Purée moitié beurre
+cuisine: francaise
+type: accompagnement
+famille: pommes-de-terre
+saison: hiver
+resume: "Autant de beurre que de pommes de terre, deux passages au tamis fin et un trait de crème pour finir. La purée des grandes tables, à servir en petites quenelles."
+portions:
+  base: 8
+
+ingredients:
+  - items:
+      - { nom: Pommes de terre, qte: 500, unite: g, note: "Ratte de préférence, sinon BF 15 ; de même taille", cle: pdt }
+      - { nom: Beurre doux, qte: 400, unite: g, note: "très froid, en petits dés", cle: beurre }
+      - { nom: Beurre doux, qte: 100, unite: g, note: "pour finir, froid lui aussi", cle: beurrefin }
+      - { nom: Crème entière liquide, qte: 10, unite: cl, cle: creme }
+      - { nom: Gros sel, qte: 1, unite: cs }
+      - { nom: Sel fin }
+      - { nom: Poivre blanc, mode: chef }
+
+simple:
+  temps: { preparation: 25, cuisson: 35 }
+  etapes:
+    - texte: "Laver {pdt} de pommes de terre sans les éplucher. Les couvrir d'eau froide, ajouter le gros sel et cuire 25 à 30 min à petits bouillons, jusqu'à ce qu'une lame les traverse."
+      minuteur: 1650
+    - "Les égoutter et les peler encore chaudes. Les écraser au presse-purée, puis passer la purée deux fois dans un chinois ou une passoire fine, en poussant avec le dos d'une louche. Jamais de mixeur : il rend la purée élastique."
+    - texte: "Remettre la purée dans la casserole et la sécher 3 min à feu doux, en remuant."
+      minuteur: 180
+    - "Toujours à feu très doux, incorporer {beurre} de beurre froid, quelques dés à la fois, en remuant vivement. Attendre que le beurre soit absorbé avant d'en remettre."
+    - "Chauffer la crème. Ajouter les derniers {beurrefin} de beurre, puis {creme} de crème chaude en filet. Goûter, saler et servir aussitôt."
+  astuces:
+    - "Si le beurre se sépare et que la purée brille d'huile : hors du feu, fouetter avec une ou deux cuillères de crème ou d'eau chaude, elle se reprend."
+
+chef:
+  temps: { preparation: 40, cuisson: 40 }
+  etapes:
+    - titre: Cuire en robe
+      texte: "Laver {pdt} de Rattes sans les éplucher. Départ à l'eau froide avec le gros sel, puis 25 à 30 min à frémissement : la peau les empêche de se gorger d'eau."
+      minuteur: 1650
+    - titre: Premier passage
+      texte: "Les peler brûlantes, une par une, et les passer aussitôt au moulin à légumes, grille la plus fine, puis au tamis fin à l'aide d'une corne."
+    - titre: Dessécher
+      texte: "Remuer la purée 4 à 5 min à la spatule sur feu doux. Elle doit se détacher de la casserole et laisser un léger voile au fond : moins il reste d'eau, plus elle prend de beurre."
+      minuteur: 270
+    - titre: Monter au beurre
+      texte: "À feu très doux, incorporer {beurre} de beurre très froid, une poignée de dés à la fois, en travaillant vigoureusement. La purée doit rester chaude sans jamais bouillir."
+    - titre: Second passage
+      texte: "Repasser la purée beurrée au tamis fin ou au chinois, au-dessus d'une casserole propre et tiède : c'est ce passage qui la rend parfaitement lisse."
+    - titre: Finir au beurre et à la crème
+      texte: "Sur feu très doux, fouetter avec les derniers {beurrefin} de beurre, puis {creme} de crème chaude en filet, jusqu'à ce que la purée soit souple et brillante. Sel fin, un peu de poivre blanc."
+  astuces:
+    - "Un tamis plat est plus facile qu'un chinois : la purée y passe à plat, à la corne, sans refroidir."
+    - "Pour l'attendre 20 à 30 min : au bain-marie tiède, un film au contact, puis un coup de fouet avec un trait de crème chaude."
+
+notes:
+  - titre: D'où vient le moitié-moitié
+    texte: "La recette publiée de Joël Robuchon, la plus célèbre, compte 250 g de beurre par kilo de pommes de terre : c'est la version grande cuisine de la Purée maison. Le moitié-moitié est attribué à Guy Savoy par des amateurs sur le forum eGullet, sans recette écrite. Les quantités et la finition à la crème sont donc une mise au point du carnet, à ajuster au premier essai."
+  - titre: Une petite portion suffit
+    texte: "Il y a environ 60 g de beurre par personne : servir deux belles cuillerées, à côté d'une viande et d'un légume vert. Pour une version plus légère, s'arrêter à 250 g de beurre en tout, soit une part de beurre pour deux de pommes de terre."
+
+sources:
+  - titre: "Les purées de Robuchon et de Savoy, discussion (eGullet, en anglais)"
+    url: https://forums.egullet.org/topic/78277-joel-robuchons-mashed-potatoes/page/2
+  - titre: "Secrets de cuisine : la purée de Joël Robuchon (Slate)"
+    url: https://www.slate.fr/story/67609/robuchon-puree-recette-secrets-de-cuisine
+  - titre: "La purée au beurre et à la crème du bistrot Bouchon (Saveur, en anglais)"
+    url: https://www.saveur.com/article/recipes/bouchon-bistro-pomme-puree-mashed-potatoes
+
+voirAussi: [puree-maison, pommes-anna]

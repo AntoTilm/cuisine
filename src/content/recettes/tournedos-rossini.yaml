@@ -115,7 +115,7 @@ voirAussi: [entrecote, confit-de-canard]
 
 assiette:
   - role: feculent
-    choix: [pommes-de-terre-roties-graisse-canard, pommes-sarladaises, pommes-anna, pommes-dauphine, gratin-dauphinois, puree-maison, tagliatelles-au-beurre]
+    choix: [pommes-de-terre-roties-graisse-canard, pommes-sarladaises, pommes-anna, pommes-dauphine, gratin-dauphinois, puree-maison, puree-moitie-beurre, tagliatelles-au-beurre]
     defaut: [pommes-de-terre-roties-graisse-canard]
   - role: legume
     choix: [chicons-braises, haricots-verts-persillade, puree-de-celeri, carottes-glacees, epinards-a-la-creme, salade-verte]
