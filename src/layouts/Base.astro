@@ -74,6 +74,9 @@ const titreComplet = titre === 'Carnet de cuisine' ? titre : `${titre} · Carnet
       </div>
     </footer>
 
+    <section class="minuteurs-en-cours" id="minuteurs-en-cours" aria-label="Minuteurs en cours" data-base={lien()} hidden></section>
+    <p class="visuellement-cache" id="minuteurs-annonce" role="status"></p>
+
     <nav class="barre-bas" aria-label="Pages principales">
       {
         onglets.map((o) => (
@@ -103,6 +106,7 @@ const titreComplet = titre === 'Carnet de cuisine' ? titre : `${titre} · Carnet
     }
     <script>
       import { nombreDansLaListe } from '../scripts/stockage.js';
+      import '../scripts/barre-minuteurs.js';
       const badges = document.querySelectorAll('[data-compteur-liste]');
       const maj = () => {
         const n = nombreDansLaListe();

@@ -84,6 +84,37 @@ export function basculerFavori(slug) {
   return !present;
 }
 
+// Une cuisson dure rarement plus d'une demi-journée : au-delà, minuteurs et étapes cochées sont oubliés.
+const CLE_MINUTEURS = 'carnet:minuteurs';
+const CLE_ETAPES = 'carnet:etapes';
+const PERIME = 12 * 3600 * 1000;
+
+export function lireMinuteurs() {
+  const l = lire(CLE_MINUTEURS, []);
+  return Array.isArray(l) ? l.filter((m) => m?.id && m.fin > Date.now() - PERIME) : [];
+}
+
+export function ecrireMinuteurs(minuteurs) {
+  ecrire(CLE_MINUTEURS, minuteurs);
+}
+
+function lireToutesLesEtapes() {
+  const e = lire(CLE_ETAPES, {});
+  return Object.fromEntries(Object.entries(e && typeof e === 'object' ? e : {}).filter(([, x]) => x?.le > Date.now() - PERIME));
+}
+
+/** Les étapes déjà cochées d'une recette : { simple: [0, 1], chef: [] }. */
+export function lireEtapes(slug) {
+  return lireToutesLesEtapes()[slug]?.faites ?? {};
+}
+
+export function ecrireEtapes(slug, faites) {
+  const e = lireToutesLesEtapes();
+  if (Object.values(faites).some((l) => l.length)) e[slug] = { le: Date.now(), faites };
+  else delete e[slug];
+  ecrire(CLE_ETAPES, e);
+}
+
 export function lireMenu() {
   const m = lire(CLE_MENU, null);
   return m && typeof m === 'object' ? m : null;

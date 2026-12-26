@@ -1,4 +1,7 @@
 // Mode cuisine : une étape à la fois, en grand, avec les minuteurs et l'écran allumé.
+import { minuteursLances, libelleReste, estFini } from './minuteur.js';
+import { lienMinuteur } from './barre-minuteurs.js';
+
 const article = document.querySelector('article.recette');
 const boite = document.getElementById('mode-cuisine');
 
@@ -12,6 +15,7 @@ if (article && boite) {
   const precedent = $('[data-c-precedent]');
   const suivant = $('[data-c-suivant]');
   const ingredients = $('[data-c-ingredients]');
+  const { slug } = JSON.parse(document.getElementById('donnees-recette').textContent);
   let etapes = [];
   let i = 0;
   let suivi = null;
@@ -64,15 +68,18 @@ if (article && boite) {
       copies[k].dataset.etat = b.dataset.etat;
       copies[k].setAttribute('aria-label', b.getAttribute('aria-label'));
     });
-    const actifs = etapes.flatMap((e, n) => boutons(e).map((b) => ({ b, n }))).filter((x) => x.n !== i && ['marche', 'fini'].includes(x.b.dataset.etat));
+    // Les autres minuteurs : ceux des étapes voisines, et ceux de la recette d'à côté.
+    const ici = (m) => m.slug === slug && m.mode === article.dataset.mode;
+    const actifs = minuteursLances().filter((m) => !ici(m) || m.etape !== i + 1);
     while (encours.children.length > actifs.length) encours.lastElementChild.remove();
-    actifs.forEach((x, k) => {
+    actifs.forEach((m, k) => {
       const li = encours.children[k] || encours.appendChild(document.createElement('button'));
       li.type = 'button';
       li.className = 'puce';
-      li.dataset.n = String(x.n);
-      li.dataset.etat = x.b.dataset.etat;
-      const t = `Étape ${x.n + 1} : ${x.b.textContent.replace(/[■▶]/g, '').trim()}`;
+      li.dataset.n = ici(m) ? String(m.etape - 1) : '';
+      li.dataset.lien = ici(m) ? '' : lienMinuteur(m);
+      li.dataset.etat = estFini(m) ? 'fini' : 'marche';
+      const t = `${ici(m) ? `Étape ${m.etape}` : m.titre} : ${libelleReste(m)}`;
       if (li.textContent !== t) li.textContent = t;
     });
   }
@@ -130,7 +137,8 @@ if (article && boite) {
   precedent.addEventListener('click', reculer);
   encours.addEventListener('click', (ev) => {
     const b = ev.target.closest('button');
-    if (b) montrer(Number(b.dataset.n));
+    if (b?.dataset.lien) location.href = b.dataset.lien;
+    else if (b) montrer(Number(b.dataset.n));
   });
   boite.addEventListener('keydown', (ev) => {
     if (ev.key === 'ArrowRight') avancer();

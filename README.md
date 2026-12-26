@@ -9,6 +9,8 @@ Mes recettes, tirées de mon fichier Excel (`sources/Recettes EXCEL2.xlsx`) et m
   dans une liste globale qui additionne toutes les recettes choisies (page *Liste de courses*). La liste est
   enregistrée dans le navigateur de l'appareil.
 - Minuteurs dans les étapes, étapes à cocher dans la marge, calculateur de cuisson pour l'entrecôte.
+- Un minuteur lancé continue sur les autres pages du site, dans une barre en bas de l'écran, et sonne jusqu'à ce qu'on
+  réponde. Il faut garder une page du site ouverte et l'écran allumé : un navigateur en veille ne sonne pas.
 - Page *Accompagnements* : tout par famille, et « Que servir avec… ? » pour un plat donné.
 - Page *Menu* : des repas complets tirés du carnet, à garder ou à changer, versés d'un coup dans la liste de courses.
 - *Cuisiner pas à pas* sur chaque recette : une étape à la fois, en grand, écran allumé, minuteurs compris.

@@ -373,7 +373,7 @@ const calcul = textesCalcul(3, 'saignant');
               {r[m.id].etapes.map((e: any, i: number) => {
                 const etape = typeof e === 'string' ? { texte: e } : e;
                 return (
-                  <li class="etape">
+                  <li class="etape" id={`etape-${m.id}-${i + 1}`}>
                     <button class="numero" type="button" aria-pressed="false" aria-label={`Étape ${i + 1} : marquer comme faite`}>
                       {i + 1}
                     </button>

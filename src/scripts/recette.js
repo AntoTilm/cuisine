@@ -2,7 +2,7 @@
 import { formater } from '../lib/quantites.js';
 import { lignesRecette, fusionner, parRayon, texteQuantite, enTexte } from '../lib/courses.js';
 import { textesCalcul } from '../lib/entrecote.js';
-import { modePrefere, memoriserMode, ajouterRecette, dansLaListe, lireFavoris, basculerFavori } from './stockage.js';
+import { modePrefere, memoriserMode, ajouterRecette, dansLaListe, lireFavoris, basculerFavori, lireEtapes, ecrireEtapes } from './stockage.js';
 import { brancherMinuteurs } from './minuteur.js';
 import { personnes } from '../lib/assiette.js';
 
@@ -206,13 +206,31 @@ if (article) {
   );
 
   // --- Étapes cochées dans la marge -------------------------------------
-  article.querySelectorAll('.etape .numero').forEach((n) =>
-    n.addEventListener('click', () => {
-      const fait = n.getAttribute('aria-pressed') !== 'true';
-      n.setAttribute('aria-pressed', String(fait));
-      n.closest('.etape').classList.toggle('faite', fait);
-    }),
-  );
+  // Gardées une demi-journée : on les retrouve en revenant de la recette d'à côté.
+  const listesEtapes = [...article.querySelectorAll('.etapes')];
+  const cocher = (n, fait) => {
+    n.setAttribute('aria-pressed', String(fait));
+    n.closest('.etape').classList.toggle('faite', fait);
+  };
+  const dejaFaites = lireEtapes(recette.slug);
+  listesEtapes.forEach((l) => {
+    const numeros = [...l.querySelectorAll('.numero')];
+    numeros.forEach((n, i) => {
+      if (dejaFaites[l.dataset.version]?.includes(i)) cocher(n, true);
+      n.addEventListener('click', () => {
+        cocher(n, n.getAttribute('aria-pressed') !== 'true');
+        ecrireEtapes(
+          recette.slug,
+          Object.fromEntries(
+            listesEtapes.map((x) => [
+              x.dataset.version,
+              [...x.querySelectorAll('.numero')].flatMap((y, j) => (y.getAttribute('aria-pressed') === 'true' ? [j] : [])),
+            ]),
+          ),
+        );
+      });
+    });
+  });
 
   // --- Calculateur de cuisson -------------------------------------------
   const calc = article.querySelector('.calculateur');
@@ -274,7 +292,23 @@ if (article) {
   window.addEventListener('carnet:liste', majEtatListe);
   window.addEventListener('storage', majEtatListe);
 
-  brancherMinuteurs(article);
+  brancherMinuteurs(article, recette);
   majQuantites();
   appliquerMode(mode, false);
+
+  // --- Revenir à l'étape d'un minuteur --------------------------------------
+  const allerA = (ancre) => {
+    const li = /^#etape-(simple|chef)-\d+$/.test(ancre) && document.querySelector(ancre);
+    if (!li) return;
+    li.scrollIntoView({ block: 'center' });
+    li.querySelector('.numero').focus({ preventScroll: true });
+  };
+  document.getElementById('minuteurs-en-cours').addEventListener('click', (ev) => {
+    const a = ev.target.closest('a');
+    if (a?.dataset.slug !== recette.slug) return;
+    ev.preventDefault();
+    if (a.dataset.mode !== mode) appliquerMode(a.dataset.mode, false);
+    allerA(a.hash);
+  });
+  allerA(location.hash);
 }
