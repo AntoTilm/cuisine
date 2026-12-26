@@ -115,6 +115,16 @@ export function ecrireEtapes(slug, faites) {
   ecrire(CLE_ETAPES, e);
 }
 
+/** L'heure du repas, gardée d'une recette à l'autre : « 19:30 ». */
+export function lireHeure() {
+  const h = lire('carnet:heure', '');
+  return /^\d\d:\d\d$/.test(h) ? h : '19:30';
+}
+
+export function ecrireHeure(h) {
+  ecrire('carnet:heure', h);
+}
+
 export function lireMenu() {
   const m = lire(CLE_MENU, null);
   return m && typeof m === 'object' ? m : null;

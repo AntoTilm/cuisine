@@ -1593,6 +1593,62 @@ select {
   color: var(--craie);
 }
 
+/* « À table à 19 h 30 » : quand commencer chaque plat. */
+.ardoise-heure {
+  grid-column: 1 / -1;
+  padding-top: 18px;
+  border-top: 1.5px dashed var(--craie-trait);
+}
+.ardoise-heure label {
+  font-family: var(--f-titre);
+  font-size: 1.3rem;
+  color: #e8c983;
+}
+.ardoise-heure input {
+  font: inherit;
+  margin-left: 8px;
+  padding: 4px 10px;
+  min-height: 44px;
+  color: var(--craie);
+  background: transparent;
+  border: 1.5px solid var(--craie-trait);
+  border-radius: 6px;
+  color-scheme: dark;
+}
+.ardoise-heure ol {
+  list-style: none;
+  margin: 14px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+.ardoise-heure li {
+  display: grid;
+  grid-template-columns: minmax(4.6rem, auto) minmax(0, 1fr);
+  gap: 0 16px;
+  align-items: baseline;
+}
+.ardoise-heure li b {
+  grid-row: 1 / span 2;
+  max-width: 7.5rem;
+  color: var(--craie);
+  font-variant-numeric: tabular-nums;
+}
+.ardoise-heure .horaire-titre {
+  color: var(--craie);
+}
+.ardoise-heure .horaire-detail,
+.ardoise-heure p {
+  color: var(--craie-douce);
+  font-size: 0.92rem;
+}
+.ardoise-heure .horaire-detail {
+  grid-column: 2;
+}
+.ardoise-heure p {
+  margin-top: 12px;
+}
+
 /* Accompagnements rangés sous leur plat dans la liste de courses. */
 .recette-liste.accompagnement {
   padding-left: 18px;

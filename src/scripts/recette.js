@@ -2,9 +2,10 @@
 import { formater } from '../lib/quantites.js';
 import { lignesRecette, fusionner, parRayon, texteQuantite, enTexte } from '../lib/courses.js';
 import { textesCalcul } from '../lib/entrecote.js';
-import { modePrefere, memoriserMode, ajouterRecette, dansLaListe, lireFavoris, basculerFavori, lireEtapes, ecrireEtapes } from './stockage.js';
+import { modePrefere, memoriserMode, ajouterRecette, dansLaListe, lireFavoris, basculerFavori, lireEtapes, ecrireEtapes, lireHeure, ecrireHeure } from './stockage.js';
 import { brancherMinuteurs } from './minuteur.js';
 import { personnes } from '../lib/assiette.js';
+import { horaire, detail, heure, jour, MARGE } from '../lib/horaire.js';
 
 const article = document.querySelector('article.recette');
 if (article) {
@@ -70,6 +71,64 @@ if (article) {
     });
   }
 
+  // --- À table à… : quand commencer chaque plat ------------------------------
+  const blocHeure = article.querySelector('[data-horaire]');
+  const champHeure = article.querySelector('[data-heure]');
+  function majHoraire() {
+    if (!blocHeure) return;
+    const plats = [recette, ...accompagnementsAAcheter().map((a) => a.recette)].map((r) => ({ slug: r.slug, titre: r.titre, temps: r.temps[mode] }));
+    const [h, m] = (champHeure.value || '19:30').split(':').map(Number);
+    const fin = h * 60 + m;
+    const l = horaire(plats, fin);
+    const creer = (quand, titre, texte, lien) => {
+      const li = document.createElement('li');
+      const b = document.createElement('b');
+      b.textContent = quand;
+      const t = document.createElement(lien ? 'a' : 'span');
+      t.className = 'horaire-titre';
+      t.textContent = titre;
+      if (lien) t.href = lien;
+      li.append(b, t);
+      if (texte) {
+        const d = document.createElement('span');
+        d.className = 'horaire-detail';
+        d.textContent = texte;
+        li.append(d);
+      }
+      return li;
+    };
+    article.querySelector('[data-depart]').replaceChildren(
+      ...l.map((p) => {
+        // Personne ne se lève à 4 h pour un bourguignon : il se fait aussi bien la veille.
+        const nuit = ((p.debut % 1440) + 1440) % 1440 < 420 && (p.temps.attente >= 240 || p.temps.cuisson >= 120);
+        const avance = fin - MARGE - p.pret >= 15 ? ` ; prêt vers ${heure(p.pret)}` : '';
+        const a = p.slug !== recette.slug && article.querySelector(`[data-menu="${p.slug}"] a`);
+        return creer([jour(p.debut), heure(p.debut)].filter(Boolean).join(', '), p.titre, detail(p) + avance + (nuit ? (p.debut < 0 ? ' ; ou le soir d’avant' : ' ; ou la veille au soir') : ''), a && a.href);
+      }),
+      creer(heure(fin), 'À table', ''),
+    );
+    // Trop tard pour ce soir ? On dit quand ce serait prêt en commençant maintenant.
+    const d = new Date();
+    const ici = d.getHours() * 60 + d.getMinutes();
+    const debut = Math.min(...l.map((p) => p.debut));
+    const note = article.querySelector('[data-horaire-note]');
+    note.textContent =
+      fin > ici && debut < ici
+        ? `En commençant maintenant, ce serait prêt vers ${heure(Math.ceil((ici + fin - debut) / 5) * 5)}${ici + fin - debut >= 1440 ? ', demain' : ''}.`
+        : l.length > 1
+          ? `Pour une personne seule en cuisine, avec ${MARGE} min de marge.`
+          : `Avec ${MARGE} min de marge.`;
+    blocHeure.hidden = false;
+  }
+  if (champHeure) {
+    champHeure.value = lireHeure();
+    champHeure.addEventListener('change', () => {
+      if (champHeure.value) ecrireHeure(champHeure.value);
+      majHoraire();
+    });
+    setInterval(() => document.visibilityState === 'visible' && majHoraire(), 60000);
+  }
+
   // --- Quantités ------------------------------------------------------------
   function majQuantites() {
     const f = portions / base;
@@ -83,6 +142,7 @@ if (article) {
   // --- Liste de courses de la recette --------------------------------------
   function majCourses() {
     majAssiette();
+    majHoraire();
     const avec = accompagnementsAAcheter();
     const lignes = [
       ...lignesRecette(recette, portions, mode),

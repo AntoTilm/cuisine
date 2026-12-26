@@ -115,6 +115,7 @@ export function donneesClient(entree) {
     titre: r.titre,
     portions: r.portions,
     ingredients: r.ingredients,
+    temps: { simple: r.simple.temps, chef: r.chef.temps },
   };
 }
 

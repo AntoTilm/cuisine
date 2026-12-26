@@ -43,7 +43,8 @@ const noms = {
   ...Object.fromEntries([...parSlug].map(([s, r]) => [s, r.data.titre])),
   ...Object.fromEntries(Object.entries(HORS_RECETTE).map(([s, x]) => [s, x.titre])),
 };
-const donnees = { plats, noms, horsRecette: Object.keys(HORS_RECETTE) };
+const temps = Object.fromEntries([...parSlug].map(([s, r]) => [s, { simple: r.data.simple.temps, chef: r.data.chef.temps }]));
+const donnees = { plats, noms, temps, horsRecette: Object.keys(HORS_RECETTE) };
 ---
 
 <Base titre="Menu de la semaine" description="Des repas complets tirés du carnet, avec une seule liste de courses." page="menu">

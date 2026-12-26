@@ -66,9 +66,8 @@ const titreComplet = titre === 'Carnet de cuisine' ? titre : `${titre} · Carnet
         <p>Recettes tirées de mon fichier Excel, mises au propre.</p>
         {resteDesIdees && <p><a href={lien('idees/')}>Les recettes encore à écrire</a></p>}
         <p>
-          Tout récupérer :
-          <a href={lien('telecharger/carnet-de-cuisine.docx')} download>le carnet complet (Word)</a>
-          ·
+          Tout récupérer :{' '}
+          <a href={lien('telecharger/carnet-de-cuisine.docx')} download>le carnet complet (Word)</a>{' · '}
           <a href={lien('telecharger/recettes.json')} download>les données brutes (JSON)</a>
         </p>
       </div>

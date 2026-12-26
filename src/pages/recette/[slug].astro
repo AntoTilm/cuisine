@@ -263,6 +263,11 @@ const calcul = textesCalcul(3, 'saignant');
                   )),
                 )}
               </ul>
+              <div class="ardoise-heure" data-horaire hidden>
+                <label>À table à <input type="time" step="300" value="19:30" data-heure /></label>
+                <ol data-depart></ol>
+                <p data-horaire-note></p>
+              </div>
               {(r.assiette || r.comprend) && !r.varianteDe && (
                 <p class="ardoise-pied">
                   <a href={lien(`accompagnements/?plat=${slug}`)}>Voir les accompagnements en détail</a>
