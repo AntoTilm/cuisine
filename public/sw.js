@@ -2,7 +2,7 @@
 // Le réseau passe toujours en premier pour les pages, donc une recette corrigée s'affiche tout de suite.
 const CACHE = 'carnet-v1';
 const RACINE = new URL('./', self.location).href;
-const PAGES = ['', 'accompagnements/', 'menu/', 'liste-de-courses/'].map((p) => RACINE + p);
+const PAGES = ['', 'accompagnements/', 'menu/', 'recevoir/', 'liste-de-courses/'].map((p) => RACINE + p);
 
 const sansRequete = (url) => {
   const u = new URL(url);

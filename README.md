@@ -13,6 +13,8 @@ Mes recettes, tirées de mon fichier Excel (`sources/Recettes EXCEL2.xlsx`) et m
   réponde. Il faut garder une page du site ouverte et l'écran allumé : un navigateur en veille ne sonne pas.
 - Page *Accompagnements* : tout par famille, et « Que servir avec… ? » pour un plat donné.
 - Page *Menu* : des repas complets tirés du carnet, à garder ou à changer, versés d'un coup dans la liste de courses.
+- Page *Recevoir* (depuis le menu) : une entrée, un plat et un dessert, avec l'heure de chaque geste du soir. Tout se
+  prépare avant l'arrivée des invités ; pendant le repas, il ne reste qu'à lancer une cuisson ou à cuire à la minute.
 - *À table à 19 h 30* : sous « Composer l'assiette », l'heure où commencer chaque plat pour que tout soit prêt ensemble,
   avec une seule personne en cuisine (`src/lib/horaire.js`). Le calcul vient des `temps` de chaque recette : préparation,
   cuisson, attente.

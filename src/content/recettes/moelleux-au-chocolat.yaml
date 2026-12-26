@@ -8,6 +8,7 @@ portions:
   pluriel: gâteaux
   pas: 1
   min: 1
+  parPersonne: 0.1667  # un moule de 20 à 22 cm, 6 parts
 
 ingredients:
   - groupe: Le gâteau

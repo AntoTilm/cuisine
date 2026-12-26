@@ -38,6 +38,45 @@ export function detail({ temps: { preparation = 0, cuisson = 0, attente = 0 } })
   return l.length < 2 ? l.join('') : `${l.slice(0, -1).join(', ')} et ${l[l.length - 1]}`;
 }
 
+/**
+ * Un repas à plusieurs services : plats = [{ titre, temps, service }], `service` en minutes après l'heure du repas.
+ * Tout se prépare avant de passer à table ; ensuite, il ne reste qu'à lancer une cuisson, ou à cuire ce qui se mange aussitôt.
+ * Renvoie les gestes dans l'ordre : { a, geste: 'preparer' | 'lancer' | 'cuire' | 'servir', duree, plat | plats }.
+ */
+export function deroule(plats, fin) {
+  const avant = fin - MARGE;
+  const occupes = new Map(); // service → début de la dernière cuisson courte placée
+  const gestes = [];
+  const l = [...plats].reverse().map((plat) => {
+    const { preparation = 0, cuisson = 0, attente = 0 } = plat.temps;
+    const servi = fin + plat.service;
+    const pendant = plat.service > 0;
+    const minute = pendant && !cuisson && !attente && preparation <= 10; // un milk-shake n'attend pas
+    if (pendant && (minute || (cuisson && cuisson <= COURTE))) {
+      const duree = minute ? preparation : cuisson;
+      const debut = (occupes.get(servi) ?? servi - 5) - duree;
+      occupes.set(servi, debut);
+      gestes.push({ a: debut, geste: minute ? 'minute' : 'cuire', duree, plat });
+      return minute ? null : { plat, actif: preparation, limite: Math.min(avant, debut - attente) };
+    }
+    const court = cuisson <= COURTE;
+    const libre = attente + (court ? 0 : cuisson);
+    const lancer = servi - (pendant ? 5 : MARGE) - libre;
+    if (!court && lancer > avant) gestes.push({ a: Math.floor(lancer / 5) * 5, geste: 'lancer', duree: cuisson, plat });
+    return { plat, actif: preparation + (court ? cuisson : 0), limite: Math.min(avant, lancer) };
+  });
+  const prep = l.filter(Boolean).sort((a, b) => b.limite - a.limite || a.actif - b.actif);
+  let occupe = avant;
+  for (const x of prep) {
+    const debut = Math.floor((Math.min(occupe, x.limite) - x.actif) / 5) * 5;
+    occupe = debut;
+    gestes.push({ a: debut, geste: 'preparer', duree: x.actif, plat: x.plat });
+  }
+  for (const s of [...new Set(plats.map((p) => p.service))]) gestes.push({ a: fin + s, geste: 'servir', plats: plats.filter((p) => p.service === s) });
+  const rang = { servir: 0, lancer: 1, preparer: 2, cuire: 3, minute: 3 };
+  return gestes.sort((a, b) => a.a - b.a || rang[a.geste] - rang[b.geste]);
+}
+
 const deux = (n) => String(n).padStart(2, '0');
 /** 1090 → « 18 h 10 » ; les minutes d'un autre jour sont ramenées dans la journée. */
 export function heure(min) {

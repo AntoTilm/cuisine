@@ -1,50 +1,10 @@
 ---
 import Base from '../layouts/Base.astro';
-import { recettesListees, toutesLesRecettes, dureeSimple, lien } from '../lib/recettes.js';
-import { HORS_RECETTE } from '../lib/assiette.js';
-import { FAMILLES } from '../data/accompagnements.js';
-import { cuisine } from '../data/cuisines.js';
+import { lien } from '../lib/recettes.js';
+import { donneesRepas } from '../lib/repas.js';
 
-const parSlug = new Map((await toutesLesRecettes()).map((r) => [r.id, r]));
-const roleDe = (slug?: string) => {
-  const f = slug && parSlug.get(slug)?.data.famille;
-  return f ? FAMILLES[f as keyof typeof FAMILLES].role : null;
-};
-
-// Les plats d'un soir : pas les brunchs.
-const HORS_MENU = new Set(['petit-dejeuner-saumon-oeufs-bacon', 'oeufs-benedicte']);
-const plats = (await recettesListees())
-  .filter((r) => r.data.type === 'plat' && !HORS_MENU.has(r.id))
-  .map((r) => {
-    const comprend = r.data.comprend ?? [];
-    const groupes = (r.data.assiette ?? [])
-      .map((g) => {
-        // Un repas complet : le choix habituel du plat, sinon un accompagnement tiré au sort s'il en manque un.
-        const manque =
-          (g.role === 'feculent' && !comprend.length) || (g.role === 'legume' && !comprend.some((c) => roleDe(c.recette) === 'legume'));
-        return g.defaut.length ? { toujours: g.defaut } : manque ? { parmi: g.choix.filter((s) => !(s in HORS_RECETTE)) } : null;
-      })
-      .filter(Boolean);
-    const p = r.data.portions;
-    return {
-      slug: r.id,
-      titre: r.data.titre,
-      cuisine: r.data.cuisine,
-      nomCuisine: cuisine(r.data.cuisine)?.nom,
-      saison: r.data.saison ?? '',
-      duree: dureeSimple(r),
-      attente: r.data.simple.temps.attente,
-      comprend: comprend.map((c) => c.nom),
-      groupes,
-      portions: { parPersonne: p.parPersonne, pas: p.pas, min: p.min ?? p.pas },
-    };
-  });
-const noms = {
-  ...Object.fromEntries([...parSlug].map(([s, r]) => [s, r.data.titre])),
-  ...Object.fromEntries(Object.entries(HORS_RECETTE).map(([s, x]) => [s, x.titre])),
-};
-const temps = Object.fromEntries([...parSlug].map(([s, r]) => [s, { simple: r.data.simple.temps, chef: r.data.chef.temps }]));
-const donnees = { plats, noms, temps, horsRecette: Object.keys(HORS_RECETTE) };
+const { plats, noms, temps, horsRecette } = await donneesRepas();
+const donnees = { plats, noms, temps, horsRecette };
 ---
 
 <Base titre="Menu de la semaine" description="Des repas complets tirés du carnet, avec une seule liste de courses." page="menu">
@@ -53,6 +13,7 @@ const donnees = { plats, noms, temps, horsRecette: Object.keys(HORS_RECETTE) };
       <div class="dans-la-marge">
         <h1>Menu de la semaine</h1>
         <p class="chapeau">Des repas complets tirés du carnet. Garde ceux qui te plaisent, change les autres, puis envoie tout sur la liste de courses.</p>
+        <p class="chapeau">Des invités ? <a href={lien('recevoir/')}>Compose une entrée, un plat et un dessert</a>, avec l’heure de chaque geste.</p>
       </div>
     </div>
   </section>

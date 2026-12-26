@@ -1,0 +1,71 @@
+---
+import Base from '../layouts/Base.astro';
+import { lien } from '../lib/recettes.js';
+import { donneesRepas } from '../lib/repas.js';
+
+const donnees = await donneesRepas();
+const COURS = [
+  { cle: 'entree', nom: 'L’entrée', liste: donnees.entrees, sans: 'Sans entrée' },
+  { cle: 'plat', nom: 'Le plat', liste: donnees.plats, sans: '' },
+  { cle: 'dessert', nom: 'Le dessert', liste: donnees.desserts, sans: 'Sans dessert' },
+];
+---
+
+<Base titre="Recevoir" description="Une entrée, un plat, un dessert, et l'heure de chaque geste quand on est seul en cuisine." page="menu">
+  <section class="tete-page seyes">
+    <div class="conteneur">
+      <div class="dans-la-marge">
+        <h1>Recevoir</h1>
+        <p class="chapeau">Une entrée, un plat, un dessert, et l’heure de chaque geste quand on est seul en cuisine. Tout se prépare avant l’arrivée des invités.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="conteneur page-menu" data-base={lien()}>
+    <form class="menu-reglages" id="reglages">
+      <label class="filtre-liste">Personnes
+        <select name="personnes">{[2, 3, 4, 5, 6, 7, 8, 10, 12].map((n) => <option value={n} selected={n === 6}>{n}</option>)}</select>
+      </label>
+      <label class="filtre-liste">À table à <input type="time" name="heure" step="300" value="19:30" /></label>
+      <button class="puce" type="button" id="hasard">Proposer un autre repas</button>
+    </form>
+
+    <ol class="menu-jours" id="cours">
+      {COURS.map((c) => (
+        <li class="menu-jour" data-cours={c.cle}>
+          <p class="menu-numero">{c.nom}</p>
+          <h2><a data-titre href="#"></a></h2>
+          <p class="menu-avec" data-avec></p>
+          <p class="menu-infos" data-infos></p>
+          <div class="menu-boutons">
+            <label class="filtre-liste"><span class="visuellement-cache">Choisir {c.nom.toLowerCase()}</span>
+              <select data-choix>
+                {c.sans && <option value="">{c.sans}</option>}
+                {c.liste.map((r: any) => <option value={r.slug}>{r.titre}</option>)}
+              </select>
+            </label>
+            <button class="puce" type="button" data-autre aria-label={`Changer ${c.nom.toLowerCase()}`}>Au hasard</button>
+          </div>
+        </li>
+      ))}
+    </ol>
+
+    <section class="soiree" aria-labelledby="titre-deroule">
+      <h2 id="titre-deroule">Le déroulé</h2>
+      <ol id="deroule"></ol>
+      <p class="menu-infos" id="note-deroule"></p>
+    </section>
+
+    <div class="menu-actions">
+      <button class="bouton" id="courses" type="button">Tout ajouter à ma liste de courses</button>
+      <button class="bouton secondaire" id="copier" type="button">Copier le déroulé</button>
+      <p id="ajoute" hidden><a href={lien('liste-de-courses/')}>Voir ma liste de courses</a></p>
+    </div>
+  </div>
+
+  <script type="application/json" id="donnees-repas" set:html={JSON.stringify(donnees).replace(/</g, '\\u003c')} />
+</Base>
+
+<script>
+  import '../scripts/recevoir.js';
+</script>

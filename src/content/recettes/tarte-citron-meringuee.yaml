@@ -8,6 +8,7 @@ portions:
   pluriel: tartes
   pas: 1
   min: 1
+  parPersonne: 0.125  # un moule de 24 cm, 8 parts
 
 ingredients:
   - groupe: La pâte

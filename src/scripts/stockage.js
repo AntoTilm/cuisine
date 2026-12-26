@@ -125,6 +125,16 @@ export function ecrireHeure(h) {
   ecrire('carnet:heure', h);
 }
 
+/** Le dernier repas composé sur la page « Recevoir » : { entree, plat, avec, dessert, personnes }. */
+export function lireRecevoir() {
+  const r = lire('carnet:recevoir', null);
+  return r && typeof r === 'object' ? r : null;
+}
+
+export function ecrireRecevoir(repas) {
+  ecrire('carnet:recevoir', repas);
+}
+
 export function lireMenu() {
   const m = lire(CLE_MENU, null);
   return m && typeof m === 'object' ? m : null;

@@ -2275,6 +2275,70 @@ select {
 .hasard-legende { display: block; margin: 16px 0 6px; color: var(--texte-doux); }
 .hasard-tirage textarea { width: 100%; box-sizing: border-box; font: inherit; font-size: 0.9rem; padding: 10px; background: var(--page); color: var(--texte); border: 1px solid var(--ligne); border-radius: var(--rayon); margin-bottom: 10px; }
 
+/* --- Recevoir : trois services et le déroulé du soir ------------------------------- */
+.menu-reglages input[type='time'] {
+  width: auto;
+  height: auto;
+  min-height: 44px;
+  padding: 4px 10px;
+  font: inherit;
+  color: var(--texte);
+  background: var(--surface);
+  border: 1.5px solid var(--ligne-forte);
+  border-radius: var(--rayon);
+}
+.menu-reglages .puce {
+  min-height: 44px;
+}
+.menu-boutons .puce {
+  white-space: nowrap;
+}
+.menu-boutons .filtre-liste {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.menu-boutons .filtre-liste select {
+  width: 100%;
+  min-height: 44px;
+}
+.soiree {
+  margin-top: 36px;
+  max-width: 46rem;
+}
+.soiree ol {
+  list-style: none;
+  margin: 14px 0 0;
+  padding: 0;
+}
+.soiree li {
+  display: grid;
+  grid-template-columns: 5.6rem minmax(0, 1fr);
+  gap: 0 16px;
+  padding-block: 10px;
+  border-top: 1px solid var(--ligne-forte);
+}
+.soiree li b {
+  grid-row: 1 / span 2;
+  font-variant-numeric: tabular-nums;
+}
+.soiree .horaire-detail {
+  grid-column: 2;
+  color: var(--texte-doux);
+  font-size: 0.92rem;
+}
+.soiree .geste-servir {
+  color: var(--marge);
+  font-weight: 700;
+}
+.soiree .geste-servir .horaire-detail {
+  color: var(--texte);
+  font-size: 1rem;
+  font-weight: 400;
+}
+.soiree > .menu-infos {
+  margin-top: 12px;
+}
+
 /* Tablette : le menu sur une ligne. */
 @media (min-width: 720px) and (max-width: 1023px) {
   .site-tete .conteneur {
