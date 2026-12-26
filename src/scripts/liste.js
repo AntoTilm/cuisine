@@ -221,5 +221,7 @@ if (racine) {
   });
 
   window.addEventListener('storage', rendre);
+  // Revenir en arrière rend la page telle qu'on l'avait quittée : sans relire, cocher un article effacerait la recette ajoutée entre-temps.
+  window.addEventListener('pageshow', (ev) => ev.persisted && rendre());
   rendre();
 }

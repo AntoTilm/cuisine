@@ -117,6 +117,7 @@ const titreComplet = titre === 'Carnet de cuisine' ? titre : `${titre} · Carnet
       };
       window.addEventListener('carnet:liste', maj);
       window.addEventListener('storage', maj);
+      window.addEventListener('pageshow', (ev) => ev.persisted && window.dispatchEvent(new CustomEvent('carnet:liste'))); // retour en arrière
       maj();
     </script>
   </body>
