@@ -64,5 +64,5 @@ comprend:
 
 assiette:
   - role: legume
-    choix: [salade-verte, salade-composee, haricots-verts-persillade]
+    choix: [salade-verte, salade-composee, haricots-verts-persillade, chicons-braises]
     defaut: [salade-verte]

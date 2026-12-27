@@ -85,4 +85,4 @@ assiette:
     choix: [pain, focaccia-genovese]
     defaut: [pain]
   - role: legume
-    choix: [salade-verte, salade-composee, haricots-verts-persillade, tian-provencal, peperonata]
+    choix: [salade-verte, salade-composee, haricots-verts-persillade, tian-provencal, peperonata, chicons-braises]

@@ -112,5 +112,5 @@ assiette:
     choix: [frites-maison, friterie, frites-au-four, puree-maison, croquettes-pommes-de-terre, pommes-dauphine, riz-pilaf]
     defaut: [frites-maison]
   - role: legume
-    choix: [salade-composee, salade-verte, petits-pois-a-la-francaise, carottes-glacees]
+    choix: [salade-composee, salade-verte, petits-pois-a-la-francaise, carottes-glacees, chicons-braises]
     defaut: [salade-composee]

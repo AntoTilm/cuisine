@@ -69,6 +69,6 @@ assiette:
     choix: [puree-maison, puree-moitie-beurre, polenta-cremeuse, ecrase-pommes-de-terre, gratin-dauphinois, roast-potatoes]
     defaut: [puree-maison]
   - role: legume
-    choix: [carottes-glacees, choux-de-bruxelles-lardons, epinards-a-la-creme, haricots-verts-persillade, puree-de-celeri]
+    choix: [carottes-glacees, choux-de-bruxelles-lardons, epinards-a-la-creme, haricots-verts-persillade, puree-de-celeri, chicons-braises]
   - role: autre
     choix: [yorkshire-puddings]

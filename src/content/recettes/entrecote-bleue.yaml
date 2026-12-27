@@ -123,4 +123,4 @@ assiette:
     choix: [gratin-dauphinois, pommes-sarladaises, pommes-de-terre-roties-graisse-canard, pommes-grenaille, pommes-de-terre-hasselback, croquettes-pommes-de-terre, pommes-anna, pommes-dauphine, frites-maison, puree-maison, puree-moitie-beurre]
     defaut: [gratin-dauphinois]
   - role: legume
-    choix: [haricots-verts-persillade, champignons-persillade, epinards-a-la-creme]
+    choix: [haricots-verts-persillade, champignons-persillade, epinards-a-la-creme, chicons-braises]
