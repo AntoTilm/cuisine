@@ -6,4 +6,11 @@
 #   cuisine: italienne
 #   note: "Une phrase qui donne envie."
 #   lien: https://www.youtube.com/watch?v=…
-[]
+- id: foie-gras-poele-baguette
+  titre: Foie gras poêlé sur baguette dorée dans son gras
+  cuisine: francaise
+  note: "En entrée : des tranches de foie gras cru saisies à sec, puis la baguette dorée dans le gras rendu. Fleur de sel et une touche sucrée-acide (figues, pomme poêlée ou balsamique). Pas d'ail ici, il couvrirait le foie gras."
+- id: soupe-de-poisson-croutons-rouille
+  titre: Soupe de poisson, croûtons à l'ail, rouille et emmental
+  cuisine: francaise
+  note: "Des tranches de baguette séchées au four et frottées à l'ail, tartinées de rouille et posées sur la soupe avec l'emmental râpé. En version gratinée, la rouille se met après le gril. À servir après le foie gras poêlé, en petites portions."
