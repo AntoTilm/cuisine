@@ -127,20 +127,16 @@ if (typeof window !== 'undefined') {
 }
 
 // --- Les boutons d'une recette -------------------------------------------------------------
-export function brancherMinuteurs(racine, { slug, titre }, page = slug) {
-  racine.querySelectorAll('.etapes').forEach((l) =>
-    [...l.children].forEach((li, i) => (li.dataset.cle = [slug, l.dataset.version, i + 1].join('|'))),
-  );
+export function brancherMinuteurs(racine, page, titres) {
   const boutons = [...racine.querySelectorAll('button.minuteur')].map((b) => {
     const li = b.closest('.etape');
-    const liste = b.closest('.etapes');
-    const mode = liste.dataset.version;
-    const etape = [...liste.children].indexOf(li) + 1;
+    const [slug, mode, n] = li.dataset.cle.split('|'); // la fiche d'où vient l'étape, pas forcément celle de la page
+    const etape = Number(n);
     const total = Number(b.dataset.s);
     const id = [slug, mode, etape, [...li.querySelectorAll('button.minuteur')].indexOf(b)].join('|');
     b.addEventListener('click', () => {
       if (lances.some((m) => m.id === id)) arreterMinuteur(id);
-      else lancerMinuteur({ id, slug, titre, mode, etape, page, retour: location.search, total });
+      else lancerMinuteur({ id, slug, titre: titres.get(slug), mode, etape, numero: li.querySelector('.numero').textContent.trim(), page, retour: location.search, total });
     });
     return { b, id, total };
   });

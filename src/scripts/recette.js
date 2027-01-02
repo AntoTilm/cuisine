@@ -60,6 +60,18 @@ if (article) {
     if (!choixAssiette.length) return;
     const actifs = new Set(choisis());
     article.querySelectorAll('[data-avec]').forEach((e) => (e.hidden = !actifs.has(e.dataset.avec)));
+    // La sauce est dans le déroulé du plat : on renumérote, et le titre le dit.
+    article.querySelectorAll('.etapes').forEach((l) =>
+      [...l.children].filter((li) => !li.hidden).forEach((li, i) => {
+        const b = li.querySelector('.numero');
+        b.textContent = String(i + 1);
+        b.setAttribute('aria-label', `Étape ${i + 1} : marquer comme faite`);
+      }),
+    );
+    const sauce = accompagnements.get([...actifs].find((s) => article.querySelector(`.de-sauce[data-avec="${s}"]`)));
+    article.querySelectorAll('[data-nom-partie]').forEach((e) => {
+      e.textContent = recette.titre + (sauce ? ` et ${sauce.titre[0].toLowerCase()}${sauce.titre.slice(1)}` : '');
+    });
     article.querySelectorAll('[data-menu]').forEach((li) => {
       li.hidden = !actifs.has(li.dataset.menu);
       const a = li.querySelector('[data-lien-accompagnement]');
@@ -78,7 +90,7 @@ if (article) {
   function majHoraire() {
     if (!blocHeure) return;
     const avec = accompagnementsAAcheter().map((a) => a.recette);
-    const sauce = avec.find((r) => DANS_LA_POELE.includes(r.slug));
+    const sauce = avec.find((r) => r.slug in DANS_LA_POELE);
     const plats = [...avec.filter((r) => r !== sauce), recette].reverse().map((r) => ({
       slug: r.slug,
       titre: r.titre,
@@ -92,20 +104,19 @@ if (article) {
     l.forEach((g) => g.plat && !debuts.has(g.plat.slug) && debuts.set(g.plat.slug, g.a));
     article.querySelectorAll('[data-partie]').forEach((e) => {
       const p = e.querySelector('[data-debut-texte]');
-      const enPoele = e.dataset.partie === sauce?.slug;
-      const a = debuts.get(enPoele ? recette.slug : e.dataset.partie);
+      const a = debuts.get(e.dataset.partie);
       p.hidden = a == null;
       if (a == null) return;
-      e.dataset.debut = String(enPoele ? a + 0.5 : a);
-      e.dataset.quand = enPoele ? 'au repos de la viande' : quand(a);
-      p.textContent = enPoele ? 'Dans la poêle du plat, pendant que la viande repose.' : `À commencer à ${heure(a)}${jour(a) ? ` (${jour(a)})` : ''}, pour manger à ${heure(fin)}.`;
+      e.dataset.debut = String(a);
+      e.dataset.quand = quand(a);
+      p.textContent = `À commencer à ${heure(a)}${jour(a) ? ` (${jour(a)})` : ''}, pour manger à ${heure(fin)}.`;
     });
     article.querySelector('[data-depart]').replaceChildren(
       ...l.map((g) => {
         const li = document.createElement('li');
         const b = document.createElement('b');
         b.textContent = quand(g.a);
-        const a = g.plat && document.getElementById(`partie-${g.plat.slug}`);
+        const a = g.plat && (document.getElementById(`partie-${g.plat.slug}`) || document.getElementById(`etape-${g.plat.slug}-${mode}-0`));
         const t = document.createElement(a ? 'a' : 'span');
         t.className = 'horaire-titre';
         t.textContent = g.geste === 'servir' ? 'À table' : titreGeste(g);
@@ -287,30 +298,24 @@ if (article) {
     n.setAttribute('aria-pressed', String(fait));
     n.closest('.etape').classList.toggle('faite', fait);
   };
-  const sections = [...article.querySelectorAll('[data-partie]')];
-  (sections.length ? sections : [article]).forEach((section) => {
-    const fiche = accompagnements.get(section.dataset.partie) ?? recette;
-    const listes = [...section.querySelectorAll('.etapes')];
-    const dejaFaites = lireEtapes(fiche.slug);
-    listes.forEach((l) => {
-      l.querySelectorAll('.numero').forEach((n, i) => {
-        if (dejaFaites[l.dataset.version]?.includes(i)) cocher(n, true);
-        n.addEventListener('click', () => {
-          cocher(n, n.getAttribute('aria-pressed') !== 'true');
-          ecrireEtapes(
-            fiche.slug,
-            Object.fromEntries(
-              listes.map((x) => [
-                x.dataset.version,
-                [...x.querySelectorAll('.numero')].flatMap((y, j) => (y.getAttribute('aria-pressed') === 'true' ? [j] : [])),
-              ]),
-            ),
-          );
-        });
+  const etapesDe = new Map(); // fiche → ses étapes, dans les deux versions
+  article.querySelectorAll('.etape').forEach((li) => {
+    const [fiche, version, n] = li.dataset.cle.split('|');
+    etapesDe.set(fiche, [...(etapesDe.get(fiche) ?? []), { version, i: Number(n) - 1, numero: li.querySelector('.numero') }]);
+  });
+  etapesDe.forEach((etapes, fiche) => {
+    const dejaFaites = lireEtapes(fiche);
+    etapes.forEach(({ version, i, numero }) => {
+      if (dejaFaites[version]?.includes(i)) cocher(numero, true);
+      numero.addEventListener('click', () => {
+        cocher(numero, numero.getAttribute('aria-pressed') !== 'true');
+        const faites = { simple: [], chef: [] };
+        etapes.forEach((e) => e.numero.getAttribute('aria-pressed') === 'true' && faites[e.version].push(e.i));
+        ecrireEtapes(fiche, faites);
       });
     });
-    brancherMinuteurs(section, fiche, recette.slug);
   });
+  brancherMinuteurs(article, recette.slug, new Map([recette, ...accompagnements.values()].map((f) => [f.slug, f.titre])));
 
   // --- Calculateur de cuisson -------------------------------------------
   const calc = article.querySelector('.calculateur');

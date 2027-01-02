@@ -116,7 +116,7 @@ if (article && boite) {
       li.dataset.n = n >= 0 ? String(n) : '';
       li.dataset.lien = n >= 0 ? '' : lienMinuteur(m);
       li.dataset.etat = estFini(m) ? 'fini' : 'marche';
-      const t = `${voisine ? `Étape ${m.etape}` : m.titre} : ${libelleReste(m)}`;
+      const t = `${voisine ? `Étape ${etapes[n].querySelector('.numero').textContent.trim()}` : m.titre} : ${libelleReste(m)}`;
       if (li.textContent !== t) li.textContent = t;
     });
   }

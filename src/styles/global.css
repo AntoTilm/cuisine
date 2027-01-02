@@ -1027,6 +1027,47 @@ select {
   padding-left: 18px;
 }
 
+/* Une étape de sauce, intercalée dans le déroulé du plat. */
+.etape.de-sauce {
+  background: linear-gradient(to right, transparent 52px, var(--marge-pale) 52px);
+  padding-right: 12px;
+}
+.etape-sauce {
+  display: block;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--marge);
+}
+.prets {
+  margin: 4px 0 0;
+  padding-left: 18px;
+}
+.cuisine-texte .prets {
+  font-size: 0.8em;
+}
+.etape[hidden] {
+  display: none;
+}
+.sommaire-etapes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-block: 12px 24px;
+}
+.sommaire-etapes a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 6px 14px;
+  border: 1.5px solid var(--ligne-forte);
+  border-radius: var(--rayon);
+  background: var(--surface);
+  text-decoration: none;
+}
+.sommaire-etapes a[hidden] {
+  display: none;
+}
+
 /* Le repas complet : le plat, puis la sauce et les accompagnements cochés. */
 .partie {
   scroll-margin-top: 24px;

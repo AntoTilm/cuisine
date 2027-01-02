@@ -20,7 +20,7 @@ function creer(m) {
   a.dataset.mode = m.mode;
   const nom = document.createElement('span');
   nom.className = 'nom';
-  nom.textContent = `${m.titre}, étape ${m.etape}`;
+  nom.textContent = `${m.titre}, étape ${m.numero ?? m.etape}`;
   const reste = document.createElement('span');
   reste.className = 'reste';
   a.append(nom, reste);
@@ -49,11 +49,11 @@ if (barre) {
       if (l.ligne.dataset.etat !== (fini ? 'fini' : 'marche')) {
         l.ligne.dataset.etat = fini ? 'fini' : 'marche';
         l.fin.textContent = fini ? 'OK' : '×';
-        l.fin.setAttribute('aria-label', fini ? `Minuteur terminé, ${m.titre} : retirer` : `Arrêter le minuteur, ${m.titre}, étape ${m.etape}`);
+        l.fin.setAttribute('aria-label', fini ? `Minuteur terminé, ${m.titre} : retirer` : `Arrêter le minuteur, ${m.titre}, étape ${m.numero ?? m.etape}`);
       }
       if (fini && !annonces.has(m.id)) {
         annonces.add(m.id);
-        annonce.textContent = `Minuteur terminé : ${m.titre}, étape ${m.etape}`;
+        annonce.textContent = `Minuteur terminé : ${m.titre}, étape ${m.numero ?? m.etape}`;
       }
     }
     barre.hidden = !lances.length;

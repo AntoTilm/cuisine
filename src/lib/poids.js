@@ -16,7 +16,7 @@ const DENSITES = [
   [/gros sel/, 1.1], [/\bsel\b/, 1.2], [/cassonade/, 0.9], [/sucre/, 0.85], [/bicarbonate|levure chimique/, 0.92], [/ammoniaque/, 0.8], [/levure maltee/, 0.35], [/pectine/, 0.65],
   [/farine/, 0.55], [/fecule|maizena/, 0.6], [/chapelure/, 0.45], [/sesame/, 0.6], [/riz/, 0.85], [/cornichon/, 0.65],
   [/gingembre|galanga/, 0.9], [/persil|coriandre hachee|ciboulette/, 0.25], [/(graines de coriandre)/, 0.33], [/fenouil|celeri|cumin/, 0.42],
-  [/poivre de sichuan/, 0.35], [/poivre.*grains/, 0.5], [/poivre|paprika|muscade/, 0.46], [/curcuma/, 0.6], [/cannelle|vanille|sumac/, 0.52], [/origan|thym|herbes de provence/, 0.22],
+  [/poivre de sichuan/, 0.35], [/poivre.*grains/, 0.55], [/poivre|paprika|muscade/, 0.46], [/curcuma/, 0.6], [/cannelle|vanille|sumac/, 0.52], [/origan|thym|herbes de provence/, 0.22],
   [/epices|ras el hanout/, 0.42],
 ];
 

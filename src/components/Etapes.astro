@@ -1,26 +1,82 @@
 ---
 // Les étapes et les astuces d'une recette, dans ses deux versions.
 // `prefixe` distingue les ancres quand la page montre aussi les étapes d'un accompagnement.
+// `sauces` : les sauces au choix, intercalées à leur place dans le déroulé du plat (src/lib/assiette.js).
 import { etapeEnHtml } from '../lib/recettes.js';
+import { DANS_LA_POELE as POELE } from '../lib/assiette.js';
+import { ingredientsDuMode } from '../lib/courses.js';
+import { poidsUnitaire, quantitePesee } from '../lib/poids.js';
 import { libelleDuree } from '../scripts/minuteur.js';
 
-const { r, slug, prefixe = '', titre: Titre = 'h2' } = Astro.props;
+const { r, slug, prefixe = '', titre: Titre = 'h2', sauces = [], place, parDefaut = new Set(), personnes = 1 } = Astro.props;
+
+const DANS_LA_POELE: Record<string, any> = POELE;
+const lignes = (fiche: any, id: string, m: string, plus = {}) =>
+  fiche[m].etapes.map((e: any, i: number) => ({ fiche, id, n: i + 1, etape: typeof e === 'string' ? { texte: e } : e, ...plus }));
+
+/** Le déroulé d'une version : les étapes du plat, et celles de chaque sauce là où elles se font. */
+function deroule(m: string) {
+  const plat = lignes(r, slug, m);
+  if (!sauces.length) return plat;
+  const { avance, poele } = place[m];
+  const prets = sauces.flatMap((x: any) => {
+    const sauce = { sauce: x.id, moment: 'à l’avance' };
+    return [
+      { ...sauce, fiche: x.data, id: x.id, n: 0, etape: { titre: 'Les ingrédients de la sauce', texte: 'Tout peser et couper maintenant, pour l’avoir sous la main :', prets: ingredientsDuMode(x.data, m).flatMap((g: any) => g.items) } },
+      ...lignes(x.data, x.id, m, sauce).slice(0, DANS_LA_POELE[x.id]?.[m]),
+    ];
+  });
+  const auRepos = sauces
+    .filter((x: any) => x.id in DANS_LA_POELE)
+    .flatMap((x: any) => lignes(x.data, x.id, m, { sauce: x.id, moment: 'pendant que la viande repose' }).slice(DANS_LA_POELE[x.id][m]));
+  return [...plat.slice(0, avance), ...prets, ...plat.slice(avance, poele), ...auRepos, ...plat.slice(poele)];
+}
+/** Numéros affichés à l'ouverture ; le navigateur renumérote quand on change de sauce. */
+function numeroter(l: any[]) {
+  let n = 0;
+  return l.map((x) => ({ ...x, cache: !!x.sauce && !parDefaut.has(x.sauce), numero: !x.sauce || parDefaut.has(x.sauce) ? ++n : n }));
+}
+const astuces = (m: string) => [{ fiche: r }, ...sauces.map((x: any) => ({ fiche: x.data, sauce: x.id }))].filter((a) => a.fiche[m].astuces);
 ---
 
 {
   ['simple', 'chef'].map((m) => (
     <ol class="etapes" data-version={m}>
-      {r[m].etapes.map((e: any, i: number) => {
-        const etape = typeof e === 'string' ? { texte: e } : e;
+      {numeroter(deroule(m)).map(({ fiche, id, n, etape, sauce, moment, cache, numero }: any) => {
+        const facteurSauce = sauce ? personnes / fiche.portions.base : 1;
         return (
-          <li class="etape" id={`etape-${prefixe}${m}-${i + 1}`}>
-            <button class="numero" type="button" aria-pressed="false" aria-label={`Étape ${i + 1} : marquer comme faite`}>
-              {i + 1}
+          <li
+            class:list={['etape', sauce && 'de-sauce']}
+            id={`etape-${id === slug ? prefixe : `${id}-`}${m}-${n}`}
+            data-cle={`${id}|${m}|${n}`}
+            data-avec={sauce}
+            data-base={sauce && fiche.portions.base}
+            hidden={cache}
+          >
+            <button class="numero" type="button" aria-pressed="false" aria-label={`Étape ${numero} : marquer comme faite`}>
+              {numero}
             </button>
-            <p class="etape-texte">
+            <div class="etape-texte">
+              {sauce && <span class="etape-sauce">{fiche.titre}, {moment}</span>}
               {etape.titre && <span class="etape-titre">{etape.titre}</span>}
-              <Fragment set:html={etapeEnHtml(etape.texte, r, slug)} />
-            </p>
+              {etape.texte && <Fragment set:html={etapeEnHtml(etape.texte, fiche, id)} />}
+              {etape.prets && (
+                <ul class="prets">
+                  {etape.prets.map((it: any) => {
+                    const g = it.qte != null ? poidsUnitaire(it.nom, it.unite, it.note, it.qte) : null;
+                    const u = it.unite ?? 'piece';
+                    return (
+                      <li>
+                        {it.nom}
+                        {it.qte != null && <>{' : '}<span class="qte" data-q={it.qte} data-u={u} data-g={g}>{quantitePesee(it.qte * facteurSauce, u, g)}</span></>}
+                        {it.note && `, ${it.note}`}
+                        {it.optionnel && ' (facultatif)'}
+                      </li>
+                    );
+                  })}
+                </ul>
+              )}
+            </div>
             {etape.minuteur && (
               <div class="outils-etape">
                 {[etape.minuteur].flat().map((s: number, k: number) => (
@@ -47,18 +103,15 @@ const { r, slug, prefixe = '', titre: Titre = 'h2' } = Astro.props;
 }
 
 {
-  r.simple.astuces && (
-    <aside class="annotations" data-version="simple" aria-label="Astuces">
-      <Titre>Astuces</Titre>
-      <ul>{r.simple.astuces.map((a: string) => <li>{a}</li>)}</ul>
-    </aside>
-  )
-}
-{
-  r.chef.astuces && (
-    <aside class="annotations chef" data-version="chef" aria-label="Le mot du chef">
-      <Titre>Le mot du chef</Titre>
-      <ul>{r.chef.astuces.map((a: string) => <li>{a}</li>)}</ul>
-    </aside>
+  ['simple', 'chef'].map((m) =>
+    astuces(m).map(({ fiche, sauce }: any) => (
+      <aside class:list={['annotations', m === 'chef' && 'chef']} data-version={m} data-avec={sauce} hidden={!!sauce && !parDefaut.has(sauce)}>
+        <Titre>
+          {m === 'chef' ? 'Le mot du chef' : 'Astuces'}
+          {sauce && ` : ${fiche.titre.toLowerCase()}`}
+        </Titre>
+        <ul>{fiche[m].astuces.map((a: string) => <li>{a}</li>)}</ul>
+      </aside>
+    )),
   )
 }

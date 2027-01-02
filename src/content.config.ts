@@ -102,6 +102,12 @@ const recettes = defineCollection({
           choix: z.array(z.string()).min(1),
           defaut: z.array(z.string()).default([]),
           plusieurs: z.boolean().default(false),
+          // Sauces intercalées dans le déroulé : après quelle étape préparer ce qui se fait à l'avance,
+          // et après quelle étape monter une sauce dans la poêle (DANS_LA_POELE, src/lib/assiette.js).
+          place: z.object({
+            simple: z.object({ avance: z.number().int(), poele: z.number().int() }),
+            chef: z.object({ avance: z.number().int(), poele: z.number().int() }),
+          }).optional(),
         }),
       )
       .optional(),

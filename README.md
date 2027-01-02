@@ -120,6 +120,10 @@ les choisit sur l'ardoise. Leurs ingrédients et leurs étapes s'affichent alors
 liste de courses, pour le bon nombre de personnes. « Cuisiner pas à pas » passe d'une recette du repas à l'autre. Une sauce
 qui se monte dans la poêle de la viande se déclare dans `DANS_LA_POELE` (`src/lib/assiette.js`).
 
+Pour intercaler la sauce choisie dans les étapes du plat, le groupe `sauce` porte `place` : `avance` est l'étape après
+laquelle on prépare ses ingrédients (et on fait une sauce froide ou une béarnaise), `poele` celle après laquelle on monte
+une sauce dans la poêle. Exemple : `place: { simple: { avance: 1, poele: 4 }, chef: { avance: 1, poele: 5 } }`.
+
 ```yaml
 assiette:
   - role: feculent

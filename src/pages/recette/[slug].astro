@@ -101,6 +101,10 @@ const parties = [
   ).values(),
 ] as any[];
 const parDefaut = new Set(assiette.flatMap((g: any) => g.defaut));
+// Une sauce dont le plat connaît la place s'intercale dans ses étapes ; le reste garde sa propre partie.
+const groupeSauce = assiette.find((g: any) => g.place);
+const sauces = groupeSauce ? parties.filter((x: any) => groupeSauce.choix.some((c: any) => c.slug === x.id)) : [];
+const aPart = parties.filter((x: any) => !sauces.includes(x));
 const calcul = textesCalcul(3, 'saignant');
 ---
 
@@ -369,18 +373,28 @@ const calcul = textesCalcul(3, 'saignant');
           <button class="bouton" id="ouvrir-cuisine" type="button">Cuisiner pas à pas</button>
         </div>
         {
+          aPart.length > 0 && (
+            <nav class="sommaire-etapes" aria-label="Aller aux étapes de">
+              <a href={`#partie-${slug}`} data-nom-partie>{r.titre}</a>
+              {aPart.map((x: any) => (
+                <a href={`#partie-${x.id}`} data-avec={x.id} hidden={!parDefaut.has(x.id)}>{x.data.titre}</a>
+              ))}
+            </nav>
+          )
+        }
+        {
           parties.length > 0 ? (
             <section class="partie" id={`partie-${slug}`} data-partie={slug}>
-              <h3 class="partie-titre">{r.titre}</h3>
+              <h3 class="partie-titre" data-nom-partie>{r.titre}</h3>
               <p class="partie-debut" data-debut-texte hidden />
-              <Etapes r={r} slug={slug} titre="h4" />
+              <Etapes r={r} slug={slug} titre="h4" sauces={sauces} place={groupeSauce?.place} parDefaut={parDefaut} personnes={nbPersonnes} />
             </section>
           ) : (
             <Etapes r={r} slug={slug} />
           )
         }
         {
-          parties.map((x: any) => (
+          aPart.map((x: any) => (
             <section class="partie" id={`partie-${x.id}`} data-partie={x.id} data-avec={x.id} data-base={x.data.portions.base} hidden={!parDefaut.has(x.id)}>
               <h3 class="partie-titre">{x.data.titre}</h3>
               <p class="partie-debut" data-debut-texte hidden />

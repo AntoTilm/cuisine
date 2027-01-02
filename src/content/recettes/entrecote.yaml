@@ -80,3 +80,4 @@ assiette:
     defaut: [salade-composee]
   - role: sauce
     choix: [sauce-au-poivre, sauce-au-fromage, sauce-bearnaise, mayonnaise]
+    place: { simple: { avance: 1, poele: 4 }, chef: { avance: 1, poele: 5 } }

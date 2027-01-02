@@ -7,7 +7,7 @@ portions:
 
 ingredients:
   - items:
-      - { nom: Poivre vert et noir en grains, qte: 1, unite: cs, rayon: epicerie, note: "concassé" }
+      - { nom: Poivre vert et noir en grains, qte: 1, unite: cs, rayon: epicerie, note: "écrasé à la main, en morceaux moyens" }
       - { nom: Échalote, qte: 1 }
       - { nom: Beurre, qte: 20, unite: g }
       - { nom: Cognac, qte: 4, unite: cs, cle: cognac }
@@ -30,12 +30,12 @@ chef:
   temps: { preparation: 10, cuisson: 15 }
   etapes:
     - titre: Le poivre
-      texte: "Le concasser grossièrement au fond d'une casserole, le tamiser pour retirer la poudre (c'est elle qui rend la sauce âcre), et le torréfier 1 min."
+      texte: "L'écraser avant de commencer, au mortier ou sous le fond d'une casserole : des morceaux moyens, ni grains entiers ni poudre. Inutile de tamiser. Le chauffer 1 min à sec dans une petite poêle pour réveiller son parfum."
       minuteur: 60
     - titre: Déglacer
       texte: "Suer l'échalote dans les sucs de la viande, verser {cognac} de cognac hors du feu, flamber et laisser s'éteindre."
     - titre: Réduire
-      texte: "{fond} de fond de veau, à réduire des deux tiers, jusqu'à un sirop."
+      texte: "Ajouter {fond} de fond de veau et le poivre écrasé. Réduire des deux tiers, jusqu'à un sirop."
     - titre: Crémer
       texte: "Verser {creme} de crème, cuire jusqu'à ce que la sauce nappe la cuillère, puis ajouter le jus rendu par la viande au repos et le beurre froid en fouettant."
 
