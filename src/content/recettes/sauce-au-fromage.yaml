@@ -1,0 +1,47 @@
+titre: Sauce au fromage
+cuisine: francaise
+type: sauce
+resume: "Vin blanc, crème et fromage bleu fondu, dans la poêle du steak. Roquefort pour le caractère, gorgonzola pour la rondeur."
+portions:
+  base: 4
+
+ingredients:
+  - items:
+      - { nom: Roquefort, qte: 130, unite: g, cle: fromage, note: "ou du gorgonzola, plus doux" }
+      - { nom: Échalote, qte: 1 }
+      - { nom: Beurre, qte: 20, unite: g }
+      - { nom: Vin blanc sec, qte: 10, unite: cl, cle: vin }
+      - { nom: Crème entière liquide, qte: 25, unite: cl, cle: creme, note: "30 %" }
+      - { nom: Ciboulette, qte: 5, unite: brin, mode: chef, optionnel: true }
+      - { nom: Poivre }
+
+simple:
+  temps: { preparation: 5, cuisson: 10 }
+  etapes:
+    - texte: "Une fois la viande cuite et au repos, jeter le gras de la poêle. Y faire suer l'échalote hachée dans le beurre, 1 min."
+      minuteur: 60
+    - texte: "Verser {vin} de vin blanc, gratter les sucs et laisser réduire de moitié, environ 2 min."
+      minuteur: 120
+    - texte: "Ajouter {creme} de crème et laisser épaissir 3 min à petit frémissement."
+      minuteur: 180
+    - "Baisser le feu au minimum et y fondre {fromage} de fromage émietté en remuant, sans faire bouillir. Poivrer et goûter : le fromage sale déjà assez."
+  astuces:
+    - "Trop épaisse ? Une cuillère de crème ou d'eau. Trop forte ? Encore un peu de crème."
+
+chef:
+  temps: { preparation: 5, cuisson: 15 }
+  etapes:
+    - titre: Le fromage
+      texte: "L'émietter et le sortir du frigo d'avance : tempéré, il fond sans qu'il faille chauffer fort. En garder quelques miettes pour le service."
+    - titre: Déglacer
+      texte: "Suer l'échalote ciselée dans le beurre et les sucs de la viande. Verser {vin} de vin blanc et réduire presque à sec."
+    - titre: Crémer
+      texte: "Ajouter {creme} de crème et cuire jusqu'à ce qu'elle nappe la cuillère, puis passer la sauce au chinois pour retirer l'échalote."
+    - titre: Fondre
+      texte: "Hors du feu, incorporer le fromage en fouettant, en deux ou trois fois. Si la sauce refroidit, la remettre à feu très doux, sans la laisser bouillir."
+    - titre: Finir
+      texte: "Ajouter le jus rendu par la viande et le poivre du moulin. Parsemer de ciboulette et des miettes gardées."
+  astuces:
+    - "Une sauce qui bout après le fromage devient granuleuse et rend son gras."
+
+voirAussi: [steak, sauce-au-poivre, entrecote]

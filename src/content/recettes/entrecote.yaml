@@ -79,4 +79,4 @@ assiette:
     choix: [salade-composee, salade-verte, salade-poire-noix, haricots-verts-persillade, epinards-a-la-creme, champignons-persillade, ratatouille, legumes-grilles-au-four, puree-de-celeri, tian-provencal, chicons-braises]
     defaut: [salade-composee]
   - role: sauce
-    choix: [sauce-au-poivre, sauce-bearnaise, mayonnaise]
+    choix: [sauce-au-poivre, sauce-au-fromage, sauce-bearnaise, mayonnaise]

@@ -1,0 +1,89 @@
+titre: Steak classique, sauce au choix
+cuisine: francaise
+type: plat
+resume: "Un steak tout simple, saisi à la poêle, puis une sauce montée dans les sucs pendant qu'il repose : au poivre ou au fromage. Avec des frites et une petite salade."
+portions:
+  base: 2
+
+ingredients:
+  - items:
+      - { nom: Steak de bœuf, qte: 2, rayon: boucherie, note: "rumsteck ou faux-filet, environ 180 g pièce et 2 cm d'épaisseur" }
+      - { nom: Huile neutre, qte: 1, unite: cs }
+      - { nom: Beurre, qte: 20, unite: g }
+      - { nom: Ail, qte: 1, unite: gousse, mode: chef, note: écrasée }
+      - { nom: Thym, qte: 2, unite: brin, mode: chef }
+      - { nom: Sel }
+      - { nom: Poivre }
+
+simple:
+  temps: { preparation: 5, cuisson: 10, attente: 20, fin: 10 }
+  etapes:
+    - "Choisir la sauce dans « Composer l'assiette » et préparer ses ingrédients : elle se fait dans la poêle du steak, pendant qu'il repose."
+    - texte: "Sortir la viande du frigo 20 min à l'avance. L'éponger au papier absorbant et la saler juste avant de la cuire."
+      minuteur: 1200
+    - texte: "Chauffer la poêle à feu vif avec l'huile. Poser les steaks et ne plus y toucher : 2 min par face pour une viande saignante de 2 cm."
+      minuteur: [120, 120]
+    - texte: "Baisser le feu, ajouter le beurre et en arroser la viande 30 s."
+      minuteur: 30
+    - texte: "Poser les steaks sur une assiette chaude, sous une feuille d'alu sans serrer, au moins 5 min. Garder la poêle sans la laver."
+      minuteur: 300
+    - "Pendant ce temps, jeter le gras de la poêle et y faire la sauce choisie. Y verser le jus rendu par la viande, goûter, puis saler si besoin."
+    - "Poivrer les steaks, napper de sauce ou la servir à côté, avec les frites et la salade."
+  astuces:
+    - "Ne pas serrer les steaks dans la poêle : trop proches, ils rendent de l'eau et bouillent. À quatre, prendre deux poêles."
+    - "Les frites et la salade doivent être presque prêtes quand la viande entre dans la poêle."
+
+chef:
+  temps: { preparation: 10, cuisson: 15, attente: 45, fin: 15 }
+  etapes:
+    - titre: Saler à l'avance
+      texte: "Saler les steaks 45 min avant la cuisson et les laisser sur une grille : le sel a le temps d'entrer et la surface de sécher. Sinon, saler au tout dernier moment, mais pas entre les deux."
+      minuteur: 2700
+    - titre: La mise en place
+      texte: "Peser et couper tout ce qu'il faut pour la sauce. Chauffer les assiettes. Éponger la viande sur toutes ses faces."
+    - titre: La saisie
+      texte: "Poêle en acier ou en fonte, très chaude, avec l'huile. Saisir 1 min 30 par face sans bouger la viande, puis le bord gras 30 s, tenu debout à la pince."
+      minuteur: [90, 90, 30]
+    - titre: L'arrosage
+      texte: "Feu moyen. Ajouter le beurre, l'ail et le thym, et arroser sans arrêt 30 s à 1 min. Sortir la viande vers 50 °C à cœur pour un steak saignant : elle gagne encore quelques degrés au repos."
+      minuteur: 45
+    - titre: Le repos
+      texte: "Sur une grille, sous une feuille d'alu posée sans serrer, 5 min au moins, le temps de la sauce."
+      minuteur: 300
+    - titre: La sauce
+      texte: "Jeter le gras, garder les sucs, et monter la sauce choisie dans la même poêle. Finir avec le jus rendu par la viande, et ne saler qu'après avoir goûté."
+    - titre: Le dressage
+      texte: "Poivre du moulin sur la viande, un cordon de sauce autour et le reste en saucière. Les frites à part, pour qu'elles restent croustillantes."
+  astuces:
+    - "Si les sucs noircissent, la sauce sera amère : baisser le feu dès que le beurre est dans la poêle."
+
+notes:
+  - titre: La cuisson, pour un steak de 2 cm
+    texte: |
+      - Bleu : 1 min 15 par face, 45 à 50 °C à cœur
+      - Saignant : 2 min par face, 52 à 55 °C
+      - À point : 2 min 30 par face, 58 à 60 °C
+      - Bien cuit : 3 min 30 par face, 65 °C et plus
+
+      Ce sont des repères : l'épaisseur et la poêle comptent autant que la montre.
+  - titre: Quelle sauce ?
+    texte: |
+      - Au poivre : la plus classique. Elle relève la viande sans la couvrir.
+      - Au fromage : plus gourmande, très bien avec une pièce maigre comme le rumsteck. Roquefort pour le caractère, gorgonzola pour la rondeur.
+  - titre: Du fond de bœuf dans la sauce au poivre
+    texte: "Il remplace le fond de veau à quantité égale, pour un goût un peu plus corsé. En poudre ou en cube, le doser léger : la réduction concentre le sel."
+  - titre: Pour changer des frites et de la salade
+    texte: "Des pommes grenaille ou une purée, qui boit bien la sauce. Côté légumes : haricots verts persillade, champignons persillade ou chicons braisés. Avec la sauce au fromage, la salade poire et noix va toute seule."
+
+voirAussi: [entrecote, tournedos-rossini]
+
+assiette:
+  - role: sauce
+    choix: [sauce-au-poivre, sauce-au-fromage, sauce-bearnaise, mayonnaise]
+    defaut: [sauce-au-poivre]
+  - role: feculent
+    choix: [frites-maison, frites-au-four, friterie, potatoes-au-four, pommes-grenaille, pommes-de-terre-hasselback, pommes-sarladaises, pommes-de-terre-roties-graisse-canard, gratin-dauphinois, puree-maison, ecrase-pommes-de-terre, croquettes-pommes-de-terre, tagliatelles-au-beurre]
+    defaut: [frites-maison]
+  - role: legume
+    choix: [salade-verte, salade-composee, salade-poire-noix, salade-roquette-parmesan, haricots-verts-persillade, champignons-persillade, epinards-a-la-creme, chicons-braises, legumes-grilles-au-four, tian-provencal, carottes-glacees]
+    defaut: [salade-verte]
