@@ -69,7 +69,8 @@ export function libelleReste(m) {
 export const estFini = (m) => m.fin - Date.now() < 500;
 
 // --- Les minuteurs lancés, toutes recettes confondues ------------------------------------
-// { id, slug, titre, mode, etape, retour, total, fin }. La copie en mémoire suffit si le stockage est indisponible.
+// { id, slug, titre, mode, etape, page, retour, total, fin } ; `page` : la recette ouverte au lancement.
+// La copie en mémoire suffit si le stockage est indisponible.
 let lances = [];
 let battement = null;
 let dernierRappel = 0;
@@ -126,7 +127,10 @@ if (typeof window !== 'undefined') {
 }
 
 // --- Les boutons d'une recette -------------------------------------------------------------
-export function brancherMinuteurs(racine, { slug, titre }) {
+export function brancherMinuteurs(racine, { slug, titre }, page = slug) {
+  racine.querySelectorAll('.etapes').forEach((l) =>
+    [...l.children].forEach((li, i) => (li.dataset.cle = [slug, l.dataset.version, i + 1].join('|'))),
+  );
   const boutons = [...racine.querySelectorAll('button.minuteur')].map((b) => {
     const li = b.closest('.etape');
     const liste = b.closest('.etapes');
@@ -136,7 +140,7 @@ export function brancherMinuteurs(racine, { slug, titre }) {
     const id = [slug, mode, etape, [...li.querySelectorAll('button.minuteur')].indexOf(b)].join('|');
     b.addEventListener('click', () => {
       if (lances.some((m) => m.id === id)) arreterMinuteur(id);
-      else lancerMinuteur({ id, slug, titre, mode, etape, retour: location.search, total });
+      else lancerMinuteur({ id, slug, titre, mode, etape, page, retour: location.search, total });
     });
     return { b, id, total };
   });

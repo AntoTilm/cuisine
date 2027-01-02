@@ -4,7 +4,8 @@ import {
   TableOfContents, ExternalHyperlink, LevelFormat, Footer, PageNumber,
 } from 'docx';
 import { CUISINES, TYPES, SAISONS } from '../data/cuisines.js';
-import { formater, formaterDuree, QUANTITE_DIRECTE } from './quantites.js';
+import { formaterDuree, QUANTITE_DIRECTE } from './quantites.js';
+import { poidsUnitaire, poidsDapresSuite, quantitePesee, peserPhrases } from './poids.js';
 import { textesCalcul } from './entrecote.js';
 import { ROLES, HORS_RECETTE } from './assiette.js';
 import { libelleDuree } from '../scripts/minuteur.js';
@@ -21,17 +22,18 @@ function trouver(recette, cle) {
 }
 
 /** {cle} → quantité pour le nombre de portions de base ; {@calc} → valeur du calculateur. */
+const peser = (it) => quantitePesee(it.qte, it.unite || 'piece', poidsUnitaire(it.nom, it.unite, it.note, it.qte));
 function texteEtape(texte, r) {
   const calc = textesCalcul(3, 'saignant');
-  return texte.replace(QUANTITE_DIRECTE, (_, q, u) => formater(Number(q), u)).replace(/\{(@?)([a-z]+)\}/g, (m, a, cle) => {
+  return peserPhrases(texte).replace(QUANTITE_DIRECTE, (tout, q, u, pos, phrase) => quantitePesee(Number(q), u, poidsDapresSuite(phrase.slice(pos + tout.length), u))).replace(/\{(@?)([a-z]+)\}/g, (m, a, cle) => {
     if (a) return calc[cle] ?? m;
     const it = trouver(r, cle);
-    return it?.qte != null ? formater(it.qte, it.unite || 'piece') : m;
+    return it?.qte != null ? peser(it) : m;
   });
 }
 
 function ligneIngredient(it) {
-  const q = it.qte != null ? `${formater(it.qte, it.unite || 'piece')} ` : '';
+  const q = it.qte != null ? `${peser(it)} ` : '';
   const extra = [it.note, it.optionnel ? 'facultatif' : null].filter(Boolean).join(', ');
   return new Paragraph({
     numbering: { reference: 'puces', level: 0 },

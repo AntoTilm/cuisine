@@ -1,5 +1,6 @@
 // Construction des listes de courses : une recette, ou plusieurs recettes fusionnées.
-import { normaliser, famille, formater, quantiteAchat } from './quantites.js';
+import { normaliser, famille, quantiteAchat } from './quantites.js';
+import { poidsUnitaire, quantitePesee } from './poids.js';
 import { rayonDe, sansAccents, RAYONS } from './rayons.js';
 
 /** Clé de fusion : « Oignons rouges » et « oignon rouge » donnent la même clé. */
@@ -37,6 +38,8 @@ export function lignesRecette(recette, portions, mode) {
         cle: cleNom(it.nom),
         q: n ? n.q : null,
         u: n ? n.u : famille(unite),
+        // On achète le citron entier, pas son jus : ces notes-là ne comptent pas ici.
+        g: poidsUnitaire(it.nom, n ? n.u : unite, /jus|zeste|blanc|jaune/.test(it.note ?? '') ? '' : it.note, it.qte),
         rayon: it.rayon || rayonDe(it.nom),
         optionnel: !!it.optionnel,
         recette: recette.titre,
@@ -87,7 +90,7 @@ export function parRayon(items) {
 
 export function texteQuantite(item) {
   if (item.q == null) return '';
-  return formater(quantiteAchat(item.q, item.u), item.u);
+  return quantitePesee(quantiteAchat(item.q, item.u), item.u, item.g);
 }
 
 /** Version texte, pour copier dans un message ou une note. */

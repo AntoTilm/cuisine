@@ -106,10 +106,19 @@ Autres options d'un ingrédient :
   (`fruits-legumes`, `boucherie`, `cremerie`, `boulangerie`, `epicerie`, `asiatique`, `sucre`, `surgeles`, `cave`,
   `placard`, `divers`). Le classement automatique est dans `src/lib/rayons.js`.
 
+### Les grammes
+
+Chaque cuillère, volume ou pièce s'affiche avec son poids (« 1 c. à soupe (14 g) », « 1 échalote, ≈ 30 g »), dans les
+ingrédients, les étapes et la liste de courses. Le poids vient de `src/lib/poids.js` : densités pour les cuillères et les
+volumes, calibres moyens pour les pièces. Un poids écrit dans la `note` (« environ 180 g pièce », « environ 1 kg ») passe
+avant. Pour un nouvel ingrédient absent de ces tables, y ajouter une ligne.
+
 ### Plat complet : composer l'assiette
 
 Un plat peut proposer ses accompagnements, rôle par rôle (`feculent`, `legume`, `sauce`, `autre`). Sur la page, on
-les choisit sur l'ardoise ; ils s'ajoutent à la liste de courses pour le bon nombre de personnes.
+les choisit sur l'ardoise. Leurs ingrédients et leurs étapes s'affichent alors dans la page du plat, et ils s'ajoutent à la
+liste de courses, pour le bon nombre de personnes. « Cuisiner pas à pas » passe d'une recette du repas à l'autre. Une sauce
+qui se monte dans la poêle de la viande se déclare dans `DANS_LA_POELE` (`src/lib/assiette.js`).
 
 ```yaml
 assiette:

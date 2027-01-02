@@ -15,28 +15,64 @@ if (article && boite) {
   const precedent = $('[data-c-precedent]');
   const suivant = $('[data-c-suivant]');
   const ingredients = $('[data-c-ingredients]');
-  const { slug } = JSON.parse(document.getElementById('donnees-recette').textContent);
+  const plats = $('[data-c-plats]');
   let etapes = [];
   let i = 0;
   let suivi = null;
   let verrou = null;
+
+  // Un repas complet : chaque étape appartient à une partie (le plat, la sauce, un accompagnement).
+  const partie = (e) => e.closest('[data-partie]');
+  const nomPartie = (e) => partie(e)?.querySelector('.partie-titre').textContent ?? '';
+  const memes = (e) => etapes.filter((x) => partie(x) === partie(e));
+  const faite = (e) => e.classList.contains('faite');
+  /** La place, parmi les étapes affichées, de celle qui porte ce minuteur ; -1 si elle n'est pas ici. */
+  const placeDe = (m) => etapes.findIndex((e) => e.dataset.cle === m.id.split('|').slice(0, 3).join('|'));
 
   const boutons = (e) => [...(e?.querySelectorAll('button.minuteur') ?? [])];
 
   function montrer(n) {
     i = Math.max(0, Math.min(n, etapes.length - 1));
     const e = etapes[i];
-    compteur.textContent = `Étape ${i + 1} sur ${etapes.length}`;
-    $('[data-c-avance]').style.width = `${((i + 1) / etapes.length) * 100}%`;
+    const l = memes(e);
+    const k = l.indexOf(e);
+    compteur.textContent = `Étape ${k + 1} sur ${l.length}`;
+    $('[data-c-avance]').style.width = `${((k + 1) / l.length) * 100}%`;
+    montrerPlats();
     texte.innerHTML = e.querySelector('.etape-texte').innerHTML;
     const a = e.querySelector('.alerte');
     alerte.hidden = !a;
     alerte.innerHTML = a ? a.innerHTML : '';
     precedent.disabled = i === 0;
-    suivant.textContent = i === etapes.length - 1 ? 'Terminé' : 'Suivant';
+    const apres = etapes[i + 1];
+    suivant.textContent = !apres ? 'Terminé' : partie(apres) === partie(e) ? 'Suivant' : 'Recette suivante';
     $('.cuisine-corps').scrollTop = 0;
     copierMinuteurs();
     suivre();
+  }
+
+  // Un bouton par recette du repas : on passe des frites au steak et on revient où on en était.
+  function montrerPlats() {
+    const parties = [...new Set(etapes.map(partie))];
+    plats.hidden = parties.length < 2;
+    if (plats.hidden) return;
+    plats.replaceChildren(
+      ...parties.map((p) => {
+        const siennes = etapes.filter((e) => partie(e) === p);
+        const b = document.createElement('button');
+        b.type = 'button';
+        const nom = document.createElement('b');
+        nom.textContent = nomPartie(siennes[0]);
+        const q = document.createElement('span');
+        q.textContent = siennes.every(faite) ? 'fait' : p.dataset.quand || '';
+        b.append(nom, q);
+        if (p === partie(etapes[i])) b.setAttribute('aria-current', 'true');
+        b.addEventListener('click', () => montrer(etapes.indexOf(siennes.find((e) => !faite(e)) ?? siennes[0])));
+        return b;
+      }),
+    );
+    const actif = plats.querySelector('[aria-current]');
+    plats.scrollLeft = actif.offsetLeft - plats.offsetLeft - 16;
   }
 
   // Les boutons d'ici pilotent les vrais minuteurs de la page : ils continuent quand on change d'étape.
@@ -69,17 +105,18 @@ if (article && boite) {
       copies[k].setAttribute('aria-label', b.getAttribute('aria-label'));
     });
     // Les autres minuteurs : ceux des étapes voisines, et ceux de la recette d'à côté.
-    const ici = (m) => m.slug === slug && m.mode === article.dataset.mode;
-    const actifs = minuteursLances().filter((m) => !ici(m) || m.etape !== i + 1);
+    const actifs = minuteursLances().filter((m) => placeDe(m) !== i);
     while (encours.children.length > actifs.length) encours.lastElementChild.remove();
     actifs.forEach((m, k) => {
       const li = encours.children[k] || encours.appendChild(document.createElement('button'));
       li.type = 'button';
       li.className = 'puce';
-      li.dataset.n = ici(m) ? String(m.etape - 1) : '';
-      li.dataset.lien = ici(m) ? '' : lienMinuteur(m);
+      const n = placeDe(m);
+      const voisine = n >= 0 && partie(etapes[n]) === partie(etapes[i]);
+      li.dataset.n = n >= 0 ? String(n) : '';
+      li.dataset.lien = n >= 0 ? '' : lienMinuteur(m);
       li.dataset.etat = estFini(m) ? 'fini' : 'marche';
-      const t = `${ici(m) ? `Étape ${m.etape}` : m.titre} : ${libelleReste(m)}`;
+      const t = `${voisine ? `Étape ${m.etape}` : m.titre} : ${libelleReste(m)}`;
       if (li.textContent !== t) li.textContent = t;
     });
   }
@@ -94,17 +131,21 @@ if (article && boite) {
   }
 
   function ouvrir() {
-    etapes = [...article.querySelectorAll(`.etapes[data-version="${article.dataset.mode}"] .etape`)];
+    // Les recettes se suivent dans l'ordre où les commencer.
+    etapes = [...article.querySelectorAll(`.etapes[data-version="${article.dataset.mode}"] .etape`)]
+      .filter((e) => !e.closest('[hidden]'))
+      .sort((a, b) => Number(partie(a)?.dataset.debut ?? 0) - Number(partie(b)?.dataset.debut ?? 0));
     ingredients.replaceChildren(document.getElementById('volet-ingredients').cloneNode(true));
     ingredients.firstChild.removeAttribute('id');
     ingredients.firstChild.hidden = false;
     ingredients.querySelectorAll('[data-version]').forEach((e) => {
       if (e.dataset.version !== article.dataset.mode) e.remove();
     });
+    ingredients.querySelectorAll('[hidden]').forEach((e) => e.remove());
     $('details').open = false;
     boite.showModal();
     // On reprend à la première étape pas encore cochée.
-    const reprise = etapes.findIndex((e) => !e.classList.contains('faite'));
+    const reprise = etapes.findIndex((e) => !faite(e));
     montrer(reprise === -1 ? 0 : reprise);
     suivi = setInterval(suivre, 250);
     garderAllume();

@@ -1,0 +1,64 @@
+---
+// Les étapes et les astuces d'une recette, dans ses deux versions.
+// `prefixe` distingue les ancres quand la page montre aussi les étapes d'un accompagnement.
+import { etapeEnHtml } from '../lib/recettes.js';
+import { libelleDuree } from '../scripts/minuteur.js';
+
+const { r, slug, prefixe = '', titre: Titre = 'h2' } = Astro.props;
+---
+
+{
+  ['simple', 'chef'].map((m) => (
+    <ol class="etapes" data-version={m}>
+      {r[m].etapes.map((e: any, i: number) => {
+        const etape = typeof e === 'string' ? { texte: e } : e;
+        return (
+          <li class="etape" id={`etape-${prefixe}${m}-${i + 1}`}>
+            <button class="numero" type="button" aria-pressed="false" aria-label={`Étape ${i + 1} : marquer comme faite`}>
+              {i + 1}
+            </button>
+            <p class="etape-texte">
+              {etape.titre && <span class="etape-titre">{etape.titre}</span>}
+              <Fragment set:html={etapeEnHtml(etape.texte, r, slug)} />
+            </p>
+            {etape.minuteur && (
+              <div class="outils-etape">
+                {[etape.minuteur].flat().map((s: number, k: number) => (
+                  <>
+                    {k > 0 && <span class="puis">puis</span>}
+                    <button class="minuteur" type="button" data-s={s}>
+                      ▶ {libelleDuree(s)}
+                    </button>
+                  </>
+                ))}
+              </div>
+            )}
+            {etape.alerte && (
+              <div class="alerte">
+                <strong>Garde-fous</strong>
+                <ul>{etape.alerte.map((a: string) => <li>{a}</li>)}</ul>
+              </div>
+            )}
+          </li>
+        );
+      })}
+    </ol>
+  ))
+}
+
+{
+  r.simple.astuces && (
+    <aside class="annotations" data-version="simple" aria-label="Astuces">
+      <Titre>Astuces</Titre>
+      <ul>{r.simple.astuces.map((a: string) => <li>{a}</li>)}</ul>
+    </aside>
+  )
+}
+{
+  r.chef.astuces && (
+    <aside class="annotations chef" data-version="chef" aria-label="Le mot du chef">
+      <Titre>Le mot du chef</Titre>
+      <ul>{r.chef.astuces.map((a: string) => <li>{a}</li>)}</ul>
+    </aside>
+  )
+}

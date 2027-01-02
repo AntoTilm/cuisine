@@ -1,11 +1,11 @@
 // Page recette : mode simple / grande cuisine, portions, liste de courses, minuteurs.
-import { formater } from '../lib/quantites.js';
+import { textePoids, quantitePesee } from '../lib/poids.js';
 import { lignesRecette, fusionner, parRayon, texteQuantite, enTexte } from '../lib/courses.js';
 import { textesCalcul } from '../lib/entrecote.js';
 import { modePrefere, memoriserMode, ajouterRecette, dansLaListe, lireFavoris, basculerFavori, lireEtapes, ecrireEtapes, lireHeure, ecrireHeure } from './stockage.js';
 import { brancherMinuteurs } from './minuteur.js';
-import { personnes } from '../lib/assiette.js';
-import { deroule, titreGeste, detail, heure, quand, laVeille, MARGE } from '../lib/horaire.js';
+import { personnes, DANS_LA_POELE, avecSaucePoele } from '../lib/assiette.js';
+import { deroule, titreGeste, detail, heure, jour, quand, laVeille, MARGE } from '../lib/horaire.js';
 
 const article = document.querySelector('article.recette');
 if (article) {
@@ -59,6 +59,7 @@ if (article) {
     article.querySelectorAll('[data-personnes-unite]').forEach((e) => (e.textContent = n >= 2 ? 'personnes' : 'personne'));
     if (!choixAssiette.length) return;
     const actifs = new Set(choisis());
+    article.querySelectorAll('[data-avec]').forEach((e) => (e.hidden = !actifs.has(e.dataset.avec)));
     article.querySelectorAll('[data-menu]').forEach((li) => {
       li.hidden = !actifs.has(li.dataset.menu);
       const a = li.querySelector('[data-lien-accompagnement]');
@@ -76,25 +77,44 @@ if (article) {
   const champHeure = article.querySelector('[data-heure]');
   function majHoraire() {
     if (!blocHeure) return;
-    const plats = [...accompagnementsAAcheter().map((a) => a.recette), recette].reverse().map((r) => ({ slug: r.slug, titre: r.titre, temps: r.temps[mode] }));
+    const avec = accompagnementsAAcheter().map((a) => a.recette);
+    const sauce = avec.find((r) => DANS_LA_POELE.includes(r.slug));
+    const plats = [...avec.filter((r) => r !== sauce), recette].reverse().map((r) => ({
+      slug: r.slug,
+      titre: r.titre,
+      temps: r === recette && sauce ? avecSaucePoele(r.temps[mode]) : r.temps[mode],
+    }));
     const [h, m] = (champHeure.value || '19:30').split(':').map(Number);
     const fin = h * 60 + m;
     const l = deroule(plats, fin);
+    // L'heure où commencer chaque recette, rappelée au-dessus de ses étapes.
+    const debuts = new Map();
+    l.forEach((g) => g.plat && !debuts.has(g.plat.slug) && debuts.set(g.plat.slug, g.a));
+    article.querySelectorAll('[data-partie]').forEach((e) => {
+      const p = e.querySelector('[data-debut-texte]');
+      const enPoele = e.dataset.partie === sauce?.slug;
+      const a = debuts.get(enPoele ? recette.slug : e.dataset.partie);
+      p.hidden = a == null;
+      if (a == null) return;
+      e.dataset.debut = String(enPoele ? a + 0.5 : a);
+      e.dataset.quand = enPoele ? 'au repos de la viande' : quand(a);
+      p.textContent = enPoele ? 'Dans la poêle du plat, pendant que la viande repose.' : `À commencer à ${heure(a)}${jour(a) ? ` (${jour(a)})` : ''}, pour manger à ${heure(fin)}.`;
+    });
     article.querySelector('[data-depart]').replaceChildren(
       ...l.map((g) => {
         const li = document.createElement('li');
         const b = document.createElement('b');
         b.textContent = quand(g.a);
-        const a = g.plat && g.plat.slug !== recette.slug && article.querySelector(`[data-menu="${g.plat.slug}"] a`);
+        const a = g.plat && document.getElementById(`partie-${g.plat.slug}`);
         const t = document.createElement(a ? 'a' : 'span');
         t.className = 'horaire-titre';
         t.textContent = g.geste === 'servir' ? 'À table' : titreGeste(g);
-        if (a) t.href = a.href;
+        if (a) t.href = `#${a.id}`;
         li.append(b, t);
         if (g.geste !== 'servir') {
           const d = document.createElement('span');
           d.className = 'horaire-detail';
-          d.textContent = detail(g) + (g.pret && fin - MARGE - g.pret >= 15 ? ` ; prêt vers ${heure(g.pret)}` : '') + laVeille(g);
+          d.textContent = detail(g) + (g.pret && fin - MARGE - g.pret >= 15 ? ` ; prêt vers ${heure(g.pret)}` : '') + laVeille(g) + (sauce && g.geste === 'finir' && g.plat.slug === recette.slug ? ' ; avec la sauce pendant le repos' : '');
           li.append(d);
         }
         return li;
@@ -123,9 +143,12 @@ if (article) {
 
   // --- Quantités ------------------------------------------------------------
   function majQuantites() {
-    const f = portions / base;
-    article.querySelectorAll('.qte[data-q]').forEach((el) => {
-      el.textContent = formater(Number(el.dataset.q) * f, el.dataset.u);
+    article.querySelectorAll('[data-q]').forEach((el) => {
+      const avec = el.closest('[data-avec]');
+      const f = avec ? nbPersonnes() / Number(avec.dataset.base) : portions / base;
+      const q = Number(el.dataset.q) * f;
+      const g = Number(el.dataset.g);
+      el.textContent = el.classList.contains('poids') ? textePoids(q, el.dataset.u, g) : quantitePesee(q, el.dataset.u, g);
     });
     champPortions.value = String(portions);
     uniteEl.textContent = portions >= 2 ? pluriel : unite;
@@ -259,29 +282,34 @@ if (article) {
 
   // --- Étapes cochées dans la marge -------------------------------------
   // Gardées une demi-journée : on les retrouve en revenant de la recette d'à côté.
-  const listesEtapes = [...article.querySelectorAll('.etapes')];
+  // Un accompagnement partage ses coches et ses minuteurs avec sa propre fiche.
   const cocher = (n, fait) => {
     n.setAttribute('aria-pressed', String(fait));
     n.closest('.etape').classList.toggle('faite', fait);
   };
-  const dejaFaites = lireEtapes(recette.slug);
-  listesEtapes.forEach((l) => {
-    const numeros = [...l.querySelectorAll('.numero')];
-    numeros.forEach((n, i) => {
-      if (dejaFaites[l.dataset.version]?.includes(i)) cocher(n, true);
-      n.addEventListener('click', () => {
-        cocher(n, n.getAttribute('aria-pressed') !== 'true');
-        ecrireEtapes(
-          recette.slug,
-          Object.fromEntries(
-            listesEtapes.map((x) => [
-              x.dataset.version,
-              [...x.querySelectorAll('.numero')].flatMap((y, j) => (y.getAttribute('aria-pressed') === 'true' ? [j] : [])),
-            ]),
-          ),
-        );
+  const sections = [...article.querySelectorAll('[data-partie]')];
+  (sections.length ? sections : [article]).forEach((section) => {
+    const fiche = accompagnements.get(section.dataset.partie) ?? recette;
+    const listes = [...section.querySelectorAll('.etapes')];
+    const dejaFaites = lireEtapes(fiche.slug);
+    listes.forEach((l) => {
+      l.querySelectorAll('.numero').forEach((n, i) => {
+        if (dejaFaites[l.dataset.version]?.includes(i)) cocher(n, true);
+        n.addEventListener('click', () => {
+          cocher(n, n.getAttribute('aria-pressed') !== 'true');
+          ecrireEtapes(
+            fiche.slug,
+            Object.fromEntries(
+              listes.map((x) => [
+                x.dataset.version,
+                [...x.querySelectorAll('.numero')].flatMap((y, j) => (y.getAttribute('aria-pressed') === 'true' ? [j] : [])),
+              ]),
+            ),
+          );
+        });
       });
     });
+    brancherMinuteurs(section, fiche, recette.slug);
   });
 
   // --- Calculateur de cuisson -------------------------------------------
@@ -344,20 +372,27 @@ if (article) {
   window.addEventListener('carnet:liste', majEtatListe);
   window.addEventListener('storage', majEtatListe);
 
-  brancherMinuteurs(article, recette);
   majQuantites();
   appliquerMode(mode, false);
 
   // --- Revenir à l'étape d'un minuteur --------------------------------------
   const allerA = (ancre) => {
-    const li = /^#etape-(simple|chef)-\d+$/.test(ancre) && document.querySelector(ancre);
+    const li = /^#etape-[a-z\d-]*(simple|chef)-\d+$/.test(ancre) && document.querySelector(ancre);
     if (!li) return;
+    // L'accompagnement a été décoché entre-temps : on le remet.
+    const cache = li.closest('[data-avec][hidden]');
+    const choix = cache && [...choixAssiette].find((i) => i.value === cache.dataset.avec);
+    if (choix) {
+      choix.checked = true;
+      majCourses();
+      majUrl();
+    }
     li.scrollIntoView({ block: 'center' });
     li.querySelector('.numero').focus({ preventScroll: true });
   };
   document.getElementById('minuteurs-en-cours').addEventListener('click', (ev) => {
     const a = ev.target.closest('a');
-    if (a?.dataset.slug !== recette.slug) return;
+    if (a?.dataset.page !== recette.slug) return;
     ev.preventDefault();
     if (a.dataset.mode !== mode) appliquerMode(a.dataset.mode, false);
     allerA(a.hash);

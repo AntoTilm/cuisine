@@ -797,6 +797,20 @@ select {
   text-align: right;
   white-space: nowrap;
 }
+.poids-note {
+  margin-top: 16px;
+  font-size: 0.88rem;
+  color: var(--texte-doux);
+}
+.mesure {
+  text-align: right;
+}
+.poids {
+  display: block;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  color: var(--texte-doux);
+}
 .facultatif {
   color: var(--texte-doux);
   font-size: 0.88rem;
@@ -1011,6 +1025,45 @@ select {
 .alerte ul {
   margin: 4px 0 0;
   padding-left: 18px;
+}
+
+/* Le repas complet : le plat, puis la sauce et les accompagnements cochés. */
+.partie {
+  scroll-margin-top: 24px;
+}
+.partie + .partie {
+  margin-top: 56px;
+}
+.partie-titre {
+  font-size: 1.5rem;
+  color: var(--encre);
+}
+.partie-debut {
+  margin-bottom: 4px;
+  color: var(--texte-doux);
+}
+.partie .annotations {
+  margin-top: 24px;
+}
+.annotations h4 {
+  font-size: 1.1rem;
+  color: var(--encre-fonce);
+}
+.annotations.chef h4 {
+  color: var(--marge);
+}
+.partie-nom {
+  margin-top: 28px;
+  padding-bottom: 4px;
+  border-bottom: 1.5px solid var(--ligne-forte);
+  font-size: 1.15rem;
+  color: var(--encre);
+}
+.partie-nom:first-child {
+  margin-top: 20px;
+}
+.partie-nom + .groupe-ingredients {
+  margin-top: 10px;
 }
 
 /* Annotations : à l'encre bleue en version simple, au stylo rouge en grande cuisine. */
@@ -2046,6 +2099,7 @@ select {
 .cuisine[open] {
   display: grid;
   grid-template-rows: auto minmax(0, 1fr) auto;
+  grid-template-columns: minmax(0, 1fr);
 }
 .cuisine-tete {
   display: flex;
@@ -2067,6 +2121,47 @@ select {
   display: block;
   height: 100%;
   background: var(--encre);
+}
+.cuisine-plats {
+  flex-basis: 100%;
+  min-width: 0;
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+  padding-bottom: 4px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.cuisine-plats[hidden] {
+  display: none;
+}
+.cuisine-plats button {
+  flex: none;
+  max-width: 13rem;
+  min-height: 48px;
+  padding: 6px 12px;
+  border: 1.5px solid var(--ligne-forte);
+  border-radius: var(--rayon);
+  background: var(--surface);
+  color: var(--texte);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.cuisine-plats b,
+.cuisine-plats span {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.cuisine-plats span {
+  font-size: 0.88rem;
+  color: var(--texte-doux);
+}
+.cuisine-plats [aria-current] {
+  border-color: var(--encre);
+  background: var(--encre-pale);
 }
 .cuisine-corps {
   overflow-y: auto;

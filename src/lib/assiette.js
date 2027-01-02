@@ -23,3 +23,12 @@ export const HORS_RECETTE = {
 export function personnes(portions, parPersonne = 1) {
   return Math.max(1, Math.ceil(portions / parPersonne - 0.01));
 }
+
+// Sauces montées dans la poêle de la viande : elles se font pendant son repos, pas avant.
+export const DANS_LA_POELE = ['sauce-au-poivre', 'sauce-au-fromage'];
+const SAUCE_EN_PLUS = 5; // minutes au-delà du repos de la viande
+
+/** Les temps d'un plat dont la sauce se fait dans la poêle pendant le repos. */
+export function avecSaucePoele(temps) {
+  return { ...temps, cuisson: temps.cuisson + SAUCE_EN_PLUS, ...(temps.fin ? { fin: temps.fin + SAUCE_EN_PLUS } : {}) };
+}

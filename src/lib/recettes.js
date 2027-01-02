@@ -1,7 +1,8 @@
 // Outils côté serveur (rendu des pages).
 import { getCollection } from 'astro:content';
 import { CUISINES } from '../data/cuisines.js';
-import { formater, QUANTITE_DIRECTE, uniteConnue } from './quantites.js';
+import { QUANTITE_DIRECTE, uniteConnue } from './quantites.js';
+import { poidsUnitaire, poidsDapresSuite, quantitePesee, peserPhrases } from './poids.js';
 import { textesCalcul } from './entrecote.js';
 
 export async function toutesLesRecettes() {
@@ -76,10 +77,10 @@ function trouverIngredient(recette, cle) {
 export function etapeEnHtml(texte, recette, slug) {
   const facteur = portionsDefaut(recette) / recette.portions.base;
   const calc = textesCalcul(3, 'saignant');
-  const quantite = (q, u) => `<span class="qte" data-q="${q}" data-u="${u}">${formater(q * facteur, u)}</span>`;
-  const direct = echapper(texte).replace(QUANTITE_DIRECTE, (_, q, u) => {
+  const quantite = (q, u, g) => `<span class="qte" data-q="${q}" data-u="${u}"${g ? ` data-g="${g}"` : ''}>${quantitePesee(q * facteur, u, g)}</span>`;
+  const direct = echapper(peserPhrases(texte)).replace(QUANTITE_DIRECTE, (tout, q, u, pos, phrase) => {
     if (!uniteConnue(u)) throw new Error(`${slug} : unité inconnue dans {${q} ${u}}`);
-    return quantite(Number(q), u);
+    return quantite(Number(q), u, poidsDapresSuite(phrase.slice(pos + tout.length), u));
   });
   return direct.replace(/\{(@?)([a-z]+)\}/g, (_, arobase, cle) => {
     if (arobase) {
@@ -88,13 +89,13 @@ export function etapeEnHtml(texte, recette, slug) {
     }
     const it = trouverIngredient(recette, cle);
     if (!it || it.qte == null) throw new Error(`${slug} : ingrédient {${cle}} introuvable ou sans quantité`);
-    return quantite(it.qte, it.unite || 'piece');
+    return quantite(it.qte, it.unite || 'piece', poidsUnitaire(it.nom, it.unite, it.note, it.qte));
   });
 }
 
 /** Notes : paragraphes séparés par une ligne vide, lignes « - » en liste. */
 export function noteEnHtml(texte) {
-  return texte
+  return peserPhrases(texte)
     .trim()
     .split(/\n\s*\n/)
     .map((bloc) => {

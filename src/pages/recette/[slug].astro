@@ -5,18 +5,18 @@ import {
   toutesLesRecettes,
   lien,
   portionsDefaut,
-  etapeEnHtml,
   noteEnHtml,
   donneesClient,
   typesDe,
   platsParAccompagnement,
 } from '../../lib/recettes.js';
 import { ROLES, HORS_RECETTE, personnes } from '../../lib/assiette.js';
-import { formater, formaterDuree, libelleTemps } from '../../lib/quantites.js';
+import { formaterDuree, libelleTemps } from '../../lib/quantites.js';
 import { FAMILLES } from '../../data/accompagnements.js';
 import { TYPES, SAISONS, cuisine } from '../../data/cuisines.js';
 import { CUISSONS, textesCalcul } from '../../lib/entrecote.js';
-import { libelleDuree } from '../../scripts/minuteur.js';
+import Ingredients from '../../components/Ingredients.astro';
+import Etapes from '../../components/Etapes.astro';
 
 export async function getStaticPaths() {
   const recettes = await toutesLesRecettes();
@@ -41,7 +41,7 @@ export async function getStaticPaths() {
           if (s in HORS_RECETTE) return { slug: s, horsRecette: true, ...HORS_RECETTE[s as keyof typeof HORS_RECETTE] };
           const x = trouver(r, s);
           if (x.data.portions.unite !== 'personne') throw new Error(`${r.id} : l'accompagnement ${s} doit se compter en personnes`);
-          return { slug: s, titre: x.data.titre, resume: x.data.resume, duree: libelleTemps(x.data.simple.temps), donnees: donneesClient(x) };
+          return { slug: s, titre: x.data.titre, resume: x.data.resume, duree: libelleTemps(x.data.simple.temps), donnees: donneesClient(x), entree: x };
         }),
       };
     });
@@ -90,6 +90,17 @@ const donnees = JSON.stringify({
 }).replace(/</g, '\\u003c');
 const nbPersonnes = personnes(defaut, r.portions.parPersonne);
 const notes = r.notes ?? [];
+// Les choix de l'assiette ont leurs ingrédients et leurs étapes dans la page, affichés quand on les coche. La sauce suit le plat.
+const parties = [
+  ...new Map(
+    [...assiette]
+      .sort((a: any, b: any) => Number(b.role === 'sauce') - Number(a.role === 'sauce'))
+      .flatMap((g: any) => g.choix)
+      .filter((c: any) => !c.horsRecette)
+      .map((c: any) => [c.slug, c.entree]),
+  ).values(),
+] as any[];
+const parDefaut = new Set(assiette.flatMap((g: any) => g.defaut));
 const calcul = textesCalcul(3, 'saignant');
 ---
 
@@ -195,7 +206,7 @@ const calcul = textesCalcul(3, 'saignant');
                 <p>
                   Pour <span data-personnes>{nbPersonnes}</span> <span data-personnes-unite>{nbPersonnes >= 2 ? 'personnes' : 'personne'}</span>.{' '}
                   {assiette.length > 0
-                    ? 'Les accompagnements choisis s’ajoutent à la liste de courses.'
+                    ? 'Ce que tu coches s’ajoute aux ingrédients, aux étapes et à la liste de courses.'
                     : 'L’assiette est complète : rien à ajouter.'}
                 </p>
               </div>
@@ -291,32 +302,17 @@ const calcul = textesCalcul(3, 'saignant');
         </div>
 
         <div id="volet-ingredients" role="tabpanel" aria-labelledby="onglet-ingredients">
+          {parties.length > 0 && <h3 class="partie-nom">{r.titre}</h3>}
+          <Ingredients r={r} facteur={facteur} />
           {
-            r.ingredients.map((g: any) => (
-              <section class="groupe-ingredients" data-version={g.mode}>
-                {g.groupe && <h3>{g.groupe}</h3>}
-                <ul class="ingredients">
-                  {g.items.map((it: any) => (
-                    <li data-version={it.mode}>
-                      <span>
-                        {it.nom}
-                        {it.optionnel && <span class="facultatif"> (facultatif)</span>}
-                        {it.mode === 'chef' && !g.mode && <span class="marque-chef">chef</span>}
-                      </span>
-                      {it.qte != null ? (
-                        <span class="qte" data-q={it.qte} data-u={it.unite ?? 'piece'}>
-                          {formater(it.qte * facteur, it.unite ?? 'piece')}
-                        </span>
-                      ) : (
-                        <span />
-                      )}
-                      {it.note && <span class="note">{it.note}</span>}
-                    </li>
-                  ))}
-                </ul>
+            parties.map((x: any) => (
+              <section data-avec={x.id} data-base={x.data.portions.base} hidden={!parDefaut.has(x.id)}>
+                <h3 class="partie-nom">{x.data.titre}</h3>
+                <Ingredients r={x.data} facteur={nbPersonnes / x.data.portions.base} />
               </section>
             ))
           }
+          <p class="poids-note">Les grammes sont des poids nets, une fois épluché. Le signe ≈ indique un calibre moyen.</p>
         </div>
 
         <div id="volet-courses" role="tabpanel" aria-labelledby="onglet-courses" hidden>
@@ -373,59 +369,24 @@ const calcul = textesCalcul(3, 'saignant');
           <button class="bouton" id="ouvrir-cuisine" type="button">Cuisiner pas à pas</button>
         </div>
         {
-          MODES.map((m) => (
-            <ol class="etapes" data-version={m.id}>
-              {r[m.id].etapes.map((e: any, i: number) => {
-                const etape = typeof e === 'string' ? { texte: e } : e;
-                return (
-                  <li class="etape" id={`etape-${m.id}-${i + 1}`}>
-                    <button class="numero" type="button" aria-pressed="false" aria-label={`Étape ${i + 1} : marquer comme faite`}>
-                      {i + 1}
-                    </button>
-                    <p class="etape-texte">
-                      {etape.titre && <span class="etape-titre">{etape.titre}</span>}
-                      <Fragment set:html={etapeEnHtml(etape.texte, r, slug)} />
-                    </p>
-                    {etape.minuteur && (
-                      <div class="outils-etape">
-                        {[etape.minuteur].flat().map((s: number, k: number) => (
-                          <>
-                            {k > 0 && <span class="puis">puis</span>}
-                            <button class="minuteur" type="button" data-s={s}>
-                              ▶ {libelleDuree(s)}
-                            </button>
-                          </>
-                        ))}
-                      </div>
-                    )}
-                    {etape.alerte && (
-                      <div class="alerte">
-                        <strong>Garde-fous</strong>
-                        <ul>{etape.alerte.map((a: string) => <li>{a}</li>)}</ul>
-                      </div>
-                    )}
-                  </li>
-                );
-              })}
-            </ol>
+          parties.length > 0 ? (
+            <section class="partie" id={`partie-${slug}`} data-partie={slug}>
+              <h3 class="partie-titre">{r.titre}</h3>
+              <p class="partie-debut" data-debut-texte hidden />
+              <Etapes r={r} slug={slug} titre="h4" />
+            </section>
+          ) : (
+            <Etapes r={r} slug={slug} />
+          )
+        }
+        {
+          parties.map((x: any) => (
+            <section class="partie" id={`partie-${x.id}`} data-partie={x.id} data-avec={x.id} data-base={x.data.portions.base} hidden={!parDefaut.has(x.id)}>
+              <h3 class="partie-titre">{x.data.titre}</h3>
+              <p class="partie-debut" data-debut-texte hidden />
+              <Etapes r={x.data} slug={x.id} prefixe={`${x.id}-`} titre="h4" />
+            </section>
           ))
-        }
-
-        {
-          r.simple.astuces && (
-            <aside class="annotations" data-version="simple" aria-label="Astuces">
-              <h2>Astuces</h2>
-              <ul>{r.simple.astuces.map((a: string) => <li>{a}</li>)}</ul>
-            </aside>
-          )
-        }
-        {
-          r.chef.astuces && (
-            <aside class="annotations chef" data-version="chef" aria-label="Le mot du chef">
-              <h2>Le mot du chef</h2>
-              <ul>{r.chef.astuces.map((a: string) => <li>{a}</li>)}</ul>
-            </aside>
-          )
         }
 
         {
@@ -550,6 +511,7 @@ const calcul = textesCalcul(3, 'saignant');
         <p data-c-compteur aria-live="polite"></p>
         <button class="puce" type="button" data-c-fermer>Fermer</button>
         <div class="cuisine-avance"><span data-c-avance></span></div>
+        <nav class="cuisine-plats" data-c-plats aria-label="Les recettes du repas" hidden></nav>
       </header>
       <div class="cuisine-corps">
         <div class="cuisine-encours" data-c-encours aria-label="Minuteurs en cours"></div>

@@ -6,14 +6,17 @@ const annonce = document.getElementById('minuteurs-annonce');
 const lignes = new Map();
 const annonces = new Set();
 
-export const lienMinuteur = (m) => `${barre.dataset.base}recette/${m.slug}/${m.retour || `?mode=${m.mode}`}#etape-${m.mode}-${m.etape}`;
+// Un accompagnement lancé depuis la page d'un plat ramène à cette page.
+const pageDe = (m) => m.page || m.slug;
+export const lienMinuteur = (m) =>
+  `${barre.dataset.base}recette/${pageDe(m)}/${m.retour || `?mode=${m.mode}`}#etape-${pageDe(m) === m.slug ? '' : `${m.slug}-`}${m.mode}-${m.etape}`;
 
 function creer(m) {
   const ligne = document.createElement('div');
   ligne.className = 'minuteur-lance';
   const a = document.createElement('a');
   a.href = lienMinuteur(m);
-  a.dataset.slug = m.slug;
+  a.dataset.page = pageDe(m);
   a.dataset.mode = m.mode;
   const nom = document.createElement('span');
   nom.className = 'nom';

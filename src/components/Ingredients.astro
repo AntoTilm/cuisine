@@ -1,0 +1,42 @@
+---
+// Les ingrédients d'une recette, groupe par groupe. Les quantités suivent les portions (src/scripts/recette.js).
+import { formater } from '../lib/quantites.js';
+import { poidsUnitaire, textePoids } from '../lib/poids.js';
+
+const { r, facteur } = Astro.props;
+const unitaire = (it: any) => poidsUnitaire(it.nom, it.unite, it.note, it.qte);
+---
+
+{
+  r.ingredients.map((g: any) => (
+    <section class="groupe-ingredients" data-version={g.mode}>
+      {g.groupe && <h3>{g.groupe}</h3>}
+      <ul class="ingredients">
+        {g.items.map((it: any) => (
+          <li data-version={it.mode}>
+            <span>
+              {it.nom}
+              {it.optionnel && <span class="facultatif"> (facultatif)</span>}
+              {it.mode === 'chef' && !g.mode && <span class="marque-chef">chef</span>}
+            </span>
+            {it.qte != null ? (
+              <span class="mesure">
+                <span class="qte" data-q={it.qte} data-u={it.unite ?? 'piece'}>
+                  {formater(it.qte * facteur, it.unite ?? 'piece')}
+                </span>
+                {unitaire(it) && (
+                  <span class="poids" data-q={it.qte} data-u={it.unite ?? 'piece'} data-g={unitaire(it)}>
+                    {textePoids(it.qte * facteur, it.unite ?? 'piece', unitaire(it))}
+                  </span>
+                )}
+              </span>
+            ) : (
+              <span />
+            )}
+            {it.note && <span class="note">{it.note}</span>}
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))
+}
